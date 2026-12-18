@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-17T13:49:37.266Z",
+  "scriptRevision": 3,
+  "config": "C5",
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "totalRamGiB": 23.338,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0",
+    "libmongocrypt": "1.20.1"
+  },
+  "attacker": "hr_staff (C5 after the 17/12/2026 RBAC revision: find on employees_directory and departments only; no write on employees; no key vault access)",
+  "verifier": "hr_manager (C5: find/insert/update/remove on employees; find on encryption.__keyVault; holds local KMS key)",
+  "classification": "ACCEPTED = server executed it; REJECTED = refused with code 13 (RBAC), 121 ($jsonSchema) or 166 (view); ERROR = any other error (inconclusive, counted as not secure); NOT_APPLIED = accepted but nothing changed",
+  "forgedCiphertext": "96 random bytes with first byte 0xFF (not an FLE blob subtype value), BinData subtype 6 (WP1, WP2) or 0 (WP1b)",
+  "scopeNote": "Every hr_staff write is refused by RBAC before $jsonSchema runs, so WP1b does not test the validator and WP5 does not test the matchedCount oracle; see c5-privileged-write-probes.json",
+  "wp5Assumption": "Attacker already holds a candidate ciphertext; produced here with hr_manager's ClientEncryption because hr_staff has no key vault access",
+  "note": "Canary documents only; removed in a finally block. SEC01-SEC22 result files are not modified.",
+  "results": [
+    {
+      "id": "WP1",
+      "question": "hr_staff inserts a document with forged BinData subtype 6 in the sensitive fields",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b23e871b1d7f6dc09b7d8ee'), employeeCode: \"WPROBE-MXRM8TL1-FORGED6\", fullName: \"Write Probe FORGED6\", departmentId: \"DEP001\", email: \"wprobe-forged6@example.invalid\", phone: \"SYN-PHONE-WPROBE\", citizenId: \"###\", salary: \"###\", bankAccount: \"###\", active:"
+    },
+    {
+      "id": "WP1b",
+      "question": "hr_staff inserts a document with forged BinData subtype 0 in the sensitive fields",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b23e871b1d7f6dc09b7d8ef'), employeeCode: \"WPROBE-MXRM8TL1-FORGED0\", fullName: \"Write Probe FORGED0\", departmentId: \"DEP001\", email: \"wprobe-forged0@example.invalid\", phone: \"SYN-PHONE-WPROBE\", citizenId: BinData(0, FF582C093CEABF86256C8B19D3B6B3CDCBFC76"
+    },
+    {
+      "id": "WP2",
+      "question": "hr_staff overwrites salary with forged ciphertext (integrity)",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e871b1d7f6dc09b7d8f0') }, u: { $set: { salary: \"###\" } } } ], ordered: true, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP3",
+      "question": "hr_staff swaps ciphertext between sensitive fields via pipeline update",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e871b1d7f6dc09b7d8f1') }, u: [ { $set: { salary: \"$citizenId\" } } ] } ], ordered: true, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP4",
+      "question": "hr_staff reads a base document through findOneAndUpdate",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { findAndModify: \"employees\", query: { _id: ObjectId('6b23e871b1d7f6dc09b7d8f2') }, remove: false, new: true, upsert: false, update: { $set: { active: true } }, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP5",
+      "question": "hr_staff uses update matchedCount to test a guessed salary (randomized ciphertext)",
+      "secureExpectation": "NO_MATCH",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e871b1d7f6dc09b7d8f3'), salary: \"###\" }, u: { $set: { active: true } } } ], ordered: true, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP6",
+      "question": "hr_staff writes into employees through $merge from the view",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { aggregate: \"employees_directory\", pipeline: [ { $match: { employeeCode: \"WPROBE-MXRM8TL1-FAM\" } }, { $set: { fullName: \"WPROBE-MERGED\" } }, { $merge: { into: \"employees\", on: \"_id\", whenMatched: \"merge\", whenNotMatched: \"discard\" } } ], cursor: {}, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\")"
+    },
+    {
+      "id": "WP7",
+      "question": "hr_staff copies directory data out with $out into a new collection (wprobe_out_mxrm8tl1)",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { aggregate: \"employees_directory\", pipeline: [ { $match: { employeeCode: \"WPROBE-MXRM8TL1-FAM\" } }, { $out: \"wprobe_out_mxrm8tl1\" } ], cursor: {}, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP8a",
+      "question": "hr_staff inserts into the employees_directory view",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { insert: \"employees_directory\", documents: [ { _id: ObjectId('6b23e871b1d7f6dc09b7d8f4'), employeeCode: \"WPROBE-MXRM8TL1-VIEW\", fullName: \"Write Probe VIEW\", departmentId: \"DEP001\", email: \"wprobe-view@example.invalid\", phone: \"SYN-PHONE-WPROBE\", citizenId: \"SYN-CID-WPROBE-VIEW\", salary: 12345678, bankAcc"
+    },
+    {
+      "id": "WP8b",
+      "question": "hr_staff reads the key vault",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on encryption to execute command { find: \"__keyVault\", filter: {}, projection: { _id: 1 }, limit: 1, singleBatch: true, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"encryption\" }"
+    },
+    {
+      "id": "WP9a",
+      "question": "hr_staff deletes an employee document",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: { _id: ObjectId('6b23e871b1d7f6dc09b7d8f5') }, limit: 1 } ], ordered: true, lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP9b",
+      "question": "hr_staff runs collMod on employees (no options, no-op if allowed)",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected by RBAC (Unauthorized) (code 13): not authorized on secure_hr_db to execute command { collMod: \"employees\", lsid: { id: UUID(\"46e4fc53-7c4f-4176-a44a-f22958de0120\") }, $db: \"secure_hr_db\" }"
+    }
+  ],
+  "cleanup": {
+    "removedProbeDocuments": 5,
+    "baselineCount": 10000,
+    "finalCount": 10000,
+    "restored": true,
+    "strayOutCollectionExists": false
+  }
+}

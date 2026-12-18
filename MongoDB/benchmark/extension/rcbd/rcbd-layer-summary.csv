@@ -1,0 +1,7 @@
+comparison,layer,workloads,medianLatencyChangePercent,bootstrapCi95,minChangePercent,maxChangePercent,significantOverhead,notSignificant,significantFaster,workloadsWithIncrease,medianEffectSize,sensitivityMedianMeanChangePercent
+C1/C0,Authentication / access control,8,0.214,[-2.69; 1.12],-3.5,2.44,0,8,0,5/8,0.158,-0.221
+C2/C1,Least-privilege RBAC,8,0.758,[0.21; 1.09],0.07,5.5,0,8,0,8/8,0.189,8.963
+C3/C2,TLS (requireTLS),8,3.81,[2.92; 5.53],-1.99,14.16,0,8,0,7/8,0.047,-6.756
+C4/C3,Explicit CSFLE,8,8.187,[0.78; 15.77],-1.75,18.39,4,4,0,7/8,0.443,12.957
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",8,-0.309,[-2.77; 1.15],-5.41,2.37,0,8,0,3/8,-0.069,-3.794
+C4/C0,Tổng C4 so với C0,8,12.86,[9.48; 22.77],7.57,25.71,6,2,0,8/8,0.958,13.408

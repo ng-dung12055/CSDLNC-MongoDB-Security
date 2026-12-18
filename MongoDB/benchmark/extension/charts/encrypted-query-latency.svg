@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Truy vấn bằng (equality) trên trường được bảo vệ</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >10.000 document; 5 lần lặp; cùng server C4 (auth + TLS)</text>
+<line x1="420" y1="110" x2="420" y2="440" stroke="#e7e7e7"/>
+<text x="420" y="462" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >0,1 ms</text>
+<line x1="616.4706755881107" y1="110" x2="616.4706755881107" y2="440" stroke="#e7e7e7"/>
+<text x="616.4706755881107" y="462" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >1 ms</text>
+<line x1="812.9413511762214" y1="110" x2="812.9413511762214" y2="440" stroke="#e7e7e7"/>
+<text x="812.9413511762214" y="462" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >10 ms</text>
+<line x1="1009.4120267643322" y1="110" x2="1009.4120267643322" y2="440" stroke="#e7e7e7"/>
+<text x="1009.4120267643322" y="462" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >100 ms</text>
+<text x="40" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >P · Plaintext + index</text>
+<text x="40" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start" >IXSCAN; docs examined 1</text>
+<path d="M420,136 H617.0876149567514 Q621.0876149567514,136 621.0876149567514,140 V166 Q621.0876149567514,170 617.0876149567514,170 H420 Z" fill="#257de0"/>
+<text x="631.0876149567514" y="158" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >1,056 ms (×1,0)</text>
+<text x="40" y="230" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >D · CSFLE deterministic + index</text>
+<text x="40" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start" >IXSCAN; docs examined 1</text>
+<path d="M420,216 H629.5845964495401 Q633.5845964495401,216 633.5845964495401,220 V246 Q633.5845964495401,250 629.5845964495401,250 H420 Z" fill="#257de0"/>
+<text x="643.5845964495401" y="238" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >1,222 ms (×1,2)</text>
+<text x="40" y="310" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >H · CSFLE randomized + HMAC blind index</text>
+<text x="40" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start" >IXSCAN; docs examined 1</text>
+<path d="M420,296 H641.3145281577514 Q645.3145281577514,296 645.3145281577514,300 V326 Q645.3145281577514,330 641.3145281577514,330 H420 Z" fill="#257de0"/>
+<text x="655.3145281577514" y="318" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >1,402 ms (×1,3)</text>
+<text x="40" y="390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >R · CSFLE randomized (C4), client-side scan</text>
+<text x="40" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start" >COLLSCAN (client-side decrypt); docs examined ≈ N/2 trung bình</text>
+<path d="M420,376 H1046.8564333796116 Q1050.8564333796116,376 1050.8564333796116,380 V406 Q1050.8564333796116,410 1046.8564333796116,410 H420 Z" fill="#f47230"/>
+<text x="1060.8564333796116" y="398" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >162,5 ms (×154,0)</text>
+<text x="765" y="486" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >Latency trung bình một lần tra cứu theo citizenId (thang log)</text>
+<text x="1256" y="504" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: benchmark/extension/encrypted-query/encrypted-query.json</text>
+</svg>

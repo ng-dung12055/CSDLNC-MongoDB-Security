@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-12-17T13:23:48.430Z",
+  "scriptRevision": 2,
+  "config": "C5",
+  "libmongocryptVersion": "1.20.1",
+  "attacker": "hr_staff (C5 after the 17/12/2026 RBAC revision: find on employees_directory and departments only; no write on employees; no key vault access)",
+  "verifier": "hr_manager (C5: find/insert/update/remove on employees; find on encryption.__keyVault; holds local KMS key)",
+  "classification": "ACCEPTED = server executed the write; REJECTED = server error code 13 (Unauthorized); ERROR = any other error (inconclusive, counted as not secure); NOT_APPLIED = accepted but modifiedCount 0",
+  "forgedCiphertext": "96 random bytes with first byte 0x00 (not an FLE blob subtype), BinData subtype 6 (WP1, WP2) or 0 (WP1b)",
+  "wp5Assumption": "Attacker already holds a candidate ciphertext; produced here with hr_manager's ClientEncryption because hr_staff has no key vault access",
+  "note": "Canary documents only; removed after the run. SEC01-SEC22 result files are not modified.",
+  "results": [
+    {
+      "id": "WP1",
+      "question": "hr_staff inserts a document with forged BinData subtype 6 in the sensitive fields",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b23e2647d341ea731bdf92f'), employeeCode: \"WPROBE-MXRLBMHR-FORGED6\", fullName: \"Write Probe FORGED6\", departmentId: \"DEP001\", email: \"wprobe-forged6@example.invalid\", phone: \"SYN-PHONE-WPROBE\", citizenId: \"###\", salary: \"###\", bankAccount: \"###\", active: true, createdAt: new D"
+    },
+    {
+      "id": "WP1b",
+      "question": "hr_staff inserts a document with forged BinData subtype 0 in the sensitive fields",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b23e2647d341ea731bdf930'), employeeCode: \"WPROBE-MXRLBMHR-FORGED0\", fullName: \"Write Probe FORGED0\", departmentId: \"DEP001\", email: \"wprobe-forged0@example.invalid\", phone: \"SYN-PHONE-WPROBE\", citizenId: BinData(0, 008FF9770AA958F64AD1027E348CF3339F00D37B354CF1C0421FC952F0D47"
+    },
+    {
+      "id": "WP2",
+      "question": "hr_staff overwrites salary with forged ciphertext (integrity)",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e2647d341ea731bdf931') }, u: { $set: { salary: \"###\" } } } ], ordered: true, lsid: { id: UUID(\"4a2e0842-104d-45a5-948e-fbb5ab70b5ef\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP3",
+      "question": "hr_staff swaps ciphertext between sensitive fields via pipeline update",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e2647d341ea731bdf932') }, u: [ { $set: { salary: \"$citizenId\" } } ] } ], ordered: true, lsid: { id: UUID(\"4a2e0842-104d-45a5-948e-fbb5ab70b5ef\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP4",
+      "question": "hr_staff reads a base document through findOneAndUpdate",
+      "secureExpectation": "REJECTED",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { findAndModify: \"employees\", query: { _id: ObjectId('6b23e2647d341ea731bdf933') }, remove: false, new: true, upsert: false, update: { $set: { active: true } }, lsid: { id: UUID(\"4a2e0842-104d-45a5-948e-fbb5ab70b5ef\") }, $db: \"secure_hr_db\" }"
+    },
+    {
+      "id": "WP5",
+      "question": "hr_staff uses update matchedCount to test a guessed salary (randomized ciphertext)",
+      "secureExpectation": "NO_MATCH",
+      "outcome": "REJECTED",
+      "secure": true,
+      "detail": "Rejected (code 13): not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('6b23e2647d341ea731bdf934'), salary: \"###\" }, u: { $set: { active: true } } } ], ordered: true, lsid: { id: UUID(\"4a2e0842-104d-45a5-948e-fbb5ab70b5ef\") }, $db: \"secure_hr_db\" }"
+    }
+  ],
+  "cleanup": {
+    "removedProbeDocuments": 4,
+    "baselineCount": 10000,
+    "finalCount": 10000,
+    "restored": true
+  }
+}

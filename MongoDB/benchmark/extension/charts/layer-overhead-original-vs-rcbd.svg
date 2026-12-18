@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Overhead theo lớp bảo mật: nghiên cứu gốc và bản tái lập RCBD</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >Điểm = trung vị thay đổi latency giữa cấu hình liền kề; CI không chứa 0 ⇒ overhead nhất quán</text>
+<circle cx="267" cy="99" r="6" fill="#257de0"/><text x="280" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Nghiên cứu gốc (thứ tự cố định, 16 tổ hợp)</text><circle cx="603.4000000000001" cy="99" r="6" fill="#f47230"/><text x="616.4000000000001" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Tái lập RCBD (20 khối ngẫu nhiên, p50, 8 workload)</text>
+<line x1="260" y1="130" x2="260" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="260" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >-10%</text>
+<line x1="420" y1="130" x2="420" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="420" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >-5%</text>
+<line x1="580" y1="130" x2="580" y2="540" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="580" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >0%</text>
+<line x1="740" y1="130" x2="740" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="740" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >5%</text>
+<line x1="900" y1="130" x2="900" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="900" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >10%</text>
+<line x1="1060" y1="130" x2="1060" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="1060" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >15%</text>
+<line x1="1220" y1="130" x2="1220" y2="540" stroke="#e7e7e7" stroke-width="1"/>
+<text x="1220" y="562" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >20%</text>
+<text x="40" y="167" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >Authentication</text>
+<text x="40" y="187" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >C1/C0</text>
+<line x1="535.2" y1="159" x2="599.2" y2="159" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="573.472" cy="159" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="609.2" y="164" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >-0,20%</text>
+<line x1="493.92" y1="183" x2="615.84" y2="183" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="586.848" cy="183" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="625.84" y="188" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >0,21%</text>
+<text x="40" y="249" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >Least-privilege RBAC</text>
+<text x="40" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >C2/C1</text>
+<line x1="667.36" y1="241" x2="776.8" y2="241" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="709.12" cy="241" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="786.8" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >4,04%</text>
+<line x1="586.72" y1="265" x2="614.88" y2="265" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="604.256" cy="265" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="624.88" y="270" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >0,76%</text>
+<text x="40" y="331" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >TLS</text>
+<text x="40" y="351" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >C3/C2</text>
+<line x1="647.2" y1="323" x2="765.6000000000001" y2="323" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="678.688" cy="323" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="775.6000000000001" y="328" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >3,08%</text>
+<line x1="673.44" y1="347" x2="756.96" y2="347" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="701.9200000000001" cy="347" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="766.96" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >3,81%</text>
+<text x="40" y="413" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >Explicit CSFLE</text>
+<text x="40" y="433" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >C4/C3</text>
+<line x1="618.4" y1="405" x2="870.88" y2="405" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="762.72" cy="405" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="880.88" y="410" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >5,71%</text>
+<line x1="604.96" y1="429" x2="1084.6399999999999" y2="429" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="841.9839999999999" cy="429" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="1094.6399999999999" y="434" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >8,19%</text>
+<text x="40" y="495" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >Hardening C5</text>
+<text x="40" y="515" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >C5/C4</text>
+<line x1="491.36" y1="511" x2="616.8" y2="511" stroke="#f47230" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="570.1120000000001" cy="511" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="626.8" y="516" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#191919" text-anchor="start" >-0,31%</text>
+<text x="580" y="586" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >Thay đổi latency trung vị khi bổ sung lớp (%), thanh = CI 95% bootstrap</text>
+<text x="1256" y="624" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: statistical-tests.json, rcbd-analysis.json</text>
+</svg>

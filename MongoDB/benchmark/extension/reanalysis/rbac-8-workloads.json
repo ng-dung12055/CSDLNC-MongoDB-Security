@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-12-17T14:50:14.467Z",
+  "source": "benchmark/raw/C1, benchmark/raw/C2 (800-run benchmark of 22/08/2026)",
+  "comparison": "C2/C1 (least-privilege RBAC)",
+  "combinations": [
+    "W1c1",
+    "W2c1",
+    "W3c1",
+    "W5c1",
+    "W7c1",
+    "W8c10",
+    "W9c10",
+    "W10c1"
+  ],
+  "methods": {
+    "p50": {
+      "description": "per-run p50 latency, median over 10 repetitions",
+      "rows": [
+        {
+          "workload": "W1c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.189675000059651,
+          "c2Ms": 2.2397500000079162,
+          "changePercent": 2.286869053485141
+        },
+        {
+          "workload": "W2c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.229624999978114,
+          "c2Ms": 2.2647249998990446,
+          "changePercent": 1.5742557569669913
+        },
+        {
+          "workload": "W3c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.2159999999566935,
+          "c2Ms": 2.2690500000608154,
+          "changePercent": 2.3939530733374736
+        },
+        {
+          "workload": "W5c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.2436000000161584,
+          "c2Ms": 2.308324999990873,
+          "changePercent": 2.88487252514924
+        },
+        {
+          "workload": "W7c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 9.617774999991525,
+          "c2Ms": 10.013399999937974,
+          "changePercent": 4.11347738896779
+        },
+        {
+          "workload": "W8c10",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 5.958225000009406,
+          "c2Ms": 5.969725000031758,
+          "changePercent": 0.19301050266369302
+        },
+        {
+          "workload": "W9c10",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 5.131475000001956,
+          "c2Ms": 5.402174999995623,
+          "changePercent": 5.275286345418495
+        },
+        {
+          "workload": "W10c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 4.473224999994272,
+          "c2Ms": 4.478449999995064,
+          "changePercent": 0.11680610746829245
+        }
+      ],
+      "medianChangePercent": 2.3404110634113073
+    },
+    "mean": {
+      "description": "per-run mean latency, mean over 10 repetitions",
+      "rows": [
+        {
+          "workload": "W1c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.3278807599996565,
+          "c2Ms": 2.427729019999597,
+          "changePercent": 4.289234299095068
+        },
+        {
+          "workload": "W2c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.322829609999375,
+          "c2Ms": 2.386252639999962,
+          "changePercent": 2.73042110913182
+        },
+        {
+          "workload": "W3c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.322489399999054,
+          "c2Ms": 2.477853630000772,
+          "changePercent": 6.689556042829792
+        },
+        {
+          "workload": "W5c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 2.3709110200008725,
+          "c2Ms": 2.4096039900008592,
+          "changePercent": 1.6319874374691734
+        },
+        {
+          "workload": "W7c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 10.225417500006733,
+          "c2Ms": 10.785374499993631,
+          "changePercent": 5.4761284806857935
+        },
+        {
+          "workload": "W8c10",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 6.1729340800000925,
+          "c2Ms": 6.707984750000224,
+          "changePercent": 8.667688056699996
+        },
+        {
+          "workload": "W9c10",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 5.646345919999399,
+          "c2Ms": 5.806699630001839,
+          "changePercent": 2.8399554734056753
+        },
+        {
+          "workload": "W10c1",
+          "repetitions": [
+            10,
+            10
+          ],
+          "c1Ms": 4.567653469999286,
+          "c2Ms": 4.789516949999495,
+          "changePercent": 4.857274779214893
+        }
+      ],
+      "medianChangePercent": 4.573254539154981
+    }
+  }
+}

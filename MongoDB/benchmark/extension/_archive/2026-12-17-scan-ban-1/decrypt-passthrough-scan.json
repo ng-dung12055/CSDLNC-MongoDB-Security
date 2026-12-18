@@ -1,0 +1,2618 @@
+{
+  "generatedAt": "2026-12-17T13:49:53.168Z",
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "totalRamGiB": 23.338,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0",
+    "libmongocrypt": "1.20.1"
+  },
+  "method": "ClientEncryption.decrypt (driver, explicit) via hr_manager on C5; BinData subtype 6, 96 bytes, first byte 0..255; bytes 1..95 from each filler pattern",
+  "reference": "CVE-2026-106434 / MONGOCRYPT-966: explicit decryption returns an unrecognized payload unchanged in libmongocrypt 1.5.0 to before 1.20.5",
+  "note": "Observed counts for this library version and these inputs only; not a probability for every blob or version.",
+  "scans": {
+    "deterministic": {
+      "counts": {
+        "PASSTHROUGH": 245,
+        "ERROR": 11
+      },
+      "errorFirstBytes": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "rows": [
+        {
+          "firstByte": 0,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 1,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 2,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 3,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 4,
+          "outcome": "ERROR",
+          "detail": "FLE2InsertUpdatePayload_parse got invalid BSON"
+        },
+        {
+          "firstByte": 5,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 6,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 7,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 8,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 9,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 10,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 11,
+          "outcome": "ERROR",
+          "detail": "FLE2InsertUpdatePayloadV2_parse got invalid BSON"
+        },
+        {
+          "firstByte": 12,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 13,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 14,
+          "outcome": "ERROR",
+          "detail": "Invalid payload size 78, smaller than minimum length 113"
+        },
+        {
+          "firstByte": 15,
+          "outcome": "ERROR",
+          "detail": "Invalid payload size 77, smaller than minimum length 15857"
+        },
+        {
+          "firstByte": 16,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 17,
+          "outcome": "ERROR",
+          "detail": "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 351259301 < 2827181625 + 1008202"
+        },
+        {
+          "firstByte": 18,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 19,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 20,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 21,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 22,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 23,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 24,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 25,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 26,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 27,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 28,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 29,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 30,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 31,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 32,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 33,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 34,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 35,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 36,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 37,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 38,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 39,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 40,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 41,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 42,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 43,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 44,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 45,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 46,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 47,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 48,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 49,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 50,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 51,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 52,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 53,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 54,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 55,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 56,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 57,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 58,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 59,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 60,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 61,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 62,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 63,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 64,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 65,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 66,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 67,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 68,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 69,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 70,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 71,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 72,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 73,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 74,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 75,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 76,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 77,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 78,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 79,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 80,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 81,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 82,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 83,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 84,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 85,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 86,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 87,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 88,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 89,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 90,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 91,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 92,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 93,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 94,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 95,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 96,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 97,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 98,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 99,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 100,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 101,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 102,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 103,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 104,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 105,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 106,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 107,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 108,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 109,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 110,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 111,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 112,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 113,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 114,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 115,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 116,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 117,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 118,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 119,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 120,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 121,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 122,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 123,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 124,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 125,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 126,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 127,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 128,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 129,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 130,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 131,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 132,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 133,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 134,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 135,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 136,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 137,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 138,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 139,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 140,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 141,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 142,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 143,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 144,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 145,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 146,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 147,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 148,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 149,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 150,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 151,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 152,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 153,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 154,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 155,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 156,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 157,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 158,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 159,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 160,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 161,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 162,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 163,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 164,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 165,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 166,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 167,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 168,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 169,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 170,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 171,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 172,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 173,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 174,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 175,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 176,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 177,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 178,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 179,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 180,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 181,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 182,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 183,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 184,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 185,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 186,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 187,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 188,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 189,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 190,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 191,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 192,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 193,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 194,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 195,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 196,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 197,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 198,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 199,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 200,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 201,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 202,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 203,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 204,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 205,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 206,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 207,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 208,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 209,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 210,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 211,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 212,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 213,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 214,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 215,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 216,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 217,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 218,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 219,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 220,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 221,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 222,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 223,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 224,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 225,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 226,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 227,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 228,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 229,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 230,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 231,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 232,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 233,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 234,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 235,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 236,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 237,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 238,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 239,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 240,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 241,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 242,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 243,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 244,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 245,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 246,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 247,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 248,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 249,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 250,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 251,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 252,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 253,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 254,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 255,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        }
+      ]
+    },
+    "random": {
+      "counts": {
+        "PASSTHROUGH": 245,
+        "ERROR": 11
+      },
+      "errorFirstBytes": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "rows": [
+        {
+          "firstByte": 0,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 1,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 2,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 3,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 4,
+          "outcome": "ERROR",
+          "detail": "FLE2InsertUpdatePayload_parse got invalid BSON"
+        },
+        {
+          "firstByte": 5,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 6,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 7,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 8,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 9,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 10,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 11,
+          "outcome": "ERROR",
+          "detail": "FLE2InsertUpdatePayloadV2_parse got invalid BSON"
+        },
+        {
+          "firstByte": 12,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 13,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 14,
+          "outcome": "ERROR",
+          "detail": "Invalid payload size 78, smaller than minimum length 113"
+        },
+        {
+          "firstByte": 15,
+          "outcome": "ERROR",
+          "detail": "Invalid payload size 77, smaller than minimum length 20657"
+        },
+        {
+          "firstByte": 16,
+          "outcome": "ERROR",
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 17,
+          "outcome": "ERROR",
+          "detail": "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 176903941 < 3156530099 + 1014900"
+        },
+        {
+          "firstByte": 18,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 19,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 20,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 21,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 22,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 23,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 24,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 25,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 26,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 27,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 28,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 29,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 30,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 31,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 32,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 33,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 34,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 35,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 36,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 37,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 38,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 39,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 40,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 41,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 42,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 43,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 44,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 45,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 46,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 47,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 48,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 49,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 50,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 51,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 52,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 53,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 54,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 55,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 56,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 57,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 58,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 59,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 60,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 61,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 62,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 63,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 64,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 65,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 66,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 67,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 68,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 69,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 70,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 71,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 72,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 73,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 74,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 75,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 76,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 77,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 78,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 79,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 80,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 81,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 82,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 83,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 84,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 85,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 86,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 87,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 88,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 89,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 90,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 91,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 92,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 93,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 94,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 95,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 96,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 97,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 98,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 99,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 100,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 101,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 102,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 103,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 104,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 105,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 106,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 107,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 108,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 109,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 110,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 111,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 112,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 113,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 114,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 115,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 116,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 117,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 118,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 119,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 120,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 121,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 122,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 123,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 124,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 125,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 126,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 127,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 128,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 129,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 130,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 131,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 132,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 133,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 134,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 135,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 136,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 137,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 138,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 139,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 140,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 141,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 142,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 143,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 144,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 145,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 146,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 147,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 148,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 149,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 150,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 151,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 152,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 153,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 154,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 155,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 156,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 157,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 158,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 159,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 160,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 161,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 162,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 163,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 164,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 165,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 166,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 167,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 168,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 169,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 170,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 171,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 172,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 173,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 174,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 175,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 176,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 177,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 178,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 179,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 180,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 181,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 182,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 183,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 184,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 185,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 186,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 187,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 188,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 189,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 190,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 191,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 192,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 193,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 194,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 195,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 196,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 197,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 198,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 199,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 200,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 201,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 202,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 203,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 204,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 205,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 206,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 207,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 208,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 209,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 210,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 211,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 212,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 213,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 214,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 215,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 216,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 217,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 218,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 219,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 220,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 221,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 222,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 223,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 224,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 225,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 226,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 227,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 228,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 229,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 230,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 231,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 232,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 233,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 234,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 235,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 236,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 237,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 238,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 239,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 240,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 241,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 242,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 243,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 244,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 245,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 246,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 247,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 248,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 249,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 250,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 251,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 252,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 253,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 254,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        },
+        {
+          "firstByte": 255,
+          "outcome": "PASSTHROUGH",
+          "detail": ""
+        }
+      ]
+    }
+  }
+}

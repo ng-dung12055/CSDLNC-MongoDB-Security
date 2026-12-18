@@ -1,0 +1,49 @@
+{
+  "name": "mongodb-security-c0-c4-lab",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible MongoDB Community security lab and C0-C4 benchmark for SecureHR.",
+  "engines": {
+    "node": ">=20.19.0 <25"
+  },
+  "scripts": {
+    "lab:env": "node scripts/setup-env.mjs",
+    "lab:certs": "node scripts/certs/generate-certs.mjs",
+    "lab:up": "node scripts/lab.mjs up",
+    "lab:down": "node scripts/lab.mjs down",
+    "lab:status": "node scripts/lab.mjs status",
+    "demo": "node scripts/demo.mjs",
+    "seed": "node scripts/seed/seed.mjs",
+    "security:test": "node scripts/security/run-security-tests.mjs C4",
+    "benchmark:c0": "node benchmark/scripts/run-config.mjs C0",
+    "benchmark:c1": "node benchmark/scripts/run-config.mjs C1",
+    "benchmark:c2": "node benchmark/scripts/run-config.mjs C2",
+    "benchmark:c3": "node benchmark/scripts/run-config.mjs C3",
+    "benchmark:c4": "node benchmark/scripts/run-config.mjs C4",
+    "benchmark:all": "node benchmark/scripts/run-all.mjs",
+    "benchmark:validate-unexpected": "node benchmark/scripts/validate-unexpected-results.mjs",
+    "benchmark:summary": "node benchmark/scripts/summarize.mjs",
+    "benchmark:charts": "node benchmark/scripts/generate-charts.mjs",
+    "report:chapter5": "node benchmark/scripts/generate-chapter5.mjs",
+    "verify": "node scripts/verify.mjs",
+    "security:test:c5": "node scripts/security/run-security-tests.mjs C5",
+    "security:attack-matrix": "node scripts/security/run-attack-matrix.mjs",
+    "security:key-management": "node scripts/security/run-key-management.mjs",
+    "analysis:statistics": "node benchmark/scripts/statistical-analysis.mjs",
+    "extension:rcbd": "node benchmark/scripts/run-randomized-blocks.mjs --blocks 20",
+    "extension:rcbd:analyze": "node benchmark/scripts/analyze-randomized-blocks.mjs",
+    "extension:encrypted-query": "node benchmark/scripts/run-encrypted-query.mjs",
+    "extension:charts": "node benchmark/scripts/generate-extension-charts.mjs",
+    "extension:all": "node scripts/run-extension.mjs",
+    "lab:rs": "node scripts/rs-lab.mjs up",
+    "lab:rs:down": "node scripts/rs-lab.mjs down",
+    "extension:replica-qe": "node benchmark/scripts/run-replica-qe.mjs"
+  },
+  "dependencies": {
+    "dotenv": "17.2.2",
+    "mongodb": "7.5.0",
+    "mongodb-client-encryption": "7.2.1",
+    "sharp": "0.35.3"
+  }
+}

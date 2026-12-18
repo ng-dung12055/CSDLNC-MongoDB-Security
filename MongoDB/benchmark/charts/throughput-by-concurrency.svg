@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827">Concurrent read throughput</text>
+  <text transform="translate(28 360) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Operations/second</text>
+  <line x1="105" y1="620" x2="1240" y2="620" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="624" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">0.000</text>
+<line x1="105" y1="513" x2="1240" y2="513" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="517" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">388.4</text>
+<line x1="105" y1="406" x2="1240" y2="406" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="410" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">776.8</text>
+<line x1="105" y1="299" x2="1240" y2="299" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="303" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">1165</text>
+<line x1="105" y1="192" x2="1240" y2="192" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">1554</text>
+<line x1="105" y1="85" x2="1240" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="89" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">1942</text>
+<text x="246.875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">1</text>
+<text x="530.625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">5</text>
+<text x="814.375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">10</text>
+<text x="1098.125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">20</text>
+<line x1="105" y1="85" x2="105" y2="620" stroke="#374151"/>
+<line x1="105" y1="620" x2="1240" y2="620" stroke="#374151"/>
+<polyline points="246.875,502.6351175050947 530.625,202.37030763750533 814.375,194.9730270735401 1098.125,143.57743228426415" fill="none" stroke="#6b7280" stroke-width="3"/>
+<circle cx="246.875" cy="502.6351175050947" r="4" fill="#6b7280"/>
+<circle cx="530.625" cy="202.37030763750533" r="4" fill="#6b7280"/>
+<circle cx="814.375" cy="194.9730270735401" r="4" fill="#6b7280"/>
+<circle cx="1098.125" cy="143.57743228426415" r="4" fill="#6b7280"/>
+<polyline points="246.875,504.3775437130787 530.625,201.80054644458687 814.375,174.54724947481395 1098.125,142.3214285714286" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="246.875" cy="504.3775437130787" r="4" fill="#2563eb"/>
+<circle cx="530.625" cy="201.80054644458687" r="4" fill="#2563eb"/>
+<circle cx="814.375" cy="174.54724947481395" r="4" fill="#2563eb"/>
+<circle cx="1098.125" cy="142.3214285714286" r="4" fill="#2563eb"/>
+<polyline points="246.875,513.2235125691199 530.625,225.9997074284526 814.375,209.92324560391677 1098.125,199.3706379674628" fill="none" stroke="#0891b2" stroke-width="3"/>
+<circle cx="246.875" cy="513.2235125691199" r="4" fill="#0891b2"/>
+<circle cx="530.625" cy="225.9997074284526" r="4" fill="#0891b2"/>
+<circle cx="814.375" cy="209.92324560391677" r="4" fill="#0891b2"/>
+<circle cx="1098.125" cy="199.3706379674628" r="4" fill="#0891b2"/>
+<polyline points="246.875,511.9375895750354 530.625,224.7143905339883 814.375,210.42625318867107 1098.125,220.90285042276236" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="246.875" cy="511.9375895750354" r="4" fill="#7c3aed"/>
+<circle cx="530.625" cy="224.7143905339883" r="4" fill="#7c3aed"/>
+<circle cx="814.375" cy="210.42625318867107" r="4" fill="#7c3aed"/>
+<circle cx="1098.125" cy="220.90285042276236" r="4" fill="#7c3aed"/>
+<polyline points="246.875,509.29303918243204 530.625,266.88255940629045 814.375,246.27481417160732 1098.125,225.1728222466793" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="246.875" cy="509.29303918243204" r="4" fill="#dc2626"/>
+<circle cx="530.625" cy="266.88255940629045" r="4" fill="#dc2626"/>
+<circle cx="814.375" cy="246.27481417160732" r="4" fill="#dc2626"/>
+<circle cx="1098.125" cy="225.1728222466793" r="4" fill="#dc2626"/>
+  <rect x="390" y="55" width="14" height="14" rx="2" fill="#6b7280"/><text x="410" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C0</text>
+<rect x="495" y="55" width="14" height="14" rx="2" fill="#2563eb"/><text x="515" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C1</text>
+<rect x="600" y="55" width="14" height="14" rx="2" fill="#0891b2"/><text x="620" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C2</text>
+<rect x="705" y="55" width="14" height="14" rx="2" fill="#7c3aed"/><text x="725" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C3</text>
+<rect x="810" y="55" width="14" height="14" rx="2" fill="#dc2626"/><text x="830" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C4</text>
+  <text x="1260" y="704" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#6b7280">Nguồn: benchmark-summary.json</text>
+</svg>

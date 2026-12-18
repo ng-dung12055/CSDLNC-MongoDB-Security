@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827">P99 latency theo cấu hình bảo mật</text>
+  <text transform="translate(28 360) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Milliseconds</text>
+  <line x1="105" y1="620" x2="1240" y2="620" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="624" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">0.000</text>
+<line x1="105" y1="513" x2="1240" y2="513" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="517" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">6.022</text>
+<line x1="105" y1="406" x2="1240" y2="406" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="410" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">12.0</text>
+<line x1="105" y1="299" x2="1240" y2="299" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="303" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">18.1</text>
+<line x1="105" y1="192" x2="1240" y2="192" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">24.1</text>
+<line x1="105" y1="85" x2="1240" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="89" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">30.1</text>
+<text x="175.9375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W1</text>
+<text x="317.8125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W2</text>
+<text x="459.6875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W3</text>
+<text x="601.5625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W4</text>
+<text x="743.4375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W5</text>
+<text x="885.3125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W6</text>
+<text x="1027.1875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W7</text>
+<text x="1169.0625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W10</text>
+<line x1="105" y1="85" x2="105" y2="620" stroke="#374151"/>
+<line x1="105" y1="620" x2="1240" y2="620" stroke="#374151"/>
+<rect x="121.60624999999999" y="538.1021930973575" width="20.1325" height="81.89780690264254" rx="2" fill="#6b7280"/>
+<rect x="263.48125" y="532.8640881171225" width="20.1325" height="87.13591188287751" rx="2" fill="#6b7280"/>
+<rect x="405.35625" y="555.3890056321967" width="20.1325" height="64.61099436780331" rx="2" fill="#6b7280"/>
+<rect x="547.23125" y="543.8040516053541" width="20.1325" height="76.19594839464592" rx="2" fill="#6b7280"/>
+<rect x="689.10625" y="533.2194548050625" width="20.1325" height="86.78054519493756" rx="2" fill="#6b7280"/>
+<rect x="830.98125" y="551.0162185370955" width="20.1325" height="68.98378146290449" rx="2" fill="#6b7280"/>
+<rect x="972.85625" y="285.76341532495263" width="20.1325" height="334.23658467504737" rx="2" fill="#6b7280"/>
+<rect x="1114.73125" y="467.3326940275547" width="20.1325" height="152.66730597244532" rx="2" fill="#6b7280"/>
+<rect x="143.73874999999998" y="536.9099378593189" width="20.1325" height="83.0900621406811" rx="2" fill="#2563eb"/>
+<rect x="285.61375" y="538.2674386072496" width="20.1325" height="81.73256139275045" rx="2" fill="#2563eb"/>
+<rect x="427.48875" y="546.734049947419" width="20.1325" height="73.26595005258099" rx="2" fill="#2563eb"/>
+<rect x="569.3637500000001" y="534.4081563762217" width="20.1325" height="85.59184362377839" rx="2" fill="#2563eb"/>
+<rect x="711.2387500000001" y="530.5773034802289" width="20.1325" height="89.42269651977114" rx="2" fill="#2563eb"/>
+<rect x="853.1137500000001" y="547.9760565217691" width="20.1325" height="72.02394347823082" rx="2" fill="#2563eb"/>
+<rect x="994.9887500000001" y="167.47783641069822" width="20.1325" height="452.5221635893018" rx="2" fill="#2563eb"/>
+<rect x="1136.86375" y="470.7442142317783" width="20.1325" height="149.25578576822173" rx="2" fill="#2563eb"/>
+<rect x="165.87124999999997" y="528.4895241885816" width="20.1325" height="91.51047581141837" rx="2" fill="#0891b2"/>
+<rect x="307.74625" y="525.054905149642" width="20.1325" height="94.94509485035807" rx="2" fill="#0891b2"/>
+<rect x="449.62125" y="509.31393770734155" width="20.1325" height="110.68606229265846" rx="2" fill="#0891b2"/>
+<rect x="591.49625" y="523.9816977520633" width="20.1325" height="96.01830224793673" rx="2" fill="#0891b2"/>
+<rect x="733.37125" y="531.659395045006" width="20.1325" height="88.34060495499396" rx="2" fill="#0891b2"/>
+<rect x="875.24625" y="539.6515918567757" width="20.1325" height="80.34840814322432" rx="2" fill="#0891b2"/>
+<rect x="1017.12125" y="288.768040671485" width="20.1325" height="331.231959328515" rx="2" fill="#0891b2"/>
+<rect x="1158.9962500000001" y="444.6620761704251" width="20.1325" height="175.3379238295749" rx="2" fill="#0891b2"/>
+<rect x="188.00375" y="534.1291935261887" width="20.1325" height="85.87080647381126" rx="2" fill="#7c3aed"/>
+<rect x="329.87874999999997" y="541.2223126174703" width="20.1325" height="78.77768738252972" rx="2" fill="#7c3aed"/>
+<rect x="471.75374999999997" y="523.0453065293415" width="20.1325" height="96.95469347065853" rx="2" fill="#7c3aed"/>
+<rect x="613.6287500000001" y="533.4842029875776" width="20.1325" height="86.5157970124223" rx="2" fill="#7c3aed"/>
+<rect x="755.5037500000001" y="529.2393479001349" width="20.1325" height="90.76065209986507" rx="2" fill="#7c3aed"/>
+<rect x="897.3787500000001" y="525.0477978158831" width="20.1325" height="94.95220218411687" rx="2" fill="#7c3aed"/>
+<rect x="1039.25375" y="346.61107646747183" width="20.1325" height="273.38892353252817" rx="2" fill="#7c3aed"/>
+<rect x="1181.12875" y="458.14646514430683" width="20.1325" height="161.8535348556932" rx="2" fill="#7c3aed"/>
+<rect x="210.13625" y="523.7276105701862" width="20.1325" height="96.2723894298138" rx="2" fill="#dc2626"/>
+<rect x="352.01125" y="513.8946143148876" width="20.1325" height="106.10538568511241" rx="2" fill="#dc2626"/>
+<rect x="493.88625" y="532.4109955899991" width="20.1325" height="87.58900441000095" rx="2" fill="#dc2626"/>
+<rect x="635.76125" y="513.2904909453896" width="20.1325" height="106.70950905461035" rx="2" fill="#dc2626"/>
+<rect x="777.63625" y="526.3217873921478" width="20.1325" height="93.67821260785212" rx="2" fill="#dc2626"/>
+<rect x="919.51125" y="541.2258662843496" width="20.1325" height="78.77413371565031" rx="2" fill="#dc2626"/>
+<rect x="1061.38625" y="142.3214285714286" width="20.1325" height="477.6785714285714" rx="2" fill="#dc2626"/>
+<rect x="1203.26125" y="440.47941025337184" width="20.1325" height="179.5205897466282" rx="2" fill="#dc2626"/>
+  <rect x="390" y="55" width="14" height="14" rx="2" fill="#6b7280"/><text x="410" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C0</text>
+<rect x="495" y="55" width="14" height="14" rx="2" fill="#2563eb"/><text x="515" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C1</text>
+<rect x="600" y="55" width="14" height="14" rx="2" fill="#0891b2"/><text x="620" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C2</text>
+<rect x="705" y="55" width="14" height="14" rx="2" fill="#7c3aed"/><text x="725" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C3</text>
+<rect x="810" y="55" width="14" height="14" rx="2" fill="#dc2626"/><text x="830" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C4</text>
+  <text x="1260" y="704" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#6b7280">Nguồn: benchmark-summary.json</text>
+</svg>

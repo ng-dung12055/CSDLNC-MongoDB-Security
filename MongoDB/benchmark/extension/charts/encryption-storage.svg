@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Chi phí lưu trữ của mã hóa cấp trường</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >Ba trường citizenId, salary, bankAccount; cùng 10.000 document</text>
+<line x1="420" y1="104" x2="420" y2="390" stroke="#e7e7e7"/>
+<text x="420" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >0 B</text>
+<line x1="521.2498022464799" y1="104" x2="521.2498022464799" y2="390" stroke="#e7e7e7"/>
+<text x="521.2498022464799" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >100 B</text>
+<line x1="622.49960449296" y1="104" x2="622.49960449296" y2="390" stroke="#e7e7e7"/>
+<text x="622.49960449296" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >200 B</text>
+<line x1="723.74940673944" y1="104" x2="723.74940673944" y2="390" stroke="#e7e7e7"/>
+<text x="723.74940673944" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >300 B</text>
+<line x1="824.99920898592" y1="104" x2="824.99920898592" y2="390" stroke="#e7e7e7"/>
+<text x="824.99920898592" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >400 B</text>
+<line x1="926.2490112323999" y1="104" x2="926.2490112323999" y2="390" stroke="#e7e7e7"/>
+<text x="926.2490112323999" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >500 B</text>
+<line x1="1027.49881347888" y1="104" x2="1027.49881347888" y2="390" stroke="#e7e7e7"/>
+<text x="1027.49881347888" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >600 B</text>
+<text x="40" y="144" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >P · Plaintext + index</text>
+<path d="M420,124 H714.6869166271159 Q718.6869166271159,124 718.6869166271159,128 V152 Q718.6869166271159,156 714.6869166271159,156 H420 Z" fill="#257de0"/>
+<text x="728.6869166271159" y="145" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >295 B</text>
+<text x="40" y="214" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >D · CSFLE deterministic + index</text>
+<path d="M420,194 H961.7364341085271 Q965.7364341085271,194 965.7364341085271,198 V222 Q965.7364341085271,226 961.7364341085271,226 H420 Z" fill="#257de0"/>
+<text x="975.7364341085271" y="215" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >539 B (+82,7%)</text>
+<text x="40" y="284" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >H · CSFLE randomized + HMAC blind index</text>
+<path d="M420,264 H1025.5238095238096 Q1029.5238095238096,264 1029.5238095238096,268 V292 Q1029.5238095238096,296 1025.5238095238096,296 H420 Z" fill="#257de0"/>
+<text x="1039.5238095238096" y="285" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >602 B (+104,1%)</text>
+<text x="40" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >R · CSFLE randomized (C4), client-side scan</text>
+<path d="M420,334 H961.7364341085271 Q965.7364341085271,334 965.7364341085271,338 V362 Q965.7364341085271,366 961.7364341085271,366 H420 Z" fill="#257de0"/>
+<text x="975.7364341085271" y="355" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >539 B (+82,7%)</text>
+<text x="740" y="430" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >Kích thước document trung bình (avgObjSize, byte)</text>
+<text x="1256" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: benchmark/extension/encrypted-query/encrypted-query.json</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827">MongoDB container CPU trung bình</text>
+  <text transform="translate(28 360) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">CPU (%)</text>
+  <line x1="105" y1="620" x2="1240" y2="620" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="624" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">0.000</text>
+<line x1="105" y1="513" x2="1240" y2="513" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="517" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">23.4</text>
+<line x1="105" y1="406" x2="1240" y2="406" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="410" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">46.9</text>
+<line x1="105" y1="299" x2="1240" y2="299" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="303" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">70.3</text>
+<line x1="105" y1="192" x2="1240" y2="192" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">93.7</text>
+<line x1="105" y1="85" x2="1240" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="89" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">117.1</text>
+<text x="175.9375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W1</text>
+<text x="317.8125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W2</text>
+<text x="459.6875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W3</text>
+<text x="601.5625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W4</text>
+<text x="743.4375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W5</text>
+<text x="885.3125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W6</text>
+<text x="1027.1875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W7</text>
+<text x="1169.0625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W10</text>
+<line x1="105" y1="85" x2="105" y2="620" stroke="#374151"/>
+<line x1="105" y1="620" x2="1240" y2="620" stroke="#374151"/>
+<rect x="121.60624999999999" y="354.26067035690517" width="20.1325" height="265.73932964309483" rx="2" fill="#6b7280"/>
+<rect x="263.48125" y="317.33796675725614" width="20.1325" height="302.66203324274386" rx="2" fill="#6b7280"/>
+<rect x="405.35625" y="382.6697767881047" width="20.1325" height="237.33022321189532" rx="2" fill="#6b7280"/>
+<rect x="547.23125" y="362.1256995007196" width="20.1325" height="257.8743004992804" rx="2" fill="#6b7280"/>
+<rect x="689.10625" y="280.9679161926836" width="20.1325" height="339.0320838073164" rx="2" fill="#6b7280"/>
+<rect x="830.98125" y="331.24107286281424" width="20.1325" height="288.75892713718576" rx="2" fill="#6b7280"/>
+<rect x="972.85625" y="435.774709340445" width="20.1325" height="184.22529065955501" rx="2" fill="#6b7280"/>
+<rect x="1114.73125" y="342.56223879706096" width="20.1325" height="277.43776120293904" rx="2" fill="#6b7280"/>
+<rect x="143.73874999999998" y="302.69951239841464" width="20.1325" height="317.30048760158536" rx="2" fill="#2563eb"/>
+<rect x="285.61375" y="354.90467100108515" width="20.1325" height="265.09532899891485" rx="2" fill="#2563eb"/>
+<rect x="427.48875" y="281.6347537391394" width="20.1325" height="338.3652462608606" rx="2" fill="#2563eb"/>
+<rect x="569.3637500000001" y="269.0242163023964" width="20.1325" height="350.9757836976036" rx="2" fill="#2563eb"/>
+<rect x="711.2387500000001" y="353.50248520134585" width="20.1325" height="266.49751479865415" rx="2" fill="#2563eb"/>
+<rect x="853.1137500000001" y="288.53606560691145" width="20.1325" height="331.46393439308855" rx="2" fill="#2563eb"/>
+<rect x="994.9887500000001" y="469.39519687100125" width="20.1325" height="150.60480312899875" rx="2" fill="#2563eb"/>
+<rect x="1136.86375" y="347.82842846187975" width="20.1325" height="272.17157153812025" rx="2" fill="#2563eb"/>
+<rect x="165.87124999999997" y="179.78765044524363" width="20.1325" height="440.2123495547564" rx="2" fill="#0891b2"/>
+<rect x="307.74625" y="334.86757294422466" width="20.1325" height="285.13242705577534" rx="2" fill="#0891b2"/>
+<rect x="449.62125" y="325.1550384062912" width="20.1325" height="294.8449615937088" rx="2" fill="#0891b2"/>
+<rect x="591.49625" y="337.68199278070455" width="20.1325" height="282.31800721929545" rx="2" fill="#0891b2"/>
+<rect x="733.37125" y="385.7573259758042" width="20.1325" height="234.24267402419582" rx="2" fill="#0891b2"/>
+<rect x="875.24625" y="264.10514755217093" width="20.1325" height="355.89485244782907" rx="2" fill="#0891b2"/>
+<rect x="1017.12125" y="432.66432325046964" width="20.1325" height="187.33567674953036" rx="2" fill="#0891b2"/>
+<rect x="1158.9962500000001" y="331.958151594277" width="20.1325" height="288.041848405723" rx="2" fill="#0891b2"/>
+<rect x="188.00375" y="269.07445748740327" width="20.1325" height="350.92554251259673" rx="2" fill="#7c3aed"/>
+<rect x="329.87874999999997" y="306.1935584466249" width="20.1325" height="313.8064415533751" rx="2" fill="#7c3aed"/>
+<rect x="471.75374999999997" y="234.07005367892856" width="20.1325" height="385.92994632107144" rx="2" fill="#7c3aed"/>
+<rect x="613.6287500000001" y="290.2305637557821" width="20.1325" height="329.7694362442179" rx="2" fill="#7c3aed"/>
+<rect x="755.5037500000001" y="237.95232706582874" width="20.1325" height="382.04767293417126" rx="2" fill="#7c3aed"/>
+<rect x="897.3787500000001" y="237.89295111991146" width="20.1325" height="382.10704888008854" rx="2" fill="#7c3aed"/>
+<rect x="1039.25375" y="442.68515596912744" width="20.1325" height="177.31484403087254" rx="2" fill="#7c3aed"/>
+<rect x="1181.12875" y="305.887543956128" width="20.1325" height="314.112456043872" rx="2" fill="#7c3aed"/>
+<rect x="210.13625" y="225.69347792413436" width="20.1325" height="394.30652207586564" rx="2" fill="#dc2626"/>
+<rect x="352.01125" y="219.92030902879088" width="20.1325" height="400.0796909712091" rx="2" fill="#dc2626"/>
+<rect x="493.88625" y="366.9716901636622" width="20.1325" height="253.02830983633785" rx="2" fill="#dc2626"/>
+<rect x="635.76125" y="142.3214285714286" width="20.1325" height="477.6785714285714" rx="2" fill="#dc2626"/>
+<rect x="777.63625" y="290.69186918175495" width="20.1325" height="329.30813081824505" rx="2" fill="#dc2626"/>
+<rect x="919.51125" y="304.87358549507877" width="20.1325" height="315.12641450492123" rx="2" fill="#dc2626"/>
+<rect x="1061.38625" y="447.9924520580429" width="20.1325" height="172.0075479419571" rx="2" fill="#dc2626"/>
+<rect x="1203.26125" y="298.30569240053455" width="20.1325" height="321.69430759946545" rx="2" fill="#dc2626"/>
+  <rect x="390" y="55" width="14" height="14" rx="2" fill="#6b7280"/><text x="410" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C0</text>
+<rect x="495" y="55" width="14" height="14" rx="2" fill="#2563eb"/><text x="515" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C1</text>
+<rect x="600" y="55" width="14" height="14" rx="2" fill="#0891b2"/><text x="620" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C2</text>
+<rect x="705" y="55" width="14" height="14" rx="2" fill="#7c3aed"/><text x="725" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C3</text>
+<rect x="810" y="55" width="14" height="14" rx="2" fill="#dc2626"/><text x="830" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C4</text>
+  <text x="1260" y="704" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#6b7280">Nguồn: benchmark-summary.json</text>
+</svg>

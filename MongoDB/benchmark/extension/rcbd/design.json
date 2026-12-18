@@ -1,0 +1,481 @@
+{
+  "createdAt": "2026-11-26T20:40:54.175Z",
+  "blocks": 20,
+  "configs": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "operations": 1000,
+  "aggregationOperations": 20,
+  "warmupOperations": 200,
+  "seed": 20261127,
+  "workloads": [
+    {
+      "workloadId": "W1",
+      "workload": "INSERT",
+      "concurrency": 1
+    },
+    {
+      "workloadId": "W2",
+      "workload": "READ_BY_ID",
+      "concurrency": 1
+    },
+    {
+      "workloadId": "W3",
+      "workload": "READ_BY_INDEX",
+      "concurrency": 1
+    },
+    {
+      "workloadId": "W5",
+      "workload": "UPDATE_SENSITIVE_FIELD",
+      "concurrency": 1
+    },
+    {
+      "workloadId": "W7",
+      "workload": "AGGREGATION",
+      "concurrency": 1
+    },
+    {
+      "workloadId": "W8",
+      "workload": "CONCURRENT_READ",
+      "concurrency": 10
+    },
+    {
+      "workloadId": "W9",
+      "workload": "CONCURRENT_WRITE",
+      "concurrency": 10
+    },
+    {
+      "workloadId": "W10",
+      "workload": "SENSITIVE_FIELD_ROUNDTRIP",
+      "concurrency": 1
+    }
+  ],
+  "order": [
+    {
+      "block": 1,
+      "configOrder": [
+        "C2",
+        "C5",
+        "C4",
+        "C1",
+        "C0",
+        "C3"
+      ],
+      "workloadOrder": [
+        "W3c1",
+        "W7c1",
+        "W2c1",
+        "W9c10",
+        "W5c1",
+        "W8c10",
+        "W10c1",
+        "W1c1"
+      ]
+    },
+    {
+      "block": 2,
+      "configOrder": [
+        "C5",
+        "C2",
+        "C0",
+        "C4",
+        "C1",
+        "C3"
+      ],
+      "workloadOrder": [
+        "W1c1",
+        "W5c1",
+        "W10c1",
+        "W9c10",
+        "W2c1",
+        "W7c1",
+        "W3c1",
+        "W8c10"
+      ]
+    },
+    {
+      "block": 3,
+      "configOrder": [
+        "C5",
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "workloadOrder": [
+        "W7c1",
+        "W3c1",
+        "W10c1",
+        "W9c10",
+        "W1c1",
+        "W5c1",
+        "W8c10",
+        "W2c1"
+      ]
+    },
+    {
+      "block": 4,
+      "configOrder": [
+        "C0",
+        "C2",
+        "C1",
+        "C3",
+        "C5",
+        "C4"
+      ],
+      "workloadOrder": [
+        "W10c1",
+        "W8c10",
+        "W7c1",
+        "W2c1",
+        "W5c1",
+        "W3c1",
+        "W1c1",
+        "W9c10"
+      ]
+    },
+    {
+      "block": 5,
+      "configOrder": [
+        "C3",
+        "C2",
+        "C1",
+        "C5",
+        "C0",
+        "C4"
+      ],
+      "workloadOrder": [
+        "W8c10",
+        "W10c1",
+        "W7c1",
+        "W9c10",
+        "W2c1",
+        "W1c1",
+        "W3c1",
+        "W5c1"
+      ]
+    },
+    {
+      "block": 6,
+      "configOrder": [
+        "C3",
+        "C0",
+        "C4",
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W3c1",
+        "W2c1",
+        "W5c1",
+        "W10c1",
+        "W8c10",
+        "W7c1",
+        "W1c1"
+      ]
+    },
+    {
+      "block": 7,
+      "configOrder": [
+        "C1",
+        "C0",
+        "C4",
+        "C2",
+        "C3",
+        "C5"
+      ],
+      "workloadOrder": [
+        "W1c1",
+        "W3c1",
+        "W8c10",
+        "W2c1",
+        "W5c1",
+        "W10c1",
+        "W9c10",
+        "W7c1"
+      ]
+    },
+    {
+      "block": 8,
+      "configOrder": [
+        "C3",
+        "C1",
+        "C4",
+        "C2",
+        "C5",
+        "C0"
+      ],
+      "workloadOrder": [
+        "W8c10",
+        "W1c1",
+        "W10c1",
+        "W7c1",
+        "W9c10",
+        "W5c1",
+        "W3c1",
+        "W2c1"
+      ]
+    },
+    {
+      "block": 9,
+      "configOrder": [
+        "C2",
+        "C4",
+        "C5",
+        "C3",
+        "C1",
+        "C0"
+      ],
+      "workloadOrder": [
+        "W8c10",
+        "W10c1",
+        "W2c1",
+        "W5c1",
+        "W1c1",
+        "W3c1",
+        "W7c1",
+        "W9c10"
+      ]
+    },
+    {
+      "block": 10,
+      "configOrder": [
+        "C5",
+        "C2",
+        "C4",
+        "C0",
+        "C3",
+        "C1"
+      ],
+      "workloadOrder": [
+        "W10c1",
+        "W1c1",
+        "W5c1",
+        "W8c10",
+        "W7c1",
+        "W2c1",
+        "W9c10",
+        "W3c1"
+      ]
+    },
+    {
+      "block": 11,
+      "configOrder": [
+        "C2",
+        "C0",
+        "C3",
+        "C5",
+        "C4",
+        "C1"
+      ],
+      "workloadOrder": [
+        "W5c1",
+        "W8c10",
+        "W9c10",
+        "W7c1",
+        "W3c1",
+        "W1c1",
+        "W2c1",
+        "W10c1"
+      ]
+    },
+    {
+      "block": 12,
+      "configOrder": [
+        "C4",
+        "C3",
+        "C5",
+        "C2",
+        "C0",
+        "C1"
+      ],
+      "workloadOrder": [
+        "W3c1",
+        "W9c10",
+        "W10c1",
+        "W1c1",
+        "W2c1",
+        "W8c10",
+        "W5c1",
+        "W7c1"
+      ]
+    },
+    {
+      "block": 13,
+      "configOrder": [
+        "C0",
+        "C1",
+        "C3",
+        "C4",
+        "C5",
+        "C2"
+      ],
+      "workloadOrder": [
+        "W3c1",
+        "W1c1",
+        "W8c10",
+        "W10c1",
+        "W7c1",
+        "W5c1",
+        "W9c10",
+        "W2c1"
+      ]
+    },
+    {
+      "block": 14,
+      "configOrder": [
+        "C1",
+        "C0",
+        "C5",
+        "C4",
+        "C3",
+        "C2"
+      ],
+      "workloadOrder": [
+        "W5c1",
+        "W1c1",
+        "W9c10",
+        "W7c1",
+        "W10c1",
+        "W3c1",
+        "W2c1",
+        "W8c10"
+      ]
+    },
+    {
+      "block": 15,
+      "configOrder": [
+        "C1",
+        "C5",
+        "C2",
+        "C4",
+        "C0",
+        "C3"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W10c1",
+        "W7c1",
+        "W1c1",
+        "W8c10",
+        "W2c1",
+        "W5c1",
+        "W3c1"
+      ]
+    },
+    {
+      "block": 16,
+      "configOrder": [
+        "C2",
+        "C5",
+        "C0",
+        "C4",
+        "C1",
+        "C3"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W3c1",
+        "W5c1",
+        "W2c1",
+        "W7c1",
+        "W1c1",
+        "W8c10",
+        "W10c1"
+      ]
+    },
+    {
+      "block": 17,
+      "configOrder": [
+        "C5",
+        "C1",
+        "C0",
+        "C4",
+        "C2",
+        "C3"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W7c1",
+        "W2c1",
+        "W3c1",
+        "W10c1",
+        "W8c10",
+        "W1c1",
+        "W5c1"
+      ]
+    },
+    {
+      "block": 18,
+      "configOrder": [
+        "C2",
+        "C0",
+        "C1",
+        "C3",
+        "C5",
+        "C4"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W3c1",
+        "W8c10",
+        "W10c1",
+        "W2c1",
+        "W7c1",
+        "W5c1",
+        "W1c1"
+      ]
+    },
+    {
+      "block": 19,
+      "configOrder": [
+        "C2",
+        "C5",
+        "C1",
+        "C3",
+        "C0",
+        "C4"
+      ],
+      "workloadOrder": [
+        "W7c1",
+        "W9c10",
+        "W3c1",
+        "W2c1",
+        "W1c1",
+        "W5c1",
+        "W10c1",
+        "W8c10"
+      ]
+    },
+    {
+      "block": 20,
+      "configOrder": [
+        "C3",
+        "C4",
+        "C1",
+        "C0",
+        "C2",
+        "C5"
+      ],
+      "workloadOrder": [
+        "W9c10",
+        "W10c1",
+        "W8c10",
+        "W7c1",
+        "W5c1",
+        "W3c1",
+        "W1c1",
+        "W2c1"
+      ]
+    }
+  ],
+  "completedAt": "2026-11-26T21:06:08.313Z"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Queryable Encryption trên replica set: chi phí truy vấn và ghi</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >10.000 document; 5 lần lặp; contention factor 8</text>
+<rect x="330" y="84" width="14" height="14" rx="3" fill="#257de0"/><text x="350" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >P – plaintext + index</text><rect x="515.2" y="84" width="14" height="14" rx="3" fill="#f47230"/><text x="535.2" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >D – CSFLE deterministic</text><rect x="714.8000000000001" y="84" width="14" height="14" rx="3" fill="#00b894"/><text x="734.8000000000001" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >QE – Queryable Encryption</text>
+<line x1="330" y1="120" x2="330" y2="570" stroke="#e7e7e7"/>
+<text x="330" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >0,1 ms</text>
+<line x1="583.3333333333333" y1="120" x2="583.3333333333333" y2="570" stroke="#e7e7e7"/>
+<text x="583.3333333333333" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >1 ms</text>
+<line x1="836.6666666666666" y1="120" x2="836.6666666666666" y2="570" stroke="#e7e7e7"/>
+<text x="836.6666666666666" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >10 ms</text>
+<line x1="1090" y1="120" x2="1090" y2="570" stroke="#e7e7e7"/>
+<text x="1090" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >100 ms</text>
+<text x="40" y="184" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Truy vấn bằng theo citizenId</text>
+<path d="M330,134 H515.0289643089124 Q519.0289643089124,134 519.0289643089124,138 V160 Q519.0289643089124,164 515.0289643089124,164 H330 Z" fill="#257de0"/>
+<text x="527.0289643089124" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >P 0,56 ms</text>
+<path d="M330,170 H523.9537306498537 Q527.9537306498537,170 527.9537306498537,174 V196 Q527.9537306498537,200 523.9537306498537,200 H330 Z" fill="#f47230"/>
+<text x="535.9537306498537" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >D 0,60 ms (×1,1)</text>
+<path d="M330,206 H592.5849719106552 Q596.5849719106552,206 596.5849719106552,210 V232 Q596.5849719106552,236 592.5849719106552,236 H330 Z" fill="#00b894"/>
+<text x="604.5849719106552" y="227" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >QE 1,13 ms (×2,0)</text>
+<text x="40" y="334" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Truy vấn khoảng salary (~1501 document)</text>
+<path d="M330,284 H724.4578641063058 Q728.4578641063058,284 728.4578641063058,288 V310 Q728.4578641063058,314 724.4578641063058,314 H330 Z" fill="#257de0"/>
+<text x="736.4578641063058" y="305" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >P 3,74 ms</text>
+<text x="338" y="341" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >D: không hỗ trợ trên server (salary randomized)</text>
+<path d="M330,356 H907.4806984309804 Q911.4806984309804,356 911.4806984309804,360 V382 Q911.4806984309804,386 907.4806984309804,386 H330 Z" fill="#00b894"/>
+<text x="919.4806984309804" y="377" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >QE 19,7 ms (×5,3)</text>
+<text x="40" y="484" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Insert một document (w:majority)</text>
+<path d="M330,434 H788.6236783949489 Q792.6236783949489,434 792.6236783949489,438 V460 Q792.6236783949489,464 788.6236783949489,464 H330 Z" fill="#257de0"/>
+<text x="800.6236783949489" y="455" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >P 6,70 ms</text>
+<path d="M330,470 H779.939390531995 Q783.939390531995,470 783.939390531995,474 V496 Q783.939390531995,500 779.939390531995,500 H330 Z" fill="#f47230"/>
+<text x="791.939390531995" y="491" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >D 6,19 ms (×0,9)</text>
+<path d="M330,506 H842.9105001395516 Q846.9105001395516,506 846.9105001395516,510 V532 Q846.9105001395516,536 842.9105001395516,536 H330 Z" fill="#00b894"/>
+<text x="854.9105001395516" y="527" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >QE 11,0 ms (×1,6)</text>
+<text x="710" y="610" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >Latency trung vị p50 (thang log), replica set 3 node, auth + TLS + keyFile</text>
+<text x="1256" y="624" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: benchmark/extension/replica-qe/replica-qe.json</text>
+</svg>

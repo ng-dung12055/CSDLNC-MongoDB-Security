@@ -1,0 +1,80 @@
+{
+  "rubric": "Checklist count of four implemented controls: authentication, least-privilege RBAC, TLS, explicit CSFLE. It is not a subjective security score.",
+  "rows": [
+    {
+      "config": "C0",
+      "authentication": "No",
+      "rbac": "No",
+      "tls": "No",
+      "fieldEncryption": "No",
+      "securityChecklist": "0/4",
+      "implementedControls": "None (isolated baseline only)",
+      "metricBasis": "W3 READ_BY_INDEX, concurrency=1",
+      "averageLatencyMs": 2.3029,
+      "p95LatencyMs": 2.9261,
+      "throughputOpsPerSecond": 434.1661,
+      "mongoCpuAveragePercent": 51.962,
+      "mongoMemoryAverageMb": 179.29
+    },
+    {
+      "config": "C1",
+      "authentication": "Yes",
+      "rbac": "Basic",
+      "tls": "No",
+      "fieldEncryption": "No",
+      "securityChecklist": "1/4",
+      "implementedControls": "Authentication/access control",
+      "metricBasis": "W3 READ_BY_INDEX, concurrency=1",
+      "averageLatencyMs": 2.3225,
+      "p95LatencyMs": 3.0031,
+      "throughputOpsPerSecond": 430.5174,
+      "mongoCpuAveragePercent": 74.083,
+      "mongoMemoryAverageMb": 286.04
+    },
+    {
+      "config": "C2",
+      "authentication": "Yes",
+      "rbac": "Least Privilege",
+      "tls": "No",
+      "fieldEncryption": "No",
+      "securityChecklist": "2/4",
+      "implementedControls": "Authentication; Least-privilege RBAC",
+      "metricBasis": "W3 READ_BY_INDEX, concurrency=1",
+      "averageLatencyMs": 2.4779,
+      "p95LatencyMs": 3.5257,
+      "throughputOpsPerSecond": 403.5294,
+      "mongoCpuAveragePercent": 64.5545,
+      "mongoMemoryAverageMb": 271.5636
+    },
+    {
+      "config": "C3",
+      "authentication": "Yes",
+      "rbac": "Least Privilege",
+      "tls": "Yes",
+      "fieldEncryption": "No",
+      "securityChecklist": "3/4",
+      "implementedControls": "Authentication; Least-privilege RBAC; TLS",
+      "metricBasis": "W3 READ_BY_INDEX, concurrency=1",
+      "averageLatencyMs": 2.5356,
+      "p95LatencyMs": 3.4183,
+      "throughputOpsPerSecond": 394.2818,
+      "mongoCpuAveragePercent": 84.497,
+      "mongoMemoryAverageMb": 286.96
+    },
+    {
+      "config": "C4",
+      "authentication": "Yes",
+      "rbac": "Least Privilege",
+      "tls": "Yes",
+      "fieldEncryption": "Explicit CSFLE",
+      "securityChecklist": "4/4",
+      "implementedControls": "Authentication; Least-privilege RBAC; TLS; Explicit CSFLE",
+      "metricBasis": "W3 READ_BY_INDEX, concurrency=1",
+      "averageLatencyMs": 2.4931,
+      "p95LatencyMs": 3.1984,
+      "throughputOpsPerSecond": 400.9913,
+      "mongoCpuAveragePercent": 55.399,
+      "mongoMemoryAverageMb": 309.76
+    }
+  ]
+}

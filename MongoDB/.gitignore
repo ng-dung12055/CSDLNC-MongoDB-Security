@@ -1,0 +1,11 @@
+node_modules/
+.env
+certs/generated/*
+!certs/generated/.gitkeep
+keys/generated/*
+!keys/generated/.gitkeep
+logs/*.jsonl
+.codex-security-scan-temp/
+.DS_Store
+Thumbs.db
+npm-debug.log*

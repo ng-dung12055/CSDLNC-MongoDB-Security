@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-11-26T21:07:15.653Z",
+  "server": "C4 (SCRAM + requireTLS)",
+  "kms": "local (lab only, in-memory keys)",
+  "K1": {
+    "title": "Xoay vòng CMK bằng rewrapManyDataKey",
+    "deks": 10,
+    "encryptedDocuments": 1000,
+    "rewrappedKeys": 10,
+    "rewrapDurationMs": 2.73,
+    "collectionCiphertextByteIdentical": true,
+    "wrappedKeyMaterialChanged": true,
+    "masterKeyProviderAfter": [
+      "local:v2"
+    ],
+    "decryptWithNewCmkOnly": {
+      "decrypted": 1000,
+      "total": 1000,
+      "firstError": null
+    },
+    "decryptWithOldCmkOnly": {
+      "decrypted": 0,
+      "total": 1000,
+      "firstError": "KMS provider `local:v2` is not configured"
+    },
+    "pass": true
+  },
+  "K2": {
+    "title": "Crypto-shredding: mỗi chủ thể dữ liệu một DEK",
+    "subjects": 100,
+    "victim": "EMP000007",
+    "deleteKeyDeletedCount": 1,
+    "deleteKeyDurationMs": 0.88,
+    "victimCiphertextStillStored": true,
+    "afterShreddingFreshClient": {
+      "readable": 99,
+      "unreadable": 1,
+      "victimError": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+    },
+    "pass": true
+  },
+  "K3": {
+    "title": "Cửa sổ cache DEK sau khi xóa khóa",
+    "decryptBeforeDelete": true,
+    "sameInstanceDecryptRightAfterDelete": true,
+    "freshInstanceDecryptAfterDelete": false,
+    "interpretation": "Instance đã dùng DEK vẫn giải mã được ngay sau deleteKey (DEK còn trong cache của libmongocrypt); hiệu lực shredding chỉ tuyệt đối với process mới hoặc sau khi cache hết hạn."
+  }
+}

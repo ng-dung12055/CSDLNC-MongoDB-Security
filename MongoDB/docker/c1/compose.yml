@@ -1,0 +1,34 @@
+services:
+  mongodb:
+    image: mongo:8.0.13-noble
+    container_name: mongodb-security-c1
+    restart: "no"
+    env_file: ../../.env
+    environment:
+      LAB_CONFIG: C1
+      MONGO_INITDB_DATABASE: secure_hr_db
+    command: ["mongod", "--config", "/etc/mongod.conf"]
+    ports:
+      - "127.0.0.1:${MONGO_HOST_PORT:-27017}:27017"
+    volumes:
+      - mongodb-data:/data/db
+      - ./mongod.conf:/etc/mongod.conf:ro
+      - ../shared/init-auth-basic.js:/docker-entrypoint-initdb.d/10-init-auth-basic.js:ro
+    cpus: "${MONGO_CPU_LIMIT:-2.0}"
+    mem_limit: "${MONGO_MEMORY_LIMIT:-4g}"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand({ping:1}).ok ? 0 : 2)"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+    networks: [secure-lab, host-lab]
+
+networks:
+  secure-lab:
+    driver: bridge
+    internal: true
+  host-lab:
+    driver: bridge
+
+volumes:
+  mongodb-data:

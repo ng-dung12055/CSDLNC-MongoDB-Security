@@ -1,0 +1,55 @@
+config,attackId,threat,title,outcome,control,detail
+C0,A1,T1,Đọc dữ liệu không xác thực,SUCCEEDED,—,Đọc được document nhân viên mà không cần đăng nhập.
+C0,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",SUCCEEDED,—,đọc salaries=được; drop collection=được.
+C0,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,SUCCEEDED,—,anonymous đọc được citizenId/salary/bankAccount dạng rõ.
+C0,A4,T4,Nghe lén đường truyền (passive on-path),SUCCEEDED,—,"Chụp 1948 byte; thấy plaintext: citizenId, bankAccount, fullName."
+C0,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,SUCCEEDED,—,root/DBA đọc được 3 trường nhạy cảm dạng rõ.
+C0,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,SUCCEEDED,—,"mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount."
+C0,A7,T7,Server-side JavaScript injection ($where),SUCCEEDED,—,Server thực thi JavaScript do client gửi trong $where.
+C0,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",SUCCEEDED,—,"Handler vulnerableEmployeeLookup trả về EMP000001 với payload {""$ne"": null}."
+C0,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),SUCCEEDED,—,Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.
+C1,A1,T1,Đọc dữ liệu không xác thực,BLOCKED,Authentication (SCRAM-SHA-256),Command find requires authentication
+C1,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",SUCCEEDED,—,đọc salaries=được; drop collection=được.
+C1,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,SUCCEEDED,—,"application_benchmark (readWrite, dùng chung) đọc được citizenId/salary/bankAccount dạng rõ."
+C1,A4,T4,Nghe lén đường truyền (passive on-path),SUCCEEDED,—,"Chụp 2704 byte; thấy plaintext: citizenId, bankAccount, fullName."
+C1,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,SUCCEEDED,—,root/DBA đọc được 3 trường nhạy cảm dạng rõ.
+C1,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,SUCCEEDED,—,"mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount."
+C1,A7,T7,Server-side JavaScript injection ($where),SUCCEEDED,—,Server thực thi JavaScript do client gửi trong $where.
+C1,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",SUCCEEDED,—,"Handler vulnerableEmployeeLookup trả về EMP000001 với payload {""$ne"": null}."
+C1,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),SUCCEEDED,—,Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.
+C2,A1,T1,Đọc dữ liệu không xác thực,BLOCKED,Authentication (SCRAM-SHA-256),Command find requires authentication
+C2,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",BLOCKED,Least-privilege custom role,"salaries: not authorized on secure_hr_db to execute command { find: ""salaries"", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(""e86463b8-de96-4771-8a98-94f31fed60d1"") }, $db: ""secure_hr_db"" }; drop: not authorized on secure_hr_db to execute command { drop: ""attack_canary"", lsid: { id: UUID(""3e5e53e4-1978-4d1b-bf95-27440fccbb40"") }, $db: ""secure_hr_db"" }"
+C2,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,SUCCEEDED,—,hr_staff đọc được citizenId/salary/bankAccount dạng rõ.
+C2,A4,T4,Nghe lén đường truyền (passive on-path),SUCCEEDED,—,"Chụp 2704 byte; thấy plaintext: citizenId, bankAccount, fullName."
+C2,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,SUCCEEDED,—,root/DBA đọc được 3 trường nhạy cảm dạng rõ.
+C2,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,SUCCEEDED,—,"mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount."
+C2,A7,T7,Server-side JavaScript injection ($where),SUCCEEDED,—,Server thực thi JavaScript do client gửi trong $where.
+C2,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",SUCCEEDED,—,"Handler vulnerableEmployeeLookup trả về EMP000001 với payload {""$ne"": null}."
+C2,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),SUCCEEDED,—,Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.
+C3,A1,T1,Đọc dữ liệu không xác thực,BLOCKED,Authentication (SCRAM-SHA-256),Command find requires authentication
+C3,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",BLOCKED,Least-privilege custom role,"salaries: not authorized on secure_hr_db to execute command { find: ""salaries"", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(""717686d8-ebbd-43a4-b812-784253427954"") }, $db: ""secure_hr_db"" }; drop: not authorized on secure_hr_db to execute command { drop: ""attack_canary"", lsid: { id: UUID(""36874bd8-70e8-488b-8d29-b5e58ab97d6a"") }, $db: ""secure_hr_db"" }"
+C3,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,SUCCEEDED,—,hr_staff đọc được citizenId/salary/bankAccount dạng rõ.
+C3,A4,T4,Nghe lén đường truyền (passive on-path),BLOCKED,TLS (requireTLS),Chụp 13272 byte bản ghi TLS; không có marker plaintext nào.
+C3,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,SUCCEEDED,—,root/DBA đọc được 3 trường nhạy cảm dạng rõ.
+C3,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,SUCCEEDED,—,"mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount."
+C3,A7,T7,Server-side JavaScript injection ($where),SUCCEEDED,—,Server thực thi JavaScript do client gửi trong $where.
+C3,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",SUCCEEDED,—,"Handler vulnerableEmployeeLookup trả về EMP000001 với payload {""$ne"": null}."
+C3,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),SUCCEEDED,—,Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.
+C4,A1,T1,Đọc dữ liệu không xác thực,BLOCKED,Authentication (SCRAM-SHA-256),Command find requires authentication
+C4,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",BLOCKED,Least-privilege custom role,"salaries: not authorized on secure_hr_db to execute command { find: ""salaries"", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(""ebcc8675-ae5b-4448-8e27-46e8658bf313"") }, $db: ""secure_hr_db"" }; drop: not authorized on secure_hr_db to execute command { drop: ""attack_canary"", lsid: { id: UUID(""92654516-6fab-40f9-b7be-a85c46e5f196"") }, $db: ""secure_hr_db"" }"
+C4,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,BLOCKED,CSFLE + RBAC trên key vault,"Chỉ thấy BSON Binary subtype 6; giải mã thất bại: not authorized on encryption to execute command { find: ""__keyVault"", filter: { $or: [ { _id: { $in: [ UUID(""d3b4d349-87d8-484c-a03a-4bc5675c72e7"") ] } }, { keyAltNames: { $in: [] } } ] }, readConcern: { level: ""majority"
+C4,A4,T4,Nghe lén đường truyền (passive on-path),BLOCKED,TLS (requireTLS),Chụp 13516 byte bản ghi TLS; không có marker plaintext nào.
+C4,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,BLOCKED,Explicit CSFLE,root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true.
+C4,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,BLOCKED,Explicit CSFLE,Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa).
+C4,A7,T7,Server-side JavaScript injection ($where),SUCCEEDED,—,Server thực thi JavaScript do client gửi trong $where.
+C4,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",SUCCEEDED,—,"Handler vulnerableEmployeeLookup trả về EMP000001 với payload {""$ne"": null}."
+C4,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),SUCCEEDED,—,Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.
+C5,A1,T1,Đọc dữ liệu không xác thực,BLOCKED,Authentication (SCRAM-SHA-256),Command find requires authentication
+C5,A2,T2,"Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",BLOCKED,Least-privilege custom role,"salaries: not authorized on secure_hr_db to execute command { find: ""salaries"", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(""b1673512-fb40-457a-8722-10e0c8f9508e"") }, $db: ""secure_hr_db"" }; drop: not authorized on secure_hr_db to execute command { drop: ""attack_canary"", lsid: { id: UUID(""2c8beed7-1eed-4c43-a694-cfd2631ff6c5"") }, $db: ""secure_hr_db"" }"
+C5,A3,T2/T5,Nhân viên quyền thấp đọc citizenId/salary/bankAccount,BLOCKED,RBAC + view employees_directory,"find trên employees bị từ chối; view chỉ trả về: _id, employeeCode, fullName, departmentId, email, phone, active, createdAt"
+C5,A4,T4,Nghe lén đường truyền (passive on-path),BLOCKED,TLS (requireTLS),Chụp 13516 byte bản ghi TLS; không có marker plaintext nào.
+C5,A5,T5,DBA/root hoặc server bị chiếm đọc trường nhạy cảm,BLOCKED,Explicit CSFLE,root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true.
+C5,A6,T5,Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth,BLOCKED,Explicit CSFLE,Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa).
+C5,A7,T7,Server-side JavaScript injection ($where),BLOCKED,security.javascriptEnabled=false,no globalScriptEngine in $where parsing
+C5,A8,T7,"NoSQL operator injection ({""$ne"": null}) qua API",BLOCKED,Input validation tầng ứng dụng,Operator or dotted key '$ne' is not allowed at body.code.
+C5,A9,T8,Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa),BLOCKED,$jsonSchema validator (bsonType binData),Document failed validation

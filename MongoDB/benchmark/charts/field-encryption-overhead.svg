@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827">Overhead của mã hóa trường: C3 so với C4</text>
+  <text transform="translate(28 360) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Average latency (ms)</text>
+  <line x1="105" y1="620" x2="1240" y2="620" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="624" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">0.000</text>
+<line x1="105" y1="513" x2="1240" y2="513" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="517" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">1.200</text>
+<line x1="105" y1="406" x2="1240" y2="406" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="410" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">2.400</text>
+<line x1="105" y1="299" x2="1240" y2="299" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="303" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">3.600</text>
+<line x1="105" y1="192" x2="1240" y2="192" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">4.800</text>
+<line x1="105" y1="85" x2="1240" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="89" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">6.000</text>
+<text x="388.75" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W5</text>
+<text x="956.25" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W10</text>
+<line x1="105" y1="85" x2="105" y2="620" stroke="#374151"/>
+<line x1="105" y1="620" x2="1240" y2="620" stroke="#374151"/>
+<rect x="168.42499999999998" y="394.2633716077662" width="219.32500000000002" height="225.7366283922338" rx="2" fill="#7c3aed"/>
+<rect x="735.925" y="182.115344616558" width="219.32500000000002" height="437.884655383442" rx="2" fill="#7c3aed"/>
+<rect x="389.75" y="378.7755759164398" width="219.32500000000002" height="241.22442408356022" rx="2" fill="#dc2626"/>
+<rect x="957.25" y="142.32142857142856" width="219.32500000000002" height="477.67857142857144" rx="2" fill="#dc2626"/>
+  <rect x="540" y="55" width="14" height="14" rx="2" fill="#7c3aed"/><text x="560" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C3</text>
+<rect x="645" y="55" width="14" height="14" rx="2" fill="#dc2626"/><text x="665" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C4</text>
+  <text x="1260" y="704" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#6b7280">Nguồn: benchmark-summary.json</text>
+</svg>

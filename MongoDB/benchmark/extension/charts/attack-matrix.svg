@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1564" height="714" viewBox="0 0 1564 714">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Ma trận tấn công thực nghiệm C0–C5</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >Mỗi ô: kết quả thật khi chạy tấn công trên cấu hình được dựng mới và seed cùng dataset</text>
+<text x="675" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C0</text>
+<text x="829" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C1</text>
+<text x="983" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C2</text>
+<text x="1137" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C3</text>
+<text x="1291" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C4</text>
+<text x="1445" y="106" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#191919" text-anchor="middle" >C5</text>
+<text x="40" y="142" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A1 · T1</text>
+<text x="40" y="161" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Đọc dữ liệu không xác thực</text>
+<rect x="600" y="120" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="146" r="10" fill="#dc3c3d"/>
+<text x="624" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="120" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="778" cy="146" r="10" fill="#0aac23"/>
+<text x="778" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="796" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="908" y="120" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="932" cy="146" r="10" fill="#0aac23"/>
+<text x="932" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="950" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1062" y="120" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1086" cy="146" r="10" fill="#0aac23"/>
+<text x="1086" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1104" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1216" y="120" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="146" r="10" fill="#0aac23"/>
+<text x="1240" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="120" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="146" r="10" fill="#0aac23"/>
+<text x="1394" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A2 · T2</text>
+<text x="40" y="217" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)</text>
+<rect x="600" y="176" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="202" r="10" fill="#dc3c3d"/>
+<text x="624" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="176" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="202" r="10" fill="#dc3c3d"/>
+<text x="778" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="176" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="932" cy="202" r="10" fill="#0aac23"/>
+<text x="932" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="950" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1062" y="176" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1086" cy="202" r="10" fill="#0aac23"/>
+<text x="1086" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1104" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1216" y="176" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="202" r="10" fill="#0aac23"/>
+<text x="1240" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="176" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="202" r="10" fill="#0aac23"/>
+<text x="1394" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="207" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A3 · T2/T5</text>
+<text x="40" y="273" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Nhân viên quyền thấp đọc citizenId/salary/bankAccount</text>
+<rect x="600" y="232" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="258" r="10" fill="#dc3c3d"/>
+<text x="624" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="232" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="258" r="10" fill="#dc3c3d"/>
+<text x="778" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="232" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="258" r="10" fill="#dc3c3d"/>
+<text x="932" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="232" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="258" r="10" fill="#dc3c3d"/>
+<text x="1086" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="232" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="258" r="10" fill="#0aac23"/>
+<text x="1240" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="232" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="258" r="10" fill="#0aac23"/>
+<text x="1394" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="263" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="310" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A4 · T4</text>
+<text x="40" y="329" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Nghe lén đường truyền (passive on-path)</text>
+<rect x="600" y="288" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="314" r="10" fill="#dc3c3d"/>
+<text x="624" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="288" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="314" r="10" fill="#dc3c3d"/>
+<text x="778" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="288" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="314" r="10" fill="#dc3c3d"/>
+<text x="932" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="288" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1086" cy="314" r="10" fill="#0aac23"/>
+<text x="1086" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1104" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1216" y="288" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="314" r="10" fill="#0aac23"/>
+<text x="1240" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="288" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="314" r="10" fill="#0aac23"/>
+<text x="1394" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="319" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="366" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A5 · T5</text>
+<text x="40" y="385" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >DBA/root hoặc server bị chiếm đọc trường nhạy cảm</text>
+<rect x="600" y="344" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="370" r="10" fill="#dc3c3d"/>
+<text x="624" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="344" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="370" r="10" fill="#dc3c3d"/>
+<text x="778" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="344" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="370" r="10" fill="#dc3c3d"/>
+<text x="932" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="344" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="370" r="10" fill="#dc3c3d"/>
+<text x="1086" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="344" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="370" r="10" fill="#0aac23"/>
+<text x="1240" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="344" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="370" r="10" fill="#0aac23"/>
+<text x="1394" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="375" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A6 · T5</text>
+<text x="40" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth</text>
+<rect x="600" y="400" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="426" r="10" fill="#dc3c3d"/>
+<text x="624" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="400" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="426" r="10" fill="#dc3c3d"/>
+<text x="778" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="400" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="426" r="10" fill="#dc3c3d"/>
+<text x="932" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="400" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="426" r="10" fill="#dc3c3d"/>
+<text x="1086" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="400" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1240" cy="426" r="10" fill="#0aac23"/>
+<text x="1240" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1258" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<rect x="1370" y="400" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="426" r="10" fill="#0aac23"/>
+<text x="1394" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="431" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="478" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A7 · T7</text>
+<text x="40" y="497" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Server-side JavaScript injection ($where)</text>
+<rect x="600" y="456" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="482" r="10" fill="#dc3c3d"/>
+<text x="624" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="456" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="482" r="10" fill="#dc3c3d"/>
+<text x="778" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="456" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="482" r="10" fill="#dc3c3d"/>
+<text x="932" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="456" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="482" r="10" fill="#dc3c3d"/>
+<text x="1086" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="456" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1240" cy="482" r="10" fill="#dc3c3d"/>
+<text x="1240" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1258" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1370" y="456" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="482" r="10" fill="#0aac23"/>
+<text x="1394" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="487" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A8 · T7</text>
+<text x="40" y="553" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >NoSQL operator injection ({&quot;$ne&quot;: null}) qua API</text>
+<rect x="600" y="512" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="538" r="10" fill="#dc3c3d"/>
+<text x="624" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="512" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="538" r="10" fill="#dc3c3d"/>
+<text x="778" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="512" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="538" r="10" fill="#dc3c3d"/>
+<text x="932" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="512" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="538" r="10" fill="#dc3c3d"/>
+<text x="1086" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="512" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1240" cy="538" r="10" fill="#dc3c3d"/>
+<text x="1240" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1258" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1370" y="512" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="538" r="10" fill="#0aac23"/>
+<text x="1394" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="543" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="590" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="start" >A9 · T8</text>
+<text x="40" y="609" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa)</text>
+<rect x="600" y="568" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="624" cy="594" r="10" fill="#dc3c3d"/>
+<text x="624" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="642" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="754" y="568" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="778" cy="594" r="10" fill="#dc3c3d"/>
+<text x="778" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="796" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="908" y="568" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="932" cy="594" r="10" fill="#dc3c3d"/>
+<text x="932" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="950" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1062" y="568" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1086" cy="594" r="10" fill="#dc3c3d"/>
+<text x="1086" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1104" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1216" y="568" width="150" height="52" rx="4" fill="#fbe4e4"/>
+<circle cx="1240" cy="594" r="10" fill="#dc3c3d"/>
+<text x="1240" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✗</text>
+<text x="1258" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Thành công</text>
+<rect x="1370" y="568" width="150" height="52" rx="4" fill="#e3f6e6"/>
+<circle cx="1394" cy="594" r="10" fill="#0aac23"/>
+<text x="1394" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="1412" y="599" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >Bị chặn</text>
+<text x="40" y="654" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#191919" text-anchor="start" >Số tấn công bị chặn</text>
+<text x="675" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >0/9</text>
+<text x="829" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >1/9</text>
+<text x="983" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >2/9</text>
+<text x="1137" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >3/9</text>
+<text x="1291" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >6/9</text>
+<text x="1445" y="654" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#191919" text-anchor="middle" >9/9</text>
+<text x="1540" y="698" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: benchmark/extension/attack-matrix/attack-matrix.json</text>
+</svg>

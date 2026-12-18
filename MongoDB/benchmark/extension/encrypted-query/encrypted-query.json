@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-11-26T21:07:07.942Z",
+  "server": "C4 (SCRAM-SHA-256 + requireTLS), root identity for all variants",
+  "datasetSize": 10000,
+  "repetitions": 5,
+  "lookupsPerRepetition": {
+    "P": 1000,
+    "D": 1000,
+    "H": 1000,
+    "R": 5
+  },
+  "rows": [
+    {
+      "variant": "P",
+      "label": "Plaintext + index",
+      "lookups": 5000,
+      "meanLatencyMs": 1.0556,
+      "ci95Ms": 0.1316,
+      "p95LatencyMs": 3.361,
+      "p99LatencyMs": 11.708,
+      "slowdownVsPlaintext": 1,
+      "planStage": "IXSCAN",
+      "docsExamined": 1,
+      "avgObjSizeBytes": 295,
+      "dataSizeBytes": 2950000,
+      "totalIndexSizeBytes": 139264,
+      "dataSizeVsPlaintextPercent": 0
+    },
+    {
+      "variant": "D",
+      "label": "CSFLE deterministic + index",
+      "lookups": 5000,
+      "meanLatencyMs": 1.2221,
+      "ci95Ms": 0.1051,
+      "p95LatencyMs": 4.495,
+      "p99LatencyMs": 12.5061,
+      "slowdownVsPlaintext": 1.16,
+      "planStage": "IXSCAN",
+      "docsExamined": 1,
+      "avgObjSizeBytes": 539,
+      "dataSizeBytes": 5390000,
+      "totalIndexSizeBytes": 991232,
+      "dataSizeVsPlaintextPercent": 82.71
+    },
+    {
+      "variant": "H",
+      "label": "CSFLE randomized + HMAC blind index",
+      "lookups": 5000,
+      "meanLatencyMs": 1.4022,
+      "ci95Ms": 0.2228,
+      "p95LatencyMs": 5.4968,
+      "p99LatencyMs": 14.6445,
+      "slowdownVsPlaintext": 1.33,
+      "planStage": "IXSCAN",
+      "docsExamined": 1,
+      "avgObjSizeBytes": 602,
+      "dataSizeBytes": 6020000,
+      "totalIndexSizeBytes": 589824,
+      "dataSizeVsPlaintextPercent": 104.07
+    },
+    {
+      "variant": "R",
+      "label": "CSFLE randomized (C4), client-side scan",
+      "lookups": 25,
+      "meanLatencyMs": 162.5341,
+      "ci95Ms": 79.8931,
+      "p95LatencyMs": 296.4252,
+      "p99LatencyMs": 314.4995,
+      "slowdownVsPlaintext": 153.97,
+      "planStage": "COLLSCAN (client-side decrypt)",
+      "docsExamined": "≈ N/2 trung bình",
+      "avgObjSizeBytes": 539,
+      "dataSizeBytes": 5390000,
+      "totalIndexSizeBytes": 4096,
+      "dataSizeVsPlaintextPercent": 82.71
+    }
+  ],
+  "queryPlans": {
+    "P": {
+      "stage": "IXSCAN",
+      "totalDocsExamined": 1,
+      "totalKeysExamined": 1
+    },
+    "D": {
+      "stage": "IXSCAN",
+      "totalDocsExamined": 1,
+      "totalKeysExamined": 1
+    },
+    "H": {
+      "stage": "IXSCAN",
+      "totalDocsExamined": 1,
+      "totalKeysExamined": 1
+    },
+    "R": {
+      "stage": "COLLSCAN (client-side decrypt)",
+      "totalDocsExamined": "≈ N/2 trung bình",
+      "totalKeysExamined": 0
+    }
+  },
+  "storage": {
+    "P": {
+      "documents": 10000,
+      "avgObjSizeBytes": 295,
+      "dataSizeBytes": 2950000,
+      "storageSizeBytes": 4096,
+      "totalIndexSizeBytes": 139264
+    },
+    "D": {
+      "documents": 10000,
+      "avgObjSizeBytes": 539,
+      "dataSizeBytes": 5390000,
+      "storageSizeBytes": 4096,
+      "totalIndexSizeBytes": 991232
+    },
+    "R": {
+      "documents": 10000,
+      "avgObjSizeBytes": 539,
+      "dataSizeBytes": 5390000,
+      "storageSizeBytes": 4096,
+      "totalIndexSizeBytes": 4096
+    },
+    "H": {
+      "documents": 10000,
+      "avgObjSizeBytes": 602,
+      "dataSizeBytes": 6020000,
+      "storageSizeBytes": 4096,
+      "totalIndexSizeBytes": 589824
+    }
+  },
+  "leakage": {
+    "D": {
+      "exactAuxiliary": {
+        "distinctStoredValues": 20,
+        "distinctPlaintextValues": 20,
+        "recoveredRecords": 10000,
+        "recoveryRatePercent": 100,
+        "blindGuessBaselinePercent": 5.41
+      },
+      "independentAuxiliary": {
+        "distinctStoredValues": 20,
+        "distinctPlaintextValues": 20,
+        "recoveredRecords": 0,
+        "recoveryRatePercent": 0,
+        "blindGuessBaselinePercent": 5.59
+      }
+    },
+    "R": {
+      "exactAuxiliary": {
+        "distinctStoredValues": 10000,
+        "distinctPlaintextValues": 20,
+        "recoveredRecords": 0,
+        "recoveryRatePercent": 0,
+        "blindGuessBaselinePercent": 5.41
+      },
+      "independentAuxiliary": {
+        "distinctStoredValues": 10000,
+        "distinctPlaintextValues": 20,
+        "recoveredRecords": 2,
+        "recoveryRatePercent": 0.02,
+        "blindGuessBaselinePercent": 5.59
+      }
+    },
+    "citizenIdDeterministicDistinct": 10000
+  },
+  "notes": [
+    "D (deterministic) enables server-side equality and index use but maps equal plaintexts to equal ciphertexts.",
+    "H keeps randomized ciphertext for storage; the HMAC tag leaks equality only for the indexed field and needs a separately managed secret.",
+    "R is the C4 design: no server-side predicate on the field, so lookups require scanning and decrypting on the client."
+  ]
+}

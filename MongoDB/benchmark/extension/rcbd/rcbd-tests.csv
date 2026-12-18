@@ -1,0 +1,49 @@
+comparison,layer,workload,blocks,baselineP50Ms,treatmentP50Ms,latencyChangePercent,ci95LowPercent,ci95HighPercent,wilcoxonP,blocksWithIncrease,effectSizeLogRatio,sensitivityMeanChangePercent,sensitivityPairedTP,holmP,verdict,includedInHolmFamily
+C1/C0,Authentication / access control,W1c1,20,0.4482,0.4509,0.205,-3.183,3.905,0.5459,11/20,0.207,7.086,0.4449,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W2c1,20,0.4294,0.4388,2.437,-0.862,4.808,0.2943,13/20,0.18,-3.72,0.1691,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W3c1,20,0.4482,0.4541,0.673,-1.14,5.175,0.4091,10/20,0.284,7.294,0.5783,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W5c1,20,0.4362,0.4449,1.121,-1.85,4.026,0.4749,12/20,0.136,1.01,0.789,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W7c1,20,2.8268,2.8484,-1.729,-4.847,4.904,0.8695,8/20,0.012,-1.451,0.5185,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W8c10,20,1.0514,0.7825,-3.497,-18.288,5.921,0.165,6/20,-0.417,-20.982,0.03841,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W9c10,20,0.8927,0.7433,-2.685,-14.062,5.453,0.2943,8/20,-0.43,-21.205,0.08321,1,Không khác biệt có ý nghĩa,true
+C1/C0,Authentication / access control,W10c1,20,0.8823,0.9134,0.223,-1.266,5.767,0.165,11/20,0.488,9.265,0.2646,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W1c1,20,0.4509,0.4406,0.21,-4.673,2.225,0.7841,10/20,-0.157,-0.822,0.9452,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W2c1,20,0.4388,0.435,0.075,-4.399,1.769,0.768,10/20,0.092,7.296,0.3879,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W3c1,20,0.4541,0.4596,1.087,-3.983,3.677,0.8695,11/20,0.216,104.316,0.3637,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W5c1,20,0.4449,0.4417,0.828,-1.762,4.5,0.6477,13/20,0.161,3.116,0.5789,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W7c1,20,2.8484,2.8218,0.798,-3.539,3.181,0.5459,12/20,0.26,5.797,0.1747,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W8c10,20,0.7825,0.8443,5.504,-8.257,14.886,0.33,12/20,0.304,20.439,0.1327,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W9c10,20,0.7433,0.7287,0.719,-4.615,49.907,0.2455,10/20,0.358,101.028,0.2417,1,Không khác biệt có ý nghĩa,true
+C2/C1,Least-privilege RBAC,W10c1,20,0.9134,0.9022,0.647,-3.889,5.507,0.7562,11/20,0.153,10.629,0.5732,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W1c1,20,0.4406,0.4626,4.145,2.189,9.385,0.03999,15/20,0.266,60.05,0.3728,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W2c1,20,0.435,0.4612,4.772,0.381,7.809,0.05826,14/20,0.203,-4.724,0.5679,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W3c1,20,0.4596,0.4808,5.531,0.767,10.036,0.1536,14/20,-0.129,-53.068,0.3467,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W5c1,20,0.4417,0.4697,3.476,1.641,7.306,0.03999,15/20,0.306,2.746,0.7101,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W7c1,20,2.8218,2.8363,-1.985,-4.84,2.901,0.5217,7/20,-0.197,-3.224,0.5375,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W8c10,20,0.8443,0.9526,2.924,-7.783,20.879,0.5459,12/20,-0.019,-8.787,0.3572,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W9c10,20,0.7287,0.8596,14.159,0.709,22.063,0.1893,14/20,-0.08,-41.676,0.3482,1,Không khác biệt có ý nghĩa,true
+C3/C2,TLS (requireTLS),W10c1,20,0.9022,0.9579,3.055,1.019,6.21,0.1429,16/20,0.113,-13.969,0.403,1,Không khác biệt có ý nghĩa,true
+C4/C3,Explicit CSFLE,W1c1,20,0.4626,0.557,18.395,16.028,23.445,0.0007076,19/20,0.303,-28.83,0.4916,0.02689,Overhead có ý nghĩa,true
+C4/C3,Explicit CSFLE,W2c1,20,0.4612,0.4667,2.033,-1.147,4.312,0.1054,13/20,0.366,7.593,0.06027,1,Không khác biệt có ý nghĩa,true
+C4/C3,Explicit CSFLE,W3c1,20,0.4808,0.4808,0.778,-2.487,3.874,0.498,10/20,0.165,2.287,0.5299,1,Không khác biệt có ý nghĩa,true
+C4/C3,Explicit CSFLE,W5c1,20,0.4697,0.5262,10.884,8.166,13.719,0.00003624,18/20,1.11,25.421,0.1092,0.00145,Overhead có ý nghĩa,true
+C4/C3,Explicit CSFLE,W7c1,20,2.8363,3.2576,12.314,8.997,16.987,0.0003948,18/20,1.025,17.098,0.0005527,0.0154,Overhead có ý nghĩa,true
+C4/C3,Explicit CSFLE,W8c10,20,0.9526,1.0514,5.49,1.098,22.065,0.03999,15/20,0.519,25.18,0.01223,1,Không khác biệt có ý nghĩa,true
+C4/C3,Explicit CSFLE,W9c10,20,0.8596,0.8902,-1.753,-5.887,8.632,0.7562,9/20,0.173,8.816,0.2271,1,Không khác biệt có ý nghĩa,true
+C4/C3,Explicit CSFLE,W10c1,20,0.9579,1.0939,15.766,14.566,17.841,0.0007076,18/20,1.014,19.854,0.01621,0.02689,Overhead có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W1c1,20,0.557,0.5603,0.316,-2.502,1.941,0.8408,11/20,0.006,0.043,0.9892,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W2c1,20,0.4667,0.4707,-0.582,-2.872,3.917,0.7285,9/20,-0.05,-1.44,0.7948,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W3c1,20,0.4808,0.4861,-0.037,-4.652,1.771,0.4091,10/20,-0.167,-5.656,0.1287,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W5c1,20,0.5262,0.5289,1.154,-0.038,3.746,0.5217,13/20,-0.065,-13.991,0.2413,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W7c1,20,3.2576,3.1421,-2.774,-5.564,0.226,0.2024,6/20,-0.222,-1.758,0.7766,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W8c10,20,1.0514,0.9387,-5.409,-12.768,5.834,0.3118,8/20,-0.342,-14.745,0.1954,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W9c10,20,0.8902,0.8254,2.367,-7.462,9.748,0.7562,11/20,-0.072,-3.81,0.7249,1,Không khác biệt có ý nghĩa,true
+C5/C4,"Hardening C5 ($jsonSchema, view, JS off)",W10c1,20,1.0939,1.0884,-0.706,-3.833,1.239,0.4524,8/20,-0.013,-3.778,0.6302,1,Không khác biệt có ý nghĩa,true
+C4/C0,Tổng C4 so với C0,W1c1,20,0.4482,0.557,25.711,18.283,29.498,0.000001907,20/20,2.239,20.976,0.00002055,0.00001526,Overhead có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W2c1,20,0.4294,0.4667,7.572,4.451,10.038,0.002712,17/20,0.657,5.898,0.2677,0.0217,Overhead có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W3c1,20,0.4482,0.4808,9.482,6.266,13.229,0.001017,17/20,0.87,5.237,0.2915,0.008133,Overhead có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W5c1,20,0.4362,0.5262,20.157,16.917,22.45,0.000001907,20/20,1.975,34.222,0.04607,0.00001526,Overhead có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W7c1,20,2.8268,3.2576,10.573,7.715,19.084,0.0003223,16/20,1.045,18.153,0.000304,0.002579,Overhead có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W8c10,20,1.0514,1.0514,14.207,9.455,22.393,0.03999,15/20,0.334,8.663,0.4516,0.3199,Không khác biệt có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W9c10,20,0.8927,0.8902,11.513,-5.796,18.847,0.3118,13/20,0.056,0.53,0.9478,1,Không khác biệt có ý nghĩa,false
+C4/C0,Tổng C4 so với C0,W10c1,20,0.8823,1.0939,22.773,17.389,26.495,0.000001907,20/20,2.408,24.64,0.003886,0.00001526,Overhead có ý nghĩa,false

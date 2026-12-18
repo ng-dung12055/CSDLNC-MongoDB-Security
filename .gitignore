@@ -1,0 +1,24 @@
+# Bí mật và khóa của lab: không bao giờ đưa lên
+.env
+**/.env
+!**/.env.example
+MongoDB/certs/generated/*
+!MongoDB/certs/generated/.gitkeep
+MongoDB/keys/generated/*
+!MongoDB/keys/generated/.gitkeep
+*.key
+*.pem
+*.csr
+*.srl
+*.p12
+*.pfx
+
+# Phụ thuộc và tệp tạm
+node_modules/
+MongoDB/logs/*.jsonl
+.codex-security-scan-temp/
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+npm-debug.log*

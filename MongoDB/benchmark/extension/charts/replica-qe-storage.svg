@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#191919" text-anchor="start" >Chi phí lưu trữ của Queryable Encryption</text>
+<text x="40" y="72" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#666666" text-anchor="start" >QE ghi thêm token vào hai collection metadata (ESC, ECOC) và trường __safeContent__ có index</text>
+<rect x="330" y="84" width="14" height="14" rx="3" fill="#257de0"/><text x="350" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Collection chính</text><rect x="479.2" y="84" width="14" height="14" rx="3" fill="#00b894"/><text x="499.2" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >ESC (metadata QE)</text><rect x="635.6" y="84" width="14" height="14" rx="3" fill="#ee7fac"/><text x="655.6" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >ECOC (metadata QE)</text><rect x="799.2" y="84" width="14" height="14" rx="3" fill="#f2a600"/><text x="819.2" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="start" >Index</text>
+<line x1="330" y1="120" x2="330" y2="360" stroke="#e7e7e7"/>
+<text x="330" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >0 MB</text>
+<line x1="438.2460320064698" y1="120" x2="438.2460320064698" y2="360" stroke="#e7e7e7"/>
+<text x="438.2460320064698" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >10 MB</text>
+<line x1="546.4920640129396" y1="120" x2="546.4920640129396" y2="360" stroke="#e7e7e7"/>
+<text x="546.4920640129396" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >20 MB</text>
+<line x1="654.7380960194095" y1="120" x2="654.7380960194095" y2="360" stroke="#e7e7e7"/>
+<text x="654.7380960194095" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >30 MB</text>
+<line x1="762.9841280258794" y1="120" x2="762.9841280258794" y2="360" stroke="#e7e7e7"/>
+<text x="762.9841280258794" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >40 MB</text>
+<line x1="871.2301600323492" y1="120" x2="871.2301600323492" y2="360" stroke="#e7e7e7"/>
+<text x="871.2301600323492" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >50 MB</text>
+<line x1="979.4761920388189" y1="120" x2="979.4761920388189" y2="360" stroke="#e7e7e7"/>
+<text x="979.4761920388189" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >60 MB</text>
+<line x1="1087.7222240452888" y1="120" x2="1087.7222240452888" y2="360" stroke="#e7e7e7"/>
+<text x="1087.7222240452888" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="middle" >70 MB</text>
+<text x="40" y="162" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >P – plaintext</text>
+<rect x="330" y="140" width="29.932579441908615" height="34" fill="#257de0"/>
+<path d="M361.9325794419086,140 H368.52925979756276 Q372.52925979756276,140 372.52925979756276,144 V170 Q372.52925979756276,174 368.52925979756276,174 H361.9325794419086 Z" fill="#f2a600"/>
+<text x="382.52925979756276" y="163" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >3,9 MB</text>
+<text x="40" y="242" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >D – CSFLE deterministic</text>
+<rect x="330" y="220" width="56.34461125148721" height="34" fill="#257de0"/>
+<path d="M388.3446112514872,220 H412.98668451405035 Q416.98668451405035,220 416.98668451405035,224 V250 Q416.98668451405035,254 412.98668451405035,254 H388.3446112514872 Z" fill="#f2a600"/>
+<text x="426.98668451405035" y="243" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >8,0 MB</text>
+<text x="40" y="322" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >QE – Queryable Encryption</text>
+<rect x="330" y="300" width="257.4657387195082" height="34" fill="#257de0"/>
+<rect x="589.4657387195082" y="300" width="81.0035985727211" height="34" fill="#00b894"/>
+<rect x="672.4693372922293" y="300" width="183.7052688198196" height="34" fill="#ee7fac"/>
+<path d="M858.1746061120489,300 H1068.8571428571427 Q1072.8571428571427,300 1072.8571428571427,304 V330 Q1072.8571428571427,334 1068.8571428571427,334 H858.1746061120489 Z" fill="#f2a600"/>
+<text x="1082.8571428571427" y="323" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#191919" text-anchor="start" >68,6 MB</text>
+<text x="720" y="432" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#666666" text-anchor="middle" >Dung lượng dữ liệu + index cho cùng 10.000 nhân viên</text>
+<text x="1256" y="444" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end" >Nguồn: benchmark/extension/replica-qe/replica-qe.json</text>
+</svg>

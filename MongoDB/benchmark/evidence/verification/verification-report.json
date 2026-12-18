@@ -1,0 +1,57 @@
+{
+  "startedAt": "2026-08-22T11:24:05.003Z",
+  "completedAt": "2026-08-22T11:27:27.759Z",
+  "status": "PASS",
+  "freshConfigurationSmoke": [
+    {
+      "config": "C0",
+      "employeeCount": 10000,
+      "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "rawFileCount": 12
+    },
+    {
+      "config": "C1",
+      "employeeCount": 10000,
+      "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "rawFileCount": 12
+    },
+    {
+      "config": "C2",
+      "employeeCount": 10000,
+      "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "rawFileCount": 12
+    },
+    {
+      "config": "C3",
+      "employeeCount": 10000,
+      "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "rawFileCount": 12
+    },
+    {
+      "config": "C4",
+      "employeeCount": 10000,
+      "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "rawFileCount": 12
+    }
+  ],
+  "mainBenchmark": {
+    "rawCounts": {
+      "C0": 160,
+      "C1": 160,
+      "C2": 160,
+      "C3": 160,
+      "C4": 160
+    },
+    "summaryRows": 80,
+    "operationErrors": 0
+  },
+  "securityTests": {
+    "passed": 15,
+    "total": 15
+  },
+  "charts": {
+    "png": 9,
+    "svg": 9
+  },
+  "dependencyAudit": "npm audit --omit=dev --audit-level=high passed"
+}

@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-17T13:50:51.544Z",
+  "scriptRevision": 1,
+  "config": "C5",
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "totalRamGiB": 23.338,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0",
+    "libmongocrypt": "1.20.1"
+  },
+  "actors": {
+    "app": "application_user (C5: find/insert/update/remove on employees; find on encryption.__keyVault; local KMS key on the client)",
+    "hr_manager": "hr_manager (C5: find/insert/update/remove on employees; find on encryption.__keyVault; local KMS key on the client)"
+  },
+  "verifier": "hr_manager ClientEncryption",
+  "classification": "RISK_CONFIRMED = the server executed the operation (residual risk observed); REJECTED = refused with code 13, 121 or 166; ERROR = other error; NOT_APPLIED = accepted but nothing changed",
+  "scope": "Canary documents only, every filter restricted to the run prefix; one standalone C5 container; three sensitive fields share one DEK (keyAltName secure-hr-csfle-data-key)",
+  "results": [
+    {
+      "actor": "app",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields passes $jsonSchema",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with BinData subtype 0 accepted by the validator. hr_manager decrypt of salary threw: decryption expected BSON binary subtype 6, got 0"
+    },
+    {
+      "actor": "app",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged ciphertext, first byte 0xff",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "actor": "app",
+      "id": "WPM2b",
+      "question": "Overwrite salary with forged ciphertext, first byte 0x02",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary threw: not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+    },
+    {
+      "actor": "app",
+      "id": "WPM3a",
+      "question": "Swap ciphertext between fields of one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypts salary and gets the citizenId value."
+    },
+    {
+      "actor": "app",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypts B.salary without error and gets A's salary (one DEK, ciphertext not bound to the document)."
+    },
+    {
+      "actor": "app",
+      "id": "WPM4",
+      "question": "Bulk ciphertext swap through aggregation $merge into employees",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "actor": "app",
+      "id": "WPM5",
+      "question": "deleteMany on employee documents (restricted to this actor's canaries)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "deletedCount=8 of 8 canaries."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields passes $jsonSchema",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with BinData subtype 0 accepted by the validator. hr_manager decrypt of salary threw: decryption expected BSON binary subtype 6, got 0"
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged ciphertext, first byte 0xff",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM2b",
+      "question": "Overwrite salary with forged ciphertext, first byte 0x02",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary threw: not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM3a",
+      "question": "Swap ciphertext between fields of one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypts salary and gets the citizenId value."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypts B.salary without error and gets A's salary (one DEK, ciphertext not bound to the document)."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM4",
+      "question": "Bulk ciphertext swap through aggregation $merge into employees",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "actor": "hr_manager",
+      "id": "WPM5",
+      "question": "deleteMany on employee documents (restricted to this actor's canaries)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "deletedCount=8 of 8 canaries."
+    }
+  ],
+  "cleanup": {
+    "removedRemainingCanaries": 0,
+    "baselineCount": 10000,
+    "finalCount": 10000,
+    "restored": true
+  }
+}

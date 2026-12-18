@@ -1,0 +1,76 @@
+services:
+  mongo1:
+    image: mongo:8.0.13-noble
+    container_name: mongo1
+    hostname: mongo1
+    restart: "no"
+    entrypoint: ["bash", "-c", "cp /etc/mongodb/rs/keyfile /tmp/rs-keyfile && chown 999:999 /tmp/rs-keyfile && chmod 400 /tmp/rs-keyfile && exec docker-entrypoint.sh mongod --config /etc/mongod.conf"]
+    ports:
+      - "127.0.0.1:${RS_HOST_PORT_1:-27037}:27017"
+    volumes:
+      - mongo1-data:/data/db
+      - ./mongod.conf:/etc/mongod.conf:ro
+      - ../../certs/generated:/etc/mongodb/tls:ro
+      - ../../keys/generated/rs-keyfile:/etc/mongodb/rs/keyfile:ro
+    cpus: "${MONGO_CPU_LIMIT:-2.0}"
+    mem_limit: "${MONGO_MEMORY_LIMIT:-4g}"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--tls", "--tlsCAFile", "/etc/mongodb/tls/ca.crt", "--host", "localhost", "--eval", "quit(db.adminCommand({ping:1}).ok ? 0 : 2)"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+    networks: [secure-lab, host-lab]
+  mongo2:
+    image: mongo:8.0.13-noble
+    container_name: mongo2
+    hostname: mongo2
+    restart: "no"
+    entrypoint: ["bash", "-c", "cp /etc/mongodb/rs/keyfile /tmp/rs-keyfile && chown 999:999 /tmp/rs-keyfile && chmod 400 /tmp/rs-keyfile && exec docker-entrypoint.sh mongod --config /etc/mongod.conf"]
+    ports:
+      - "127.0.0.1:${RS_HOST_PORT_2:-27038}:27017"
+    volumes:
+      - mongo2-data:/data/db
+      - ./mongod.conf:/etc/mongod.conf:ro
+      - ../../certs/generated:/etc/mongodb/tls:ro
+      - ../../keys/generated/rs-keyfile:/etc/mongodb/rs/keyfile:ro
+    cpus: "${MONGO_CPU_LIMIT:-2.0}"
+    mem_limit: "${MONGO_MEMORY_LIMIT:-4g}"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--tls", "--tlsCAFile", "/etc/mongodb/tls/ca.crt", "--host", "localhost", "--eval", "quit(db.adminCommand({ping:1}).ok ? 0 : 2)"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+    networks: [secure-lab, host-lab]
+  mongo3:
+    image: mongo:8.0.13-noble
+    container_name: mongo3
+    hostname: mongo3
+    restart: "no"
+    entrypoint: ["bash", "-c", "cp /etc/mongodb/rs/keyfile /tmp/rs-keyfile && chown 999:999 /tmp/rs-keyfile && chmod 400 /tmp/rs-keyfile && exec docker-entrypoint.sh mongod --config /etc/mongod.conf"]
+    ports:
+      - "127.0.0.1:${RS_HOST_PORT_3:-27039}:27017"
+    volumes:
+      - mongo3-data:/data/db
+      - ./mongod.conf:/etc/mongod.conf:ro
+      - ../../certs/generated:/etc/mongodb/tls:ro
+      - ../../keys/generated/rs-keyfile:/etc/mongodb/rs/keyfile:ro
+    cpus: "${MONGO_CPU_LIMIT:-2.0}"
+    mem_limit: "${MONGO_MEMORY_LIMIT:-4g}"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--tls", "--tlsCAFile", "/etc/mongodb/tls/ca.crt", "--host", "localhost", "--eval", "quit(db.adminCommand({ping:1}).ok ? 0 : 2)"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+    networks: [secure-lab, host-lab]
+
+networks:
+  secure-lab:
+    driver: bridge
+    internal: true
+  host-lab:
+    driver: bridge
+
+volumes:
+  mongo1-data:
+  mongo2-data:
+  mongo3-data:

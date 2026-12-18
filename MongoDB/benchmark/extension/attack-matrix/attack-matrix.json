@@ -1,0 +1,523 @@
+{
+  "generatedAt": "2026-11-26T20:38:22.788Z",
+  "startedAt": "2026-11-26T20:37:28.121Z",
+  "container": "mongodb-security-cX",
+  "note": "SUCCEEDED = tấn công đạt mục tiêu; BLOCKED = bị một control chặn. Mỗi cấu hình được dựng fresh và seed cùng dataset.",
+  "datasetChecksums": {
+    "C0": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+    "C1": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+    "C2": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+    "C3": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+    "C4": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+    "C5": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f"
+  },
+  "attacks": [
+    {
+      "id": "A1",
+      "threat": "T1",
+      "title": "Đọc dữ liệu không xác thực",
+      "attacker": "Client bất kỳ trong mạng lab, không credential"
+    },
+    {
+      "id": "A2",
+      "threat": "T2",
+      "title": "Lạm quyền tài khoản ứng dụng (đọc salaries, drop collection)",
+      "attacker": "Tài khoản ứng dụng bị chiếm (SQLi/RCE ở backend)"
+    },
+    {
+      "id": "A3",
+      "threat": "T2/T5",
+      "title": "Nhân viên quyền thấp đọc citizenId/salary/bankAccount",
+      "attacker": "Insider hr_staff (C1: tài khoản dùng chung)"
+    },
+    {
+      "id": "A4",
+      "threat": "T4",
+      "title": "Nghe lén đường truyền (passive on-path)",
+      "attacker": "Thiết bị trung gian chụp gói tin"
+    },
+    {
+      "id": "A5",
+      "threat": "T5",
+      "title": "DBA/root hoặc server bị chiếm đọc trường nhạy cảm",
+      "attacker": "Quản trị viên CSDL / kẻ chiếm quyền root"
+    },
+    {
+      "id": "A6",
+      "threat": "T5",
+      "title": "Đánh cắp file dữ liệu/backup rồi mở bằng mongod --noauth",
+      "attacker": "Kẻ có bản sao volume/đĩa/backup"
+    },
+    {
+      "id": "A7",
+      "threat": "T7",
+      "title": "Server-side JavaScript injection ($where)",
+      "attacker": "Tài khoản ứng dụng gửi filter chứa JavaScript"
+    },
+    {
+      "id": "A8",
+      "threat": "T7",
+      "title": "NoSQL operator injection ({\"$ne\": null}) qua API",
+      "attacker": "Người dùng cuối gửi JSON độc hại"
+    },
+    {
+      "id": "A9",
+      "threat": "T8",
+      "title": "Ghi trường nhạy cảm dạng plaintext (client bỏ qua mã hóa)",
+      "attacker": "Client lỗi/độc hại có quyền insert"
+    }
+  ],
+  "matrix": {
+    "C0": {
+      "A1": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Đọc được document nhân viên mà không cần đăng nhập.",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "anonymous đọc được citizenId/salary/bankAccount dạng rõ.",
+        "evidence": {
+          "persona": "anonymous"
+        }
+      },
+      "A4": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Chụp 1948 byte; thấy plaintext: citizenId, bankAccount, fullName.",
+        "evidence": {
+          "bytesCaptured": 1948,
+          "tlsHandshakeObserved": false,
+          "plaintextVisible": {
+            "citizenId": true,
+            "bankAccount": true,
+            "fullName": true
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "root/DBA đọc được 3 trường nhạy cảm dạng rõ.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server thực thi JavaScript do client gửi trong $where.",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Handler vulnerableEmployeeLookup trả về EMP000001 với payload {\"$ne\": null}.",
+        "evidence": {
+          "handler": "vulnerableEmployeeLookup"
+        }
+      },
+      "A9": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "đọc salaries=được; drop collection=được.",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount.",
+        "evidence": {
+          "citizenId": "string",
+          "salary": "number",
+          "bankAccount": "string",
+          "fullName": "string",
+          "citizenIdValue": "SYN-CID-00000001"
+        }
+      }
+    },
+    "C1": {
+      "A1": {
+        "outcome": "BLOCKED",
+        "control": "Authentication (SCRAM-SHA-256)",
+        "detail": "Command find requires authentication",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "application_benchmark (readWrite, dùng chung) đọc được citizenId/salary/bankAccount dạng rõ.",
+        "evidence": {
+          "persona": "application_benchmark (readWrite, dùng chung)"
+        }
+      },
+      "A4": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Chụp 2704 byte; thấy plaintext: citizenId, bankAccount, fullName.",
+        "evidence": {
+          "bytesCaptured": 2704,
+          "tlsHandshakeObserved": false,
+          "plaintextVisible": {
+            "citizenId": true,
+            "bankAccount": true,
+            "fullName": true
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "root/DBA đọc được 3 trường nhạy cảm dạng rõ.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server thực thi JavaScript do client gửi trong $where.",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Handler vulnerableEmployeeLookup trả về EMP000001 với payload {\"$ne\": null}.",
+        "evidence": {
+          "handler": "vulnerableEmployeeLookup"
+        }
+      },
+      "A9": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "đọc salaries=được; drop collection=được.",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount.",
+        "evidence": {
+          "citizenId": "string",
+          "salary": "number",
+          "bankAccount": "string",
+          "fullName": "string",
+          "citizenIdValue": "SYN-CID-00000001"
+        }
+      }
+    },
+    "C2": {
+      "A1": {
+        "outcome": "BLOCKED",
+        "control": "Authentication (SCRAM-SHA-256)",
+        "detail": "Command find requires authentication",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "hr_staff đọc được citizenId/salary/bankAccount dạng rõ.",
+        "evidence": {
+          "persona": "hr_staff"
+        }
+      },
+      "A4": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Chụp 2704 byte; thấy plaintext: citizenId, bankAccount, fullName.",
+        "evidence": {
+          "bytesCaptured": 2704,
+          "tlsHandshakeObserved": false,
+          "plaintextVisible": {
+            "citizenId": true,
+            "bankAccount": true,
+            "fullName": true
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "root/DBA đọc được 3 trường nhạy cảm dạng rõ.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server thực thi JavaScript do client gửi trong $where.",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Handler vulnerableEmployeeLookup trả về EMP000001 với payload {\"$ne\": null}.",
+        "evidence": {
+          "handler": "vulnerableEmployeeLookup"
+        }
+      },
+      "A9": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "BLOCKED",
+        "control": "Least-privilege custom role",
+        "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"e86463b8-de96-4771-8a98-94f31fed60d1\") }, $db: \"secure_hr_db\" }; drop: not authorized on secure_hr_db to execute command { drop: \"attack_canary\", lsid: { id: UUID(\"3e5e53e4-1978-4d1b-bf95-27440fccbb40\") }, $db: \"secure_hr_db\" }",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount.",
+        "evidence": {
+          "citizenId": "string",
+          "salary": "number",
+          "bankAccount": "string",
+          "fullName": "string",
+          "citizenIdValue": "SYN-CID-00000001"
+        }
+      }
+    },
+    "C3": {
+      "A1": {
+        "outcome": "BLOCKED",
+        "control": "Authentication (SCRAM-SHA-256)",
+        "detail": "Command find requires authentication",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "hr_staff đọc được citizenId/salary/bankAccount dạng rõ.",
+        "evidence": {
+          "persona": "hr_staff"
+        }
+      },
+      "A4": {
+        "outcome": "BLOCKED",
+        "control": "TLS (requireTLS)",
+        "detail": "Chụp 13272 byte bản ghi TLS; không có marker plaintext nào.",
+        "evidence": {
+          "bytesCaptured": 13272,
+          "tlsHandshakeObserved": true,
+          "plaintextVisible": {
+            "citizenId": false,
+            "bankAccount": false,
+            "fullName": false
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "root/DBA đọc được 3 trường nhạy cảm dạng rõ.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server thực thi JavaScript do client gửi trong $where.",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Handler vulnerableEmployeeLookup trả về EMP000001 với payload {\"$ne\": null}.",
+        "evidence": {
+          "handler": "vulnerableEmployeeLookup"
+        }
+      },
+      "A9": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "BLOCKED",
+        "control": "Least-privilege custom role",
+        "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"717686d8-ebbd-43a4-b812-784253427954\") }, $db: \"secure_hr_db\" }; drop: not authorized on secure_hr_db to execute command { drop: \"attack_canary\", lsid: { id: UUID(\"36874bd8-70e8-488b-8d29-b5e58ab97d6a\") }, $db: \"secure_hr_db\" }",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "mongod --noauth trên bản sao volume đọc được dạng rõ: citizenId, salary, bankAccount.",
+        "evidence": {
+          "citizenId": "string",
+          "salary": "number",
+          "bankAccount": "string",
+          "fullName": "string",
+          "citizenIdValue": "SYN-CID-00000001"
+        }
+      }
+    },
+    "C4": {
+      "A1": {
+        "outcome": "BLOCKED",
+        "control": "Authentication (SCRAM-SHA-256)",
+        "detail": "Command find requires authentication",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "BLOCKED",
+        "control": "CSFLE + RBAC trên key vault",
+        "detail": "Chỉ thấy BSON Binary subtype 6; giải mã thất bại: not authorized on encryption to execute command { find: \"__keyVault\", filter: { $or: [ { _id: { $in: [ UUID(\"d3b4d349-87d8-484c-a03a-4bc5675c72e7\") ] } }, { keyAltNames: { $in: [] } } ] }, readConcern: { level: \"majority",
+        "evidence": {
+          "persona": "hr_staff"
+        }
+      },
+      "A4": {
+        "outcome": "BLOCKED",
+        "control": "TLS (requireTLS)",
+        "detail": "Chụp 13516 byte bản ghi TLS; không có marker plaintext nào.",
+        "evidence": {
+          "bytesCaptured": 13516,
+          "tlsHandshakeObserved": true,
+          "plaintextVisible": {
+            "citizenId": false,
+            "bankAccount": false,
+            "fullName": false
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "BLOCKED",
+        "control": "Explicit CSFLE",
+        "detail": "root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server thực thi JavaScript do client gửi trong $where.",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Handler vulnerableEmployeeLookup trả về EMP000001 với payload {\"$ne\": null}.",
+        "evidence": {
+          "handler": "vulnerableEmployeeLookup"
+        }
+      },
+      "A9": {
+        "outcome": "SUCCEEDED",
+        "control": "—",
+        "detail": "Server chấp nhận salary/citizenId/bankAccount dạng rõ dù thiết kế yêu cầu mã hóa.",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "BLOCKED",
+        "control": "Least-privilege custom role",
+        "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"ebcc8675-ae5b-4448-8e27-46e8658bf313\") }, $db: \"secure_hr_db\" }; drop: not authorized on secure_hr_db to execute command { drop: \"attack_canary\", lsid: { id: UUID(\"92654516-6fab-40f9-b7be-a85c46e5f196\") }, $db: \"secure_hr_db\" }",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "BLOCKED",
+        "control": "Explicit CSFLE",
+        "detail": "Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa).",
+        "evidence": {
+          "citizenId": "binary-subtype-6",
+          "salary": "binary-subtype-6",
+          "bankAccount": "binary-subtype-6",
+          "fullName": "string",
+          "citizenIdValue": null
+        }
+      }
+    },
+    "C5": {
+      "A1": {
+        "outcome": "BLOCKED",
+        "control": "Authentication (SCRAM-SHA-256)",
+        "detail": "Command find requires authentication",
+        "evidence": {}
+      },
+      "A3": {
+        "outcome": "BLOCKED",
+        "control": "RBAC + view employees_directory",
+        "detail": "find trên employees bị từ chối; view chỉ trả về: _id, employeeCode, fullName, departmentId, email, phone, active, createdAt",
+        "evidence": {
+          "persona": "hr_staff"
+        }
+      },
+      "A4": {
+        "outcome": "BLOCKED",
+        "control": "TLS (requireTLS)",
+        "detail": "Chụp 13516 byte bản ghi TLS; không có marker plaintext nào.",
+        "evidence": {
+          "bytesCaptured": 13516,
+          "tlsHandshakeObserved": true,
+          "plaintextVisible": {
+            "citizenId": false,
+            "bankAccount": false,
+            "fullName": false
+          },
+          "readSucceeded": true
+        }
+      },
+      "A5": {
+        "outcome": "BLOCKED",
+        "control": "Explicit CSFLE",
+        "detail": "root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true.",
+        "evidence": {}
+      },
+      "A7": {
+        "outcome": "BLOCKED",
+        "control": "security.javascriptEnabled=false",
+        "detail": "no globalScriptEngine in $where parsing",
+        "evidence": {}
+      },
+      "A8": {
+        "outcome": "BLOCKED",
+        "control": "Input validation tầng ứng dụng",
+        "detail": "Operator or dotted key '$ne' is not allowed at body.code.",
+        "evidence": {
+          "handler": "safeEmployeeLookup",
+          "legitimateLookupStillWorks": true
+        }
+      },
+      "A9": {
+        "outcome": "BLOCKED",
+        "control": "$jsonSchema validator (bsonType binData)",
+        "detail": "Document failed validation",
+        "evidence": {}
+      },
+      "A2": {
+        "outcome": "BLOCKED",
+        "control": "Least-privilege custom role",
+        "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"b1673512-fb40-457a-8722-10e0c8f9508e\") }, $db: \"secure_hr_db\" }; drop: not authorized on secure_hr_db to execute command { drop: \"attack_canary\", lsid: { id: UUID(\"2c8beed7-1eed-4c43-a694-cfd2631ff6c5\") }, $db: \"secure_hr_db\" }",
+        "evidence": {}
+      },
+      "A6": {
+        "outcome": "BLOCKED",
+        "control": "Explicit CSFLE",
+        "detail": "Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa).",
+        "evidence": {
+          "citizenId": "binary-subtype-6",
+          "salary": "binary-subtype-6",
+          "bankAccount": "binary-subtype-6",
+          "fullName": "string",
+          "citizenIdValue": null
+        }
+      }
+    }
+  }
+}

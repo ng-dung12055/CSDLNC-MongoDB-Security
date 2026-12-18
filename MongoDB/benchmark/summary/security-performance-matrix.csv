@@ -1,0 +1,6 @@
+config,authentication,rbac,tls,fieldEncryption,securityChecklist,implementedControls,metricBasis,averageLatencyMs,p95LatencyMs,throughputOpsPerSecond,mongoCpuAveragePercent,mongoMemoryAverageMb
+C0,No,No,No,No,0/4,None (isolated baseline only),"W3 READ_BY_INDEX, concurrency=1",2.3029,2.9261,434.1661,51.962,179.29
+C1,Yes,Basic,No,No,1/4,Authentication/access control,"W3 READ_BY_INDEX, concurrency=1",2.3225,3.0031,430.5174,74.083,286.04
+C2,Yes,Least Privilege,No,No,2/4,Authentication; Least-privilege RBAC,"W3 READ_BY_INDEX, concurrency=1",2.4779,3.5257,403.5294,64.5545,271.5636
+C3,Yes,Least Privilege,Yes,No,3/4,Authentication; Least-privilege RBAC; TLS,"W3 READ_BY_INDEX, concurrency=1",2.5356,3.4183,394.2818,84.497,286.96
+C4,Yes,Least Privilege,Yes,Explicit CSFLE,4/4,Authentication; Least-privilege RBAC; TLS; Explicit CSFLE,"W3 READ_BY_INDEX, concurrency=1",2.4931,3.1984,400.9913,55.399,309.76

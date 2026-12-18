@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="640" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111827">Throughput theo cấu hình bảo mật</text>
+  <text transform="translate(28 360) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Operations/second</text>
+  <line x1="105" y1="620" x2="1240" y2="620" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="624" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">0.000</text>
+<line x1="105" y1="513" x2="1240" y2="513" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="517" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">97.6</text>
+<line x1="105" y1="406" x2="1240" y2="406" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="410" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">195.2</text>
+<line x1="105" y1="299" x2="1240" y2="299" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="303" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">292.7</text>
+<line x1="105" y1="192" x2="1240" y2="192" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="196" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">390.3</text>
+<line x1="105" y1="85" x2="1240" y2="85" stroke="#e5e7eb" stroke-width="1"/>
+<text x="93" y="89" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#4b5563">487.9</text>
+<text x="175.9375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W1</text>
+<text x="317.8125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W2</text>
+<text x="459.6875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W3</text>
+<text x="601.5625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W4</text>
+<text x="743.4375" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W5</text>
+<text x="885.3125" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W6</text>
+<text x="1027.1875" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W7</text>
+<text x="1169.0625" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111827">W10</text>
+<line x1="105" y1="85" x2="105" y2="620" stroke="#374151"/>
+<line x1="105" y1="620" x2="1240" y2="620" stroke="#374151"/>
+<rect x="121.60624999999999" y="149.36039438042337" width="20.1325" height="470.6396056195766" rx="2" fill="#6b7280"/>
+<rect x="263.48125" y="149.35436336223586" width="20.1325" height="470.64563663776414" rx="2" fill="#6b7280"/>
+<rect x="405.35625" y="143.91570081558643" width="20.1325" height="476.08429918441357" rx="2" fill="#6b7280"/>
+<rect x="547.23125" y="154.19968337410722" width="20.1325" height="465.8003166258928" rx="2" fill="#6b7280"/>
+<rect x="689.10625" y="156.36788923996676" width="20.1325" height="463.63211076003324" rx="2" fill="#6b7280"/>
+<rect x="830.98125" y="142.3214285714286" width="20.1325" height="477.6785714285714" rx="2" fill="#6b7280"/>
+<rect x="972.85625" y="517.9377371414798" width="20.1325" height="102.06226285852019" rx="2" fill="#6b7280"/>
+<rect x="1114.73125" y="381.8521979346351" width="20.1325" height="238.1478020653649" rx="2" fill="#6b7280"/>
+<rect x="143.73874999999998" y="149.0209028839028" width="20.1325" height="470.9790971160972" rx="2" fill="#2563eb"/>
+<rect x="285.61375" y="147.98280017151257" width="20.1325" height="472.01719982848743" rx="2" fill="#2563eb"/>
+<rect x="427.48875" y="147.91667828120188" width="20.1325" height="472.0833217187981" rx="2" fill="#2563eb"/>
+<rect x="569.3637500000001" y="160.31140755048642" width="20.1325" height="459.6885924495136" rx="2" fill="#2563eb"/>
+<rect x="711.2387500000001" y="157.56203084110012" width="20.1325" height="462.4379691588999" rx="2" fill="#2563eb"/>
+<rect x="853.1137500000001" y="146.26615308558576" width="20.1325" height="473.73384691441424" rx="2" fill="#2563eb"/>
+<rect x="994.9887500000001" y="512.7813262460073" width="20.1325" height="107.21867375399265" rx="2" fill="#2563eb"/>
+<rect x="1136.86375" y="379.9492472141513" width="20.1325" height="240.05075278584872" rx="2" fill="#2563eb"/>
+<rect x="165.87124999999997" y="168.3915464084032" width="20.1325" height="451.6084535915968" rx="2" fill="#0891b2"/>
+<rect x="307.74625" y="160.53203316127428" width="20.1325" height="459.4679668387257" rx="2" fill="#0891b2"/>
+<rect x="449.62125" y="177.51033625309094" width="20.1325" height="442.48966374690906" rx="2" fill="#0891b2"/>
+<rect x="591.49625" y="169.84008732217472" width="20.1325" height="450.1599126778253" rx="2" fill="#0891b2"/>
+<rect x="733.37125" y="164.99279352253285" width="20.1325" height="455.00720647746715" rx="2" fill="#0891b2"/>
+<rect x="875.24625" y="148.65399766834793" width="20.1325" height="471.3460023316521" rx="2" fill="#0891b2"/>
+<rect x="1017.12125" y="518.3406091564076" width="20.1325" height="101.65939084359236" rx="2" fill="#0891b2"/>
+<rect x="1158.9962500000001" y="391.0667164861905" width="20.1325" height="228.9332835138095" rx="2" fill="#0891b2"/>
+<rect x="188.00375" y="177.7179129336185" width="20.1325" height="442.2820870663815" rx="2" fill="#7c3aed"/>
+<rect x="329.87874999999997" y="174.0443649281484" width="20.1325" height="445.9556350718516" rx="2" fill="#7c3aed"/>
+<rect x="471.75374999999997" y="187.6507805787483" width="20.1325" height="432.3492194212517" rx="2" fill="#7c3aed"/>
+<rect x="613.6287500000001" y="183.6351093597304" width="20.1325" height="436.3648906402696" rx="2" fill="#7c3aed"/>
+<rect x="755.5037500000001" y="187.03857740527462" width="20.1325" height="432.9614225947254" rx="2" fill="#7c3aed"/>
+<rect x="897.3787500000001" y="183.54804338807753" width="20.1325" height="436.45195661192247" rx="2" fill="#7c3aed"/>
+<rect x="1039.25375" y="510.74942139118633" width="20.1325" height="109.25057860881368" rx="2" fill="#7c3aed"/>
+<rect x="1181.12875" y="396.7379570251268" width="20.1325" height="223.26204297487322" rx="2" fill="#7c3aed"/>
+<rect x="210.13625" y="221.4041962768993" width="20.1325" height="398.5958037231007" rx="2" fill="#dc2626"/>
+<rect x="352.01125" y="193.4993330523983" width="20.1325" height="426.5006669476017" rx="2" fill="#dc2626"/>
+<rect x="493.88625" y="180.29348666432736" width="20.1325" height="439.70651333567264" rx="2" fill="#dc2626"/>
+<rect x="635.76125" y="214.77533970465748" width="20.1325" height="405.2246602953425" rx="2" fill="#dc2626"/>
+<rect x="777.63625" y="214.78970449343143" width="20.1325" height="405.21029550656857" rx="2" fill="#dc2626"/>
+<rect x="919.51125" y="177.61242494277457" width="20.1325" height="442.38757505722543" rx="2" fill="#dc2626"/>
+<rect x="1061.38625" y="533.2974246066362" width="20.1325" height="86.7025753933638" rx="2" fill="#dc2626"/>
+<rect x="1203.26125" y="415.33915228377293" width="20.1325" height="204.66084771622707" rx="2" fill="#dc2626"/>
+  <rect x="390" y="55" width="14" height="14" rx="2" fill="#6b7280"/><text x="410" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C0</text>
+<rect x="495" y="55" width="14" height="14" rx="2" fill="#2563eb"/><text x="515" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C1</text>
+<rect x="600" y="55" width="14" height="14" rx="2" fill="#0891b2"/><text x="620" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C2</text>
+<rect x="705" y="55" width="14" height="14" rx="2" fill="#7c3aed"/><text x="725" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C3</text>
+<rect x="810" y="55" width="14" height="14" rx="2" fill="#dc2626"/><text x="830" y="67" font-family="Arial, sans-serif" font-size="12" fill="#374151">C4</text>
+  <text x="1260" y="704" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#6b7280">Nguồn: benchmark-summary.json</text>
+</svg>

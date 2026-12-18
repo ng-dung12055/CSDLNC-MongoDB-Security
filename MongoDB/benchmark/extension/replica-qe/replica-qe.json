@@ -1,0 +1,224 @@
+{
+  "generatedAt": "2026-11-26T21:38:30.296Z",
+  "topology": [
+    "mongo1:27017 PRIMARY",
+    "mongo2:27017 SECONDARY",
+    "mongo3:27017 SECONDARY"
+  ],
+  "datasetSize": 10000,
+  "repetitions": 5,
+  "contentionFactor": 8,
+  "rangeOptions": {
+    "min": 0,
+    "max": 100000000,
+    "sparsity": 2,
+    "trimFactor": 6
+  },
+  "seed": {
+    "P": {
+      "documents": 10000,
+      "durationMs": 428.9,
+      "docsPerSecond": 23314.5
+    },
+    "D": {
+      "documents": 10000,
+      "durationMs": 1315.8,
+      "docsPerSecond": 7599.8
+    },
+    "QE": {
+      "documents": 10000,
+      "durationMs": 90172.7,
+      "docsPerSecond": 110.9
+    }
+  },
+  "insertLatency": {
+    "P": {
+      "operations": 2500,
+      "meanMs": 11.5472,
+      "p50Ms": 6.7011,
+      "p95Ms": 37.8746,
+      "ci95Ms": 1.8707
+    },
+    "D": {
+      "operations": 2500,
+      "meanMs": 7.5445,
+      "p50Ms": 6.1925,
+      "p95Ms": 12.4186,
+      "ci95Ms": 2.5085
+    },
+    "QE": {
+      "operations": 2500,
+      "meanMs": 10.3795,
+      "p50Ms": 10.9758,
+      "p95Ms": 12.2121,
+      "ci95Ms": 0.3476
+    }
+  },
+  "equality": {
+    "P": {
+      "operations": 5000,
+      "meanMs": 0.577,
+      "p50Ms": 0.5574,
+      "p95Ms": 0.7253,
+      "ci95Ms": 0.0213
+    },
+    "D": {
+      "operations": 5000,
+      "meanMs": 0.6255,
+      "p50Ms": 0.6045,
+      "p95Ms": 0.7813,
+      "ci95Ms": 0.0211
+    },
+    "QE": {
+      "operations": 5000,
+      "meanMs": 1.1646,
+      "p50Ms": 1.128,
+      "p95Ms": 1.4374,
+      "ci95Ms": 0.0478
+    }
+  },
+  "range": {
+    "P": {
+      "operations": 500,
+      "meanMs": 3.8768,
+      "p50Ms": 3.7399,
+      "p95Ms": 4.8851,
+      "ci95Ms": 0.3405
+    },
+    "QE": {
+      "operations": 500,
+      "meanMs": 22.8349,
+      "p50Ms": 19.7387,
+      "p95Ms": 43.45,
+      "ci95Ms": 5.5594
+    },
+    "averageMatchedDocuments": 1501.3
+  },
+  "rangeNotPossible": {
+    "D": "salary randomized: không có vị từ khoảng trên server"
+  },
+  "plans": {
+    "P": {
+      "totalDocsExamined": 1,
+      "totalKeysExamined": 1,
+      "nReturned": 1
+    },
+    "QE": {
+      "totalDocsExamined": 1,
+      "totalKeysExamined": 1,
+      "nReturned": 1
+    }
+  },
+  "storage": {
+    "P": {
+      "documents": 10000,
+      "avgObjSizeBytes": 295,
+      "dataSizeBytes": 2950000,
+      "totalIndexSizeBytes": 978944
+    },
+    "D": {
+      "documents": 10000,
+      "avgObjSizeBytes": 539,
+      "dataSizeBytes": 5390000,
+      "totalIndexSizeBytes": 2646016
+    },
+    "QE": {
+      "documents": 10000,
+      "avgObjSizeBytes": 2397,
+      "dataSizeBytes": 23970000,
+      "totalIndexSizeBytes": 19832832
+    },
+    "QE_esc": {
+      "documents": 163150,
+      "avgObjSizeBytes": 47,
+      "dataSizeBytes": 7668050,
+      "totalIndexSizeBytes": 0
+    },
+    "QE_ecoc": {
+      "documents": 163150,
+      "avgObjSizeBytes": 105,
+      "dataSizeBytes": 17155850,
+      "totalIndexSizeBytes": 0
+    },
+    "QE_total": {
+      "dataSizeBytes": 48793900,
+      "totalIndexSizeBytes": 19832832
+    }
+  },
+  "leakage": {
+    "salaryFrequencyAttackExactAux": {
+      "distinctStoredValues": 10000,
+      "distinctPlaintextValues": 20,
+      "recoveredRecords": 0,
+      "recoveryRatePercent": 0,
+      "blindGuessBaselinePercent": 5.41
+    },
+    "distinctCitizenIdCiphertexts": 10000,
+    "safeContentTagsPerDocument": 13,
+    "distinctSafeContentTags": 130000
+  },
+  "writeConcern": {
+    "w1": {
+      "operations": 2500,
+      "meanMs": 0.8662,
+      "p50Ms": 0.7532,
+      "p95Ms": 1.4212,
+      "ci95Ms": 0.0925
+    },
+    "majority": {
+      "operations": 2500,
+      "meanMs": 6.5266,
+      "p50Ms": 5.6079,
+      "p95Ms": 10.9941,
+      "ci95Ms": 1.4815
+    }
+  },
+  "security": [
+    {
+      "testId": "RS01",
+      "expected": "3 thành viên khỏe; mỗi node bật keyFile + requireTLS",
+      "actual": "mongo1:27017=PRIMARY, mongo2:27017=SECONDARY, mongo3:27017=SECONDARY; keyFile+requireTLS+JS off trên 3/3 node: true",
+      "status": "PASS"
+    },
+    {
+      "testId": "RS02",
+      "expected": "Đọc không xác thực trên secondary bị từ chối",
+      "actual": "Rejected: Command find requires authentication",
+      "status": "PASS"
+    },
+    {
+      "testId": "RS03",
+      "expected": "Kết nối không TLS tới thành viên bị từ chối",
+      "actual": "Rejected: connection <monitor> to 127.0.0.1:27038 closed",
+      "status": "PASS"
+    },
+    {
+      "testId": "RS04",
+      "expected": "Xác thực nội bộ: __system với keyFile sai bị từ chối, keyFile đúng được chấp nhận",
+      "actual": "keyFile sai: từ chối; keyFile đúng: __system@local",
+      "status": "PASS"
+    },
+    {
+      "testId": "RS05",
+      "expected": "Ghi w:majority được sao chép tới cả hai secondary (đo độ trễ áp dụng)",
+      "actual": "ack w:majority sau 45.6 ms; đọc thấy trên mongo2 sau 110 ms, mongo3 sau 121 ms",
+      "status": "PASS",
+      "lagMs": [
+        110.3,
+        121.4
+      ]
+    },
+    {
+      "testId": "RS06",
+      "expected": "Secondary và oplog chỉ chứa ciphertext của trường QE",
+      "actual": "secondary: citizenId/salary subtype 6 = true; oplog (applyOps): true; __safeContent__ = 13 tag",
+      "status": "PASS"
+    },
+    {
+      "testId": "RS07",
+      "expected": "Tài khoản ứng dụng không đọc được oplog và không cấu hình lại replica set",
+      "actual": "oplog: từ chối; replSetGetConfig: từ chối",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "capturedAt": "2026-08-22T11:26:13.589Z",
+  "host": {
+    "os": "Microsoft Windows 11 Home Single Language 10.0.26200",
+    "platform": "win32",
+    "architecture": "x64",
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "physicalCoreCount": 6,
+    "logicalCoreCount": 12,
+    "totalRamBytes": 25059454976,
+    "totalRamGiB": 23.338,
+    "osArchitecture": "64-bit"
+  },
+  "runtimes": {
+    "node": "v24.14.0",
+    "v8": "13.6.233.17-node.41",
+    "mongodbNodeDriver": "7.5.0",
+    "mongodbClientEncryption": "7.2.1",
+    "dockerClient": "29.6.2",
+    "dockerServer": "29.6.2",
+    "dockerCompose": "5.3.1",
+    "mongosh": "2.5.8",
+    "mongodbServer": "8.0.13",
+    "mongodbGitVersion": "8dc5cd2a30c4524132e2d44bb314544dc477e611"
+  },
+  "lab": {
+    "config": "C3",
+    "mongoImage": "mongo:8.0.13-noble",
+    "mongoImageId": "sha256:6af40fe9ff78852af89a5ee720a6c3646f7c983149aeeb39a9a327d0b5e4a5c3",
+    "containerCpuLimit": 2,
+    "containerMemoryLimitBytes": 4294967296,
+    "hostPortBindings": {
+      "27017/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "27017"
+        }
+      ]
+    },
+    "dockerNetwork": "mongodb-security-c3_secure-lab",
+    "dockerNetworkInternal": true,
+    "tlsCertificateValidationDisabled": false,
+    "database": "secure_hr_db",
+    "indexes": [
+      "_id_",
+      "ux_employeeCode {employeeCode:1} unique",
+      "ix_departmentId {departmentId:1}"
+    ],
+    "datasetSize": 10000,
+    "datasetSeed": 20260822,
+    "benchmarkRepetitions": 10,
+    "benchmarkOperations": 1000,
+    "concurrencyLevels": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "resourceSampleIntervalMs": 500
+  }
+}

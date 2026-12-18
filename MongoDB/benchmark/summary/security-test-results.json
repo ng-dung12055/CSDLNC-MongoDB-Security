@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-12-17T07:48:22.165Z",
+  "config": "C4",
+  "results": [
+    {
+      "testId": "SEC01",
+      "expected": "Unauthenticated database read is rejected",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.276Z",
+      "message": "Command find requires authentication",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC02",
+      "expected": "Wrong username/password is rejected",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.360Z",
+      "message": "Authentication failed.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC03",
+      "expected": "Valid application credential authenticates",
+      "actual": "Authenticated; employee count=10000",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.414Z",
+      "message": "SCRAM-SHA-256 application credential accepted.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC04",
+      "expected": "hr_staff can read employees",
+      "actual": "Allowed",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.470Z",
+      "message": "Collection-level find privilege evaluated.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC05",
+      "expected": "hr_staff cannot read salaries",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.521Z",
+      "message": "not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"a6b70326-5214-463c-a318-024cb963baaa\") }, $db: \"secure_hr_db\" }",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC06",
+      "expected": "auditor cannot insert employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.569Z",
+      "message": "not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b2393c2380de54ef2583dda'), employeeCode: \"SEC06-NO-WRITE\" } ], ordered: true, lsid: { id: UUID(\"7cc90df5-f03f-41b8-a297-489101f1e5ca\") }, $db: \"secure_hr_db\" }",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC07",
+      "expected": "auditor cannot update employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.622Z",
+      "message": "not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, u: { $set: { benchmarkTag: \"SEC07\" } } } ], ordered: true, lsid: { id: UUID(\"e1d58a36-ada9-404d-9013-70211accea32\") }, $db: \"secure_hr_db\" }",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC08",
+      "expected": "auditor cannot delete employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.662Z",
+      "message": "not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, limit: 1 } ], ordered: true, lsid: { id: UUID(\"01d63983-d8ce-44d0-af4c-df3cb8ef0fac\") }, $db: \"secure_hr_db\" }",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC09",
+      "expected": "application_user cannot drop secure_hr_db",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.703Z",
+      "message": "not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"5e2fef9a-f9b8-412b-b555-4549742a158b\") }, $db: \"secure_hr_db\" }",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC10",
+      "expected": "Plaintext connection is rejected by requireTLS",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:18.743Z",
+      "message": "connection <monitor> to 127.0.0.1:27017 closed",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC11",
+      "expected": "TLS connection with trusted CA and hostname validation succeeds",
+      "actual": "TLS verified and read succeeded",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:21.763Z",
+      "message": "CA file=certs\\generated\\ca.crt; invalid-certificate bypass=false",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC12",
+      "expected": "Direct MongoDB read sees BSON Binary subtype 6 for sensitive fields",
+      "actual": "All three fields are ciphertext (BSON Binary subtype 6)",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:21.800Z",
+      "message": "Checked citizenId, salary, and bankAccount without printing values.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC13",
+      "expected": "Authorized application with key decrypts sensitive fields",
+      "actual": "Decryption succeeded",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:21.841Z",
+      "message": "Plaintext was validated in memory and was not logged.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC14",
+      "expected": "MongoDB host port is loopback-only and Docker network is internal",
+      "actual": "Host bindings=127.0.0.1:27017; internal=true",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:21.918Z",
+      "message": "Runtime Docker inspection used as evidence.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC15",
+      "expected": "Application security log has required fields and no plaintext secret/identifier",
+      "actual": "Structured redacted event found",
+      "status": "PASS",
+      "timestamp": "2026-12-17T07:48:22.159Z",
+      "message": "Log path=logs\\security-events.jsonl",
+      "evidence": ""
+    }
+  ]
+}
