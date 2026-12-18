@@ -1,0 +1,75 @@
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+dựng P, D, R, H (root, chỉ để chuẩn bị) ...
+rep 1 H>P>D>R { P: 2.2248, D: 2.8673, H: 2.4583, R: 161.8243 }
+rep 2 R>P>D>H { P: 2.2524, D: 2.6426, H: 2.4016, R: 177.1291 }
+rep 3 D>P>H>R { P: 2.5481, D: 2.4697, H: 2.482, R: 99.5618 }
+rep 4 H>D>R>P { P: 2.2187, D: 2.3792, H: 2.3888, R: 225.4519 }
+rep 5 P>H>R>D { P: 2.1317, D: 2.3521, H: 2.3688, R: 56.9924 }
+rep 6 H>D>P>R { P: 2.4283, D: 2.6206, H: 2.4068, R: 166.5282 }
+rep 7 P>H>R>D { P: 2.2843, D: 2.5277, H: 2.5737, R: 156.6224 }
+rep 8 P>H>R>D { P: 2.1379, D: 2.5523, H: 2.493, R: 151.7259 }
+rep 9 P>D>R>H { P: 2.1122, D: 2.55, H: 2.3872, R: 208.9441 }
+rep 10 R>H>D>P { P: 2.1801, D: 2.4164, H: 2.4, R: 223.0578 }
+{
+ "P": {
+  "n": 10000,
+  "meanMs": 2.4331,
+  "p50Ms": 2.2204,
+  "p95Ms": 3.7559,
+  "p99Ms": 5.9822,
+  "maxMs": 24.674,
+  "p50MedianOverReps": 2.2218
+ },
+ "D": {
+  "n": 10000,
+  "meanMs": 2.8147,
+  "p50Ms": 2.518,
+  "p95Ms": 4.4325,
+  "p99Ms": 7.1923,
+  "maxMs": 26.7634,
+  "p50MedianOverReps": 2.5389,
+  "p50RatioVsP": 1.13
+ },
+ "H": {
+  "n": 10000,
+  "meanMs": 2.6512,
+  "p50Ms": 2.4285,
+  "p95Ms": 4.0327,
+  "p99Ms": 6.3133,
+  "maxMs": 18.1156,
+  "p50MedianOverReps": 2.4042,
+  "p50RatioVsP": 1.09
+ },
+ "R": {
+  "n": 50,
+  "meanMs": 161.489,
+  "p50Ms": 148.4778,
+  "p95Ms": 308.3504,
+  "p99Ms": 361.8806,
+  "maxMs": 371.6352,
+  "p50MedianOverReps": 164.1762,
+  "p50RatioVsP": 66.87
+ }
+}
+ghi D:\Ths\CSDLNCV2\MongoDB\benchmark\extension\e19\order-e4.json
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 

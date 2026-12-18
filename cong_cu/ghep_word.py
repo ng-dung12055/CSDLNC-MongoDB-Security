@@ -51,8 +51,9 @@ def para(style=None, num=None, before=None, after=None, line=None, first=None, j
     if len(pr): p.append(pr)
     return p
 
-def run(p, text, b=False, i=False, sz=None):
+def run(p, text, b=False, i=False, sz=None, font=None):
     r = el("w:r"); rp = el("w:rPr")
+    if font: rp.append(el("w:rFonts", ascii=font, hAnsi=font, cs=font))
     if b: rp.extend([el("w:b"), el("w:bCs")])
     if i: rp.extend([el("w:i"), el("w:iCs")])
     if sz: rp.extend([el("w:sz", val=sz), el("w:szCs", val=sz)])
@@ -150,9 +151,8 @@ def layout(rows, half, cap=3300):
 def table(rows):
     n = len(rows[0]); assert all(len(r) == n for r in rows), rows[0]
     chars = sum(len(c) for r in rows for c in r)
-    start = 26 if n <= 4 and chars < 1800 else 24 if n <= 5 and chars < 3200 else 22
     res = None
-    for half in [s for s in (26, 24, 22, 21, 20) if s <= start]:
+    for half in (21, 20):                   # 10,5 pt như bảng của mẫu; 10 pt nếu không vừa
         res = layout(rows, half)
         if res: break
     if not res: half = 20; res = layout(rows, 20, 2600) or layout(rows, 20, 1800); print("  cột có từ bị ngắt:", rows[0][0])
@@ -162,7 +162,11 @@ def table(rows):
     for x in w: tb.tblGrid.append(el("w:gridCol", w=x))
     body_rows = rows[1:]
     center = [max(len(plain(r[j])) for r in body_rows) <= 14 for j in range(n)]
-    sz = None if half == 26 else half
+    sz = half
+    short = res[1] / 2 * 1.15 + len(rows) * 5 < 320    # chiều cao ước lượng (pt) dưới khoảng nửa trang
+    def keep(i):                            # bảng thấp: giữ liền một trang; bảng cao: không để hàng lẻ đầu/cuối
+        if i == len(rows) - 1: return False
+        return short or i <= 1 or i == len(rows) - 2
     group = any(r[0] == "" for r in body_rows) and body_rows[-1][0] != ""  # hàng tổng có ô đầu trống thì không gộp
     for i, r in enumerate(rows):
         tr = el("w:tr"); tp = el("w:trPr"); tp.append(el("w:cantSplit"))
@@ -174,14 +178,14 @@ def table(rows):
                 if c: pr.append(el("w:vMerge", val="restart"))
                 else: pr.append(el("w:vMerge"))
             pr.append(el("w:vAlign", val="center")); tc.append(pr)
-            p = para(after=0, line=276, first=0, jc="center" if i == 0 or center[j] else "left")
+            p = para(after=0, line=276, first=0, jc="center" if i == 0 or center[j] else "left", keep=keep(i))
             inline(p, c, sz, b=(i == 0)); tc.append(p); tr.append(tc)
         tb.append(tr)
     return add(tb)
 
-def code(text, sz=24):
+def code(text, sz=20):
     tb = parse_xml(f'<w:tbl {nsdecls("w")}><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="{TW}" w:type="dxa"/><w:jc w:val="center"/><w:tblLayout w:type="fixed"/><w:tblLook w:val="0620" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="1" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="{TW}"/></w:tblGrid><w:tr><w:trPr><w:cantSplit/><w:jc w:val="center"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="{TW}" w:type="dxa"/></w:tcPr></w:tc></w:tr></w:tbl>')
-    p = para(after=0, line=240, first=0, jc="left"); run(p, text, sz=sz); tb.find(".//" + qn("w:tc")).append(p)
+    p = para(after=0, line=240, first=0, jc="left"); run(p, text, sz=sz, font="Consolas"); tb.find(".//" + qn("w:tc")).append(p)
     return add(tb)
 
 # ---------- danh sách đánh số ----------
@@ -287,6 +291,10 @@ for k in sorted(data, key=str.lower):
         ts = list(tc.iter(qn("w:t"))); ts[0].text = v; ts[0].set(qn("xml:space"), "preserve")
         for t in ts[1:]: t.text = ""
     abbr.append(tr)
+AW = [1700, 3300, 4120]                     # cột 1 rộng hơn mẫu (1500) để COLLSCAN, SHA-256 không bị ngắt
+for g, x in zip(abbr.iter(qn("w:gridCol")), AW): g.set(qn("w:w"), str(x))
+for tr in abbr.findall(qn("w:tr")):
+    for tc, x in zip(tr.findall(qn("w:tc")), AW): tc.find(qn("w:tcPr")).find(qn("w:tcW")).set(qn("w:w"), str(x))
 
 # ---------- nội dung ----------
 pdc = main_part(src("PHAN_DAU_CUOI_BAN_THAO.md")); c3, c5 = src("CHUONG_3_BAN_THAO.md"), src("CHUONG_5_BAN_THAO.md")
@@ -308,11 +316,30 @@ for l in ref_part.split("\n"):
         add(p)
 block("# PHỤ LỤC A." + appx, False)
 
-# ---------- số trang ở phần thân ----------
-sec = doc.sections[-1]; sec.footer.is_linked_to_previous = False
-fp = sec.footer.paragraphs[0]._p
-for x in list(fp): fp.remove(x)
-q = para(after=0, line=240, first=0, jc="center"); fp.append(q.pPr); field(fp, " PAGE ", "2")
+# ---------- bìa, section và số trang ----------
+# Bìa và phiếu chấm: không số trang. Mục lục, danh mục, chữ viết tắt: i, ii, ... Từ Lời mở đầu: 1, 2, ...
+for t in ch[7].iter(qn("w:t")): t.text = t.text.replace("tháng 10 năm 2026", "tháng 12 năm 2026")
+assert "tháng 12 năm 2026" in "".join(t.text for t in ch[7].iter(qn("w:t")))
+SP_ORDER = ["footnotePr", "endnotePr", "type", "pgSz", "pgMar", "paperSrc", "pgBorders", "lnNumType", "pgNumType"]
+def pgnum(sp, fmt):
+    for x in sp.findall(qn("w:pgNumType")): sp.remove(x)
+    nxt = next((c for c in sp if c.tag.split("}")[1] not in SP_ORDER + ["headerReference", "footerReference"]), None)
+    e = el("w:pgNumType", fmt=fmt, start=1)
+    if nxt is not None: nxt.addprevious(e)
+    else: sp.append(e)
+def sect_break(after):
+    sp = copy.deepcopy(final_sect)
+    for x in sp.findall(qn("w:headerReference")) + sp.findall(qn("w:footerReference")) + sp.findall(qn("w:pgNumType")): sp.remove(x)
+    p = el("w:p"); pr = el("w:pPr"); pr.append(sp); p.append(pr); after.addnext(p); return sp
+sect_break(ch[11])                          # hết phiếu chấm
+pgnum(sect_break(abbr), "lowerRoman")       # hết chữ viết tắt
+pgnum(final_sect, "decimal")
+assert len(doc.sections) == 4
+for k in (2, 3):
+    sec = doc.sections[k]; sec.footer.is_linked_to_previous = False
+    fp = sec.footer.paragraphs[0]._p
+    for x in list(fp): fp.remove(x)
+    q = para(after=0, line=240, first=0, jc="center"); fp.append(q.pPr); field(fp, " PAGE ", "1")
 
 # ---------- dọn ảnh không dùng ----------
 xml = "".join(__import__("lxml.etree", fromlist=["x"]).tostring(body, encoding="unicode"))

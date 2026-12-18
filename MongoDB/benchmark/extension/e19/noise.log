@@ -1,0 +1,111 @@
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+round 1 W8@2:7.1309/thr0 W8@4:8.5736/thr0 W3@2:2.6855/thr0 W9@4:6.8405/thr0 W9@2:6.048/thr0 W3@4:2.1955/thr0
+round 2 W8@2:9.8641/thr4 W9@4:6.0904/thr0 W3@2:2.2585/thr0 W9@2:5.9772/thr2 W3@4:2.1485/thr0 W8@4:7.5678/thr0
+round 3 W8@4:6.8205/thr0 W3@2:2.2407/thr0 W9@2:5.8582/thr4 W8@2:6.0029/thr0 W9@4:5.712/thr0 W3@4:2.3247/thr0
+round 4 W9@2:5.7007/thr0 W3@2:2.2663/thr0 W9@4:5.7019/thr0 W8@4:6.7582/thr0 W3@4:2.3196/thr0 W8@2:6.0426/thr0
+round 5 W9@4:5.8061/thr0 W8@2:5.8768/thr1 W8@4:5.9251/thr0 W3@2:2.1182/thr0 W3@4:2.4033/thr0 W9@2:6.174/thr7
+round 6 W8@2:5.7749/thr0 W8@4:6.0189/thr0 W9@4:5.747/thr0 W3@2:2.1607/thr0 W9@2:5.5291/thr0 W3@4:2.2647/thr0
+round 7 W9@2:6.3102/thr5 W8@4:5.9859/thr0 W8@2:5.8907/thr0 W9@4:5.9023/thr0 W3@4:2.2107/thr0 W3@2:2.2089/thr0
+round 8 W3@4:2.1141/thr0 W9@4:5.4609/thr0 W8@2:5.8566/thr0 W3@2:2.3631/thr0 W8@4:6.5256/thr0 W9@2:5.6254/thr0
+round 9 W8@4:7.5863/thr0 W8@2:7.3099/thr0 W9@2:5.7746/thr0 W3@2:2.499/thr0 W3@4:2.086/thr0 W9@4:5.7394/thr0
+round 10 W8@4:5.4325/thr0 W3@4:2.0464/thr0 W9@2:5.3677/thr0 W9@4:7.1074/thr0 W3@2:2.0649/thr0 W8@2:5.2913/thr0
+round 11 W9@4:4.9975/thr0 W8@4:6.2108/thr0 W8@2:5.668/thr0 W3@4:2.2118/thr0 W9@2:5.3799/thr0 W3@2:2.0271/thr0
+round 12 W3@2:2.0272/thr0 W8@2:5.717/thr3 W8@4:5.4392/thr0 W9@2:7.5634/thr0 W3@4:2.0668/thr0 W9@4:6.2797/thr0
+round 13 W8@2:5.4682/thr0 W3@4:2.0274/thr0 W8@4:5.4217/thr0 W9@4:7.8268/thr0 W9@2:5.3733/thr0 W3@2:2.0519/thr0
+round 14 W3@4:2.0385/thr0 W3@2:2.1493/thr0 W8@2:5.3378/thr0 W8@4:6.0597/thr0 W9@2:5.3164/thr0 W9@4:5.5159/thr0
+round 15 W8@4:6.4171/thr0 W9@2:5.2902/thr0 W3@4:2.0227/thr0 W8@2:7.6164/thr0 W9@4:5.7429/thr0 W3@2:2.0459/thr0
+round 16 W3@2:2.0258/thr0 W8@4:5.6392/thr0 W9@2:5.375/thr0 W8@2:8.5764/thr5 W3@4:2.0389/thr0 W9@4:5.5684/thr0
+round 17 W3@4:2.0744/thr0 W9@2:5.2281/thr0 W8@2:6.1965/thr6 W3@2:2.1155/thr0 W8@4:5.7461/thr0 W9@4:5.0454/thr0
+round 18 W9@4:5.7794/thr0 W8@4:5.2857/thr0 W3@2:2.0462/thr0 W3@4:2.183/thr0 W9@2:5.7056/thr0 W8@2:6.6356/thr3
+round 19 W3@2:2.0488/thr0 W9@4:5.4168/thr0 W3@4:2.2437/thr0 W8@2:5.8187/thr0 W9@2:6.0529/thr6 W8@4:5.9254/thr0
+round 20 W9@4:5.2229/thr0 W3@2:2.0322/thr0 W8@4:6.2536/thr0 W9@2:7.342/thr0 W3@4:2.1089/thr0 W8@2:5.6408/thr0
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_secure-lab Removing 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Network mongodb-security-c2_host-lab Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+{
+ "W8c10@2cpu": {
+  "runs": 20,
+  "p50Median": 5.8838,
+  "p50IqrOverMedianPercent": 17.9,
+  "p50MaxOverMedian": 1.68,
+  "runsOver1_5xMedian": 1,
+  "p95Median": 9.067,
+  "runsThrottled": 6,
+  "throttledMsTotal": 549.3,
+  "eventLoopMaxMsMedian": 10.03
+ },
+ "W8c10@4cpu": {
+  "runs": 20,
+  "p50Median": 6.0393,
+  "p50IqrOverMedianPercent": 14.3,
+  "p50MaxOverMedian": 1.42,
+  "runsOver1_5xMedian": 0,
+  "p95Median": 9.155,
+  "runsThrottled": 0,
+  "throttledMsTotal": 0,
+  "eventLoopMaxMsMedian": 9.34
+ },
+ "W9c10@2cpu": {
+  "runs": 20,
+  "p50Median": 5.7031,
+  "p50IqrOverMedianPercent": 11.8,
+  "p50MaxOverMedian": 1.33,
+  "runsOver1_5xMedian": 0,
+  "p95Median": 8.868,
+  "runsThrottled": 5,
+  "throttledMsTotal": 1472.2,
+  "eventLoopMaxMsMedian": 11.42
+ },
+ "W9c10@4cpu": {
+  "runs": 20,
+  "p50Median": 5.7411,
+  "p50IqrOverMedianPercent": 7.8,
+  "p50MaxOverMedian": 1.36,
+  "runsOver1_5xMedian": 0,
+  "p95Median": 8.457,
+  "runsThrottled": 0,
+  "throttledMsTotal": 0,
+  "eventLoopMaxMsMedian": 10.44
+ },
+ "W3c1@2cpu": {
+  "runs": 20,
+  "p50Median": 2.1168,
+  "p50IqrOverMedianPercent": 9.4,
+  "p50MaxOverMedian": 1.27,
+  "runsOver1_5xMedian": 0,
+  "p95Median": 3.123,
+  "runsThrottled": 0,
+  "throttledMsTotal": 0,
+  "eventLoopMaxMsMedian": 7.47
+ },
+ "W3c1@4cpu": {
+  "runs": 20,
+  "p50Median": 2.1313,
+  "p50IqrOverMedianPercent": 7.4,
+  "p50MaxOverMedian": 1.13,
+  "runsOver1_5xMedian": 0,
+  "p95Median": 3.085,
+  "runsThrottled": 0,
+  "throttledMsTotal": 0,
+  "eventLoopMaxMsMedian": 7.88
+ }
+}
+ghi D:\Ths\CSDLNCV2\MongoDB\benchmark\extension\e19\noise.json

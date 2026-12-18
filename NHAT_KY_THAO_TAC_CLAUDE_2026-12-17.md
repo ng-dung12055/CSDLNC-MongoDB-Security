@@ -502,3 +502,130 @@ Mã băm:
 - Bao_cao_CSDLNC_MongoDB_Security_NangCap.docx CF49C5795D1124FA
 - Bao_cao_CSDLNC_MongoDB_Security_NangCap_DinhDang.docx 1A2C6F0AD362CF1E
 - CSDLNC_MongoDB_Security_v3.0.docx 9CC8DBF64073B415
+
+## 25. Đợt 13 (18/12/2026): sửa theo đối chiếu V8, cỡ chữ bảng, chuyển Bảng 4.4
+
+Sao lưu trước khi làm: `_luu_tru_claude/2026-12-18-truoc-sua-V8/` (bản thảo, đề cương, `ghep_word.py`, `cap_nhat_muc_luc.ps1`, `hinh_moi/`, báo cáo BanMoi .docx/.pdf cũ).
+
+Nội dung (không đổi số liệu đo):
+- Lời mở đầu, Kết luận, Khuyến nghị, Hạn chế theo nhóm 2 của đề xuất V8 (SEC05 khác A3; A8 do ứng dụng chặn; RQ2 nêu MDE 6–17% và 113 lần lặp; RQ3 "độ trễ trung bình gấp 153,97 lần", QE 0/10.000, 17,47 lần là dữ liệu chưa nén cộng index trước compact; TLS dựa trên A4 và RS02–RS03; thêm TLS 1.0/1.1, mTLS, libmongocrypt 1.20.5; lương rút đều từ 20 mức).
+- Chương 1: H2, vai trò hr_staff/auditor, ghi chú system_admin, Bảng 1.3 [46]. Giữ [39] = "Có" (bài báo có Mongo-honeypot tương tác cao).
+- Chương 2: ghi chú Bảng 2.1, Hình 2.2; Bảng 2.4, 2.6; OST. Đã đọc PDF [46] (Aug. 10, 2023): OST là tên lược đồ, không được giải nghĩa, nên không thêm vào bảng chữ viết tắt.
+- Chương 3: SEC14 kiểm "một phần" T3; Bảng PL.1 dòng E1 thêm `evidence/`.
+- Chương 4: Bảng 4.4 chuyển thành Bảng PL.3 (Phụ lục D mới); Bảng 4.5–4.11 thành 4.4–4.10 ở Chương 4, 5 và phần cuối; SEC02 "Sai mật khẩu bị từ chối".
+- Chương 5–6: đổi liên kết URL thành số trích dẫn [11], [12], [51]–[55] (Word không đổi); rút gọn bốn dòng mã trong Ví dụ 5.2 cho vừa phông đơn cách.
+- Phụ lục B: điều kiện cài đặt (Node 20.19–24.x, Docker Compose, OpenSSL, mongodb 7.5.0, mongodb-client-encryption 7.2.1); ghi chú `npm run verify` (dựng lại C0–C4, ghi đè `security-test-results.json`); lệnh E17; cảnh báo ghi đè tệp kết quả.
+- Tài liệu tham khảo: trang/DOI theo Codex cho [1]–[3], [19]–[27], [29], [33]; URL [30], [46], liên kết dự phòng [60]; [41] Art. no. 3, [42] vol. 1, [45] LNCS 10991, [55] "Encrypted Collections". Chữ viết tắt thêm AEAD, AES, COLLSCAN, HTTP, IXSCAN, SHA-256, UTC; cột đầu rộng 1700 twip.
+
+Trình bày (`ghep_word.py`): mọi bảng 10,5 pt (dự phòng 10 pt); khối mã Consolas 10 pt; bảng thấp giữ liền một trang, bảng cao không để hàng lẻ đầu/cuối; bìa "tháng 12 năm 2026"; 4 section: bìa và phiếu chấm không số trang, mục lục đến chữ viết tắt i–xii, từ Lời mở đầu đánh 1. Khổ giấy vẫn US Letter như mẫu.
+
+Sự cố: `cap_nhat_muc_luc.ps1` bản cũ gọi BindToMoniker trước khi Word mở tệp, nên WPS mở và lưu tệp (app.xml ghi WPS). Đã viết lại: chỉ gắn khi cửa sổ Word hiện đúng tệp, từ chối nếu phiên bản khác 16.0 hoặc tệp chỉ đọc, đóng tiến trình Word do script mở. Bản cuối do Microsoft Office Word lưu.
+
+Kiểm tra bản cuối: 135 trang, 63 bảng, 18 ảnh; dãy Bảng/Hình/PL liên tục; 182/182 mục của mục lục và danh mục trỏ đúng trang; 66/66 tài liệu được trích; số trong bản thảo Chương 1–6 và phần đầu/cuối đều có trong Word; không còn mã nội bộ; validate.py PASSED; xem bằng mắt toàn bộ trang.
+
+Mã băm:
+- CHUONG_1_BAN_THAO.md E458173911DAC2D0
+- CHUONG_2_BAN_THAO.md 4A6E7C3BFD48C61D
+- CHUONG_3_BAN_THAO.md C6F823F0F066B172
+- CHUONG_4_BAN_THAO.md EA9B89FC501E321E
+- CHUONG_5_BAN_THAO.md 4EA844B821989A91
+- CHUONG_6_BAN_THAO.md BF9F321EF6997CF0
+- PHAN_DAU_CUOI_BAN_THAO.md 7B11260621C7DE56
+- TAI_LIEU_VA_VIET_TAT.md AF8CDE026F30D050
+- cong_cu/ghep_word.py EFDDD241CAEAE2E0
+- cong_cu/cap_nhat_muc_luc.ps1 703D4AF08503CAAA
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi.docx 947A21C3CFF60EC9
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi.pdf BC61C78462460CCC
+- Bao_cao_CSDLNC_MongoDB_Security_NangCap.docx CF49C5795D1124FA (không đổi)
+- Bao_cao_CSDLNC_MongoDB_Security_NangCap_DinhDang.docx 1A2C6F0AD362CF1E (không đổi)
+- CSDLNC_MongoDB_Security_v3.0.docx 9CC8DBF64073B415 (không đổi)
+
+## 26. Đợt 14 (18/12/2026): sửa bản v2 của nhóm theo bản nhận xét kiểu giảng viên
+
+Đầu vào: Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v2.docx (nhóm chỉnh tay, 126 trang). Đối chiếu với bản dựng §25 thì nhóm đã xóa 1.4.4, các đoạn mở chương, 2.6 Tiểu kết, 5.5 Tiểu kết, Khuyến nghị, Hạn chế, đoạn E1-SEC' ở 4.1, ghi chú Hình 5.3 và phần lớn "Ghi chú Bảng". Nhóm cũng đã chuyển Bảng 3.8 thành Bảng PL.1. Để giữ các chỉnh sửa tay, v3 được sửa thẳng trên v2 (cong_cu/sua_v2_thanh_v3.py) thay vì ghép lại từ bản thảo .md. Các mục bị xóa được chép nguyên khối từ bản dựng §25.
+
+Đã sửa:
+- Khôi phục 5.5 Tiểu kết, Khuyến nghị, Hạn chế và đoạn E1-SEC'. Hạn chế được bổ sung: chi phí view và kiểm tra đầu vào chưa đo, tài nguyên H2, thứ tự cố định và tài khoản root ở Chương 6.
+- E18 (mới, không đo thêm): bootstrap theo khối cho CI cấp lớp của RCBD, bằng scripts/extra/rcbd-block-bootstrap.mjs. Lấy mẫu lại 20 khối, 10.000 lần, seed 20261218. Ước lượng điểm không đổi. CI của C2/C1 thành [−1,91; 2,84]%, nên RBAC không còn khác 0. Bảng 5.7 có thêm cột CI theo khối.
+- W8/W9: nêu hai giả thuyết nhiễu, ghi rõ là chưa kiểm.
+- Vẽ lại Hình 4.1–4.5, 5.1 (thêm IQR), 5.3, 6.3, 6.4 bằng cong_cu/ve_hinh_bao_cao.py, dùng nhãn tiếng Việt và dấu phẩy thập phân.
+- Sửa ghi chú Bảng 1.1 và giải thích "21 tệp metadata".
+- Bỏ số dòng mã và các nhắc lượt trung gian khỏi bài.
+- Bìa: thêm tên học phần.
+
+Chưa làm:
+- Lớp/Khóa và "Sinh viên/Học viên" trên bìa, phiếu chấm: cần dữ liệu của nhóm.
+- 2.6 Tiểu kết: chưa khôi phục.
+- Các phép đo mới.
+
+Bản thảo .md và ghep_word.py không còn khớp với bản Word.
+
+Kiểm tra: 130 trang, 63 bảng, 18 ảnh; 179 mục mục lục và danh mục trỏ đúng trang; validate.py PASSED; Microsoft Office Word lưu; bìa một trang.
+
+Mã băm:
+- cong_cu/sua_v2_thanh_v3.py C91EE122B01BA519
+- cong_cu/ve_hinh_bao_cao.py 177A00A0900E7639
+- MongoDB/benchmark/scripts/extra/rcbd-block-bootstrap.mjs 7BCFCF284FAE4ED5
+- MongoDB/benchmark/extension/reanalysis/rcbd-block-bootstrap.json 4E61777C7EAC3CBD
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v2.docx 58EEFE5EB3F79A13 (không đổi)
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.docx 4E7AA56FA55F2974
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.pdf 335BF1223C0305A4
+- Ba tệp gốc NangCap, DinhDang, v3.0 không đổi (CF49C5795D1124FA, 1A2C6F0AD362CF1E, 9CC8DBF64073B415).
+
+## 27. Đợt 15 (18/12/2026): bìa theo DinhDang, khôi phục 2.6, đo bổ sung E19
+
+Yêu cầu: bìa giống bản DinhDang; khôi phục 2.6 nếu cần; làm các phép đo còn thiếu.
+
+Phần Word:
+- Bìa: bỏ dòng "HỌC PHẦN" do §26 thêm, và bỏ đoạn trống thừa của v2. Bìa giờ trùng DinhDang, trừ "tháng 12" (DinhDang ghi tháng 10) và màu chữ auto do nhóm đặt.
+- Khôi phục 2.6 Tiểu kết chương (3 phần tử, chép từ bản dựng §25).
+- E19 được đưa vào bằng cong_cu/them_e19_vao_v3.py, số đọc thẳng từ JSON:
+  - mục 5.4.4 mới, Bảng 5.14, 5.15;
+  - đoạn chạy lại ở 6.1.2 và 6.4.2;
+  - sửa câu về tài nguyên H2 (4.5, 5.3, RQ2), về W8/W9, Tính hợp lệ nội tại và cấu trúc, Hướng phát triển;
+  - thêm dòng E19 vào Bảng PL.1 và bảng tệp bằng chứng.
+
+E19, chạy 15:37–16:43 UTC ngày 18/12 trên máy Ryzen 5 5500U của benchmark gốc (Docker 29.6.2, WSL2), bằng benchmark/scripts/extra/run-e19.mjs. Container đều dựng mới; không dùng root để đo; không ghi vào dữ liệu ngoài phần benchmark tự dọn. Docker Desktop do Claude bật và tắt lại sau khi đo.
+- view-guard (C5, 20 vòng × 1.000 thao tác):
+  - view employees_directory (hr_staff) so với đọc employees cùng projection (app): +7,17%, tăng ở 20/20 vòng;
+  - safeEmployeeLookup: −0,62%, chỉ 9/20 vòng tăng; riêng hàm kiểm tốn 0,458 µs mỗi lần.
+- resources (10 khối × C0–C5 × 8 workload, cgroup v2):
+  - RAM đỉnh 266,6 MiB ở C0, 397,2 MiB ở C3 và C4;
+  - CPU client C4 so với C3: +227,5 µs/thao tác ở W1 (10/10 khối), +524 µs ở W10 (10/10).
+- idle: CPU nền khi rảnh 283–403 ms/s. Do mức nền này, CPU phía server theo từng lớp phần lớn không tách được khỏi nhiễu. resources-net.json là phần tính lại sau khi trừ CPU nền, không đo thêm.
+- noise (C2, cpus 2 và 4, 20 vòng):
+  - throttling chỉ có khi đặt 2 CPU;
+  - IQR/trung vị của W8 là 17,9% với 2 CPU, 14,3% với 4 CPU;
+  - không lượt nào chậm tới ×3.
+- order-e4 (thứ tự ngẫu nhiên, tài khoản e19_reader chỉ có find, mật khẩu ngẫu nhiên chỉ nằm trong bộ nhớ): D ×1,16 (khớp E4), H ×1,09 (E4 là ×1,33), R 161,5 ms.
+- order-e6 (thứ tự ngẫu nhiên, tài khoản app):
+  - p95 insert: P 11,13 ms, D 10,97 ms, QE 22,92 ms (Bảng 6.6 ghi P 37,87 ms);
+  - truy vấn bằng: QE ×1,64 so với P.
+  - Lần chạy đầu lỗi Unauthorized (listCollections trên db encryption). Đã sửa bằng một keyVaultClient thường rồi chạy lại.
+
+Kiểm tra: 135 trang, 65 bảng, 18 ảnh; 181 mục mục lục và danh mục trỏ đúng trang; validate.py PASSED; Microsoft Office Word lưu.
+
+Mã băm:
+- cong_cu/sua_v2_thanh_v3.py CA6FB1FCAFA5C692
+- cong_cu/them_e19_vao_v3.py C16DBFD8FA844172
+- MongoDB/benchmark/scripts/extra/run-e19.mjs C18E0EAFFA6EEC60
+- MongoDB/benchmark/scripts/extra/e19-resources-net.mjs 00FC3F19A16075F8
+- e19/view-guard.json 399349D3A51A3D04
+- e19/resources.json 649169B01328DBDC
+- e19/resources-net.json 4DD62DFE41D6DA16
+- e19/idle.json 3E4035659B7959D5
+- e19/noise.json C4722D59060C167A
+- e19/order-e4.json 00FB1924DDD71344
+- e19/order-e6.json 40C9FD438110BC8B
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.docx BC97E1116CF0AC5B
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.pdf B49E0D5055031F61
+- v2 (58EEFE5EB3F79A13) và ba tệp gốc NangCap, DinhDang, v3.0 không đổi.
+
+Bổ sung §27 trước khi push (18/12/2026): trường hostname trong 6 tệp JSON của E19 được thay bằng nhãn "[đã ẩn khi công khai; máy Ryzen 5 5500U của benchmark gốc]", và run-e19.mjs không còn ghi tên máy. Số đo không đổi. Mã băm mới:
+- scripts/extra/run-e19.mjs 4865D65A1723371E
+- extension/e19/idle.json 7F357ED006B2CFB9
+- extension/e19/noise.json 3192571027BD3511
+- extension/e19/order-e4.json 02870B00CC5FE723
+- extension/e19/order-e6.json B166CAECD319D0C5
+- extension/e19/resources.json 274B8EEAE6AA8A45
+- extension/e19/view-guard.json BB78F38B6C2D721C

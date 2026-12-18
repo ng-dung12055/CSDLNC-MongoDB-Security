@@ -1,0 +1,1543 @@
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 1 C0 W10:2637.7us/1407us W8:1232.13us/812us W3:881.1us/797us W7:25352.55us/800us W2:1091.79us/796us W1:1434.27us/813us W5:1263.76us/610us W9:608.81us/531us peak 265MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_host-lab Removed 
+ Network mongodb-security-c0_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 1 C3 W10:3502.38us/1453us W8:568.13us/704us W3:2370.54us/984us W7:6873.25us/800us W2:1680.95us/922us W1:1727.72us/671us W5:2532.61us/798us W9:699.49us/656us peak 397MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_host-lab Removed 
+ Network mongodb-security-c3_secure-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 1 C2 W10:1657.42us/1171us W8:1326.97us/766us W3:915.87us/718us W7:-106us/0us W2:1196.44us/797us W1:1169.57us/531us W5:1021.95us/547us W9:388.26us/531us peak 373MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 1 C4 W10:4087.59us/1656us W8:591.64us/656us W3:2085.97us/672us W7:6958.75us/800us W2:1886.04us/703us W1:2555.48us/891us W5:1888.65us/781us W9:689.39us/594us peak 399MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 1 C1 W10:2652.33us/1156us W8:520.43us/500us W3:1352.78us/562us W7:11266.55us/0us W2:1412.02us/641us W1:1079.75us/501us W5:1395.66us/546us W9:807.78us/469us peak 382MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_secure-lab Removed 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 1 C5 W10:3057.7us/1344us W8:1913.99us/891us W3:1327.61us/563us W7:15630.15us/800us W2:1122.27us/626us W1:1082.02us/921us W5:1896.51us/797us W9:1729.18us/639us peak 397MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removed 
+ Network mongodb-security-c5_host-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 2 C0 W9:1519.92us/624us W1:1107.09us/500us W8:1031.89us/689us W10:1993.32us/1249us W7:25381.45us/750us W5:696.8us/500us W3:1187us/687us W2:1012.08us/657us peak 268MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 2 C4 W9:656.76us/562us W1:1712.22us/875us W8:863.78us/593us W10:3334.27us/1860us W7:6536.55us/750us W5:1761.67us/750us W3:1832.21us/688us W2:1693.83us/578us peak 396MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 2 C2 W9:1785.61us/797us W1:886.34us/531us W8:716.66us/547us W10:1924.85us/1124us W7:23541.85us/800us W5:1226.47us/531us W3:680.41us/485us W2:748.62us/531us peak 378MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removed 
+ Network mongodb-security-c2_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 2 C1 W9:1975.2us/702us W1:690.39us/500us W8:1103.74us/610us W10:1805.3us/1110us W7:18237.7us/800us W5:1223.47us/641us W3:998.88us/547us W2:1221.79us/640us peak 372MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 2 C5 W9:1164.85us/610us W1:1145.51us/797us W8:1824.01us/781us W10:2347.63us/1484us W7:26935.3us/750us W5:1310.05us/781us W3:1576.25us/657us W2:1602.09us/641us peak 396MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 2 C3 W9:1354.04us/656us W1:928.35us/563us W8:1539.65us/672us W10:3125.64us/1312us W7:6077.85us/0us W5:1774.74us/531us W3:1624.42us/609us W2:1370.28us/735us peak 398MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 3 C3 W7:6015.7us/0us W8:1538.16us/719us W9:806.86us/516us W2:1485.64us/578us W5:996.18us/484us W1:1808.8us/594us W3:1708.81us/578us W10:2826.55us/1202us peak 398MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_host-lab Removed 
+ Network mongodb-security-c3_secure-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 3 C2 W7:38255.1us/0us W8:496.19us/484us W9:586.48us/500us W2:1218.94us/391us W5:1319.22us/718us W1:1733.26us/751us W3:1627.47us/719us W10:5046.29us/1719us peak 376MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 3 C1 W7:-319.95us/800us W8:410.42us/578us W9:1377.02us/594us W2:923.43us/562us W5:899.53us/453us W1:1020.31us/641us W3:834.23us/610us W10:2261.11us/953us peak 363MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 3 C0 W7:37488.6us/0us W8:679.49us/671us W9:744.91us/625us W2:1916.86us/844us W5:1636.68us/579us W1:1464.11us/501us W3:1553.53us/719us W10:2778.05us/1234us peak 264MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 3 C4 W7:29027.55us/3100us W8:1315.29us/704us W9:660.18us/609us W2:1706.43us/672us W5:1939.46us/906us W1:1866.08us/1109us W3:1795.45us/765us W10:3654.42us/1953us peak 397MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 3 C5 W7:25152.2us/0us W8:1356.01us/751us W9:681.44us/578us W2:1732.47us/765us W5:1920.91us/719us W1:1752.37us/844us W3:1686.93us/687us W10:3420.64us/1609us peak 402MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 4 C1 W7:-2855.3us/1550us W10:2619.06us/1390us W8:372.45us/595us W3:1138.8us/530us W1:1351.62us/578us W5:1254.95us/485us W9:441.48us/515us W2:1059.57us/657us peak 377MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removed 
+ Network mongodb-security-c1_host-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 4 C2 W7:1613.1us/0us W10:2505.42us/1124us W8:320.63us/547us W3:1156.64us/547us W1:1678.18us/671us W5:1295.57us/563us W9:381.19us/485us W2:1137.23us/656us peak 367MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 4 C4 W7:11158.85us/800us W10:3689.22us/1844us W8:1765.79us/765us W3:1374.76us/751us W1:1758.23us/813us W5:2174.27us/953us W9:843.61us/609us W2:1850.18us/579us peak 397MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 4 C3 W7:31122.2us/750us W10:2570.81us/1516us W8:1343.99us/688us W3:1701.82us/719us W1:1178.19us/718us W5:1498.82us/562us W9:1609.32us/656us W2:1797.37us/656us peak 398MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 4 C5 W7:16347.3us/0us W10:3202.37us/1797us W8:1738.55us/718us W3:1165.3us/641us W1:1519.49us/891us W5:2182.02us/968us W9:1133.29us/577us W2:1755.67us/736us peak 394MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 4 C0 W7:25683.05us/2300us W10:2272.84us/1438us W8:1381.46us/688us W3:1362.63us/547us W1:1374.24us/657us W5:1766.28us/641us W9:610.74us/546us W2:1353.63us/609us peak 267MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 5 C4 W2:1621.07us/594us W9:1218.91us/641us W3:1855.43us/922us W1:1502.16us/844us W8:1307.21us/672us W5:1846.18us/922us W7:7439.5us/2300us W10:3722.54us/1766us peak 397MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 5 C0 W2:1009.7us/656us W9:1908.88us/656us W3:1718.89us/704us W1:1380.31us/577us W8:555.37us/641us W5:1434.11us/515us W7:11970.7us/1550us W10:3098.79us/1407us peak 267MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_host-lab Removed 
+ Network mongodb-security-c0_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 5 C3 W2:1126.75us/671us W9:1671.27us/672us W3:1201.04us/656us W1:1860.83us/827us W8:1807.08us/750us W5:1309.04us/454us W7:23907.75us/800us W10:3009.21us/1266us peak 393MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 5 C2 W2:1242.92us/625us W9:406.94us/532us W3:1167.83us/530us W1:1213.3us/626us W8:711.31us/797us W5:1071.99us/657us W7:18583us/3150us W10:1862.26us/1047us peak 365MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 5 C5 W2:1691.61us/782us W9:1086.48us/578us W3:1673.99us/813us W1:1517.92us/1109us W8:1576.61us/703us W5:1907.24us/672us W7:6325.55us/800us W10:4129.91us/1891us peak 393MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 5 C1 W2:1273.33us/594us W9:418.71us/501us W3:1196.74us/641us W1:1194.46us/609us W8:931.42us/829us W5:1069.06us/577us W7:19176.4us/0us W10:1756.84us/1344us peak 376MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 6 C0 W10:2539.05us/1422us W9:1346.29us/547us W3:1092.15us/625us W7:11833.45us/1550us W8:545.2us/563us W2:1299.7us/484us W1:1811.17us/765us W5:1458.87us/594us peak 268MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 6 C3 W10:3165.81us/1438us W9:695.53us/578us W3:1759.96us/890us W7:26059.8us/0us W8:1194.06us/734us W2:1725.53us/626us W1:1282.7us/672us W5:1882.41us/813us peak 401MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 6 C4 W10:3721.15us/1609us W9:1297.57us/610us W3:1439.63us/766us W7:29165.5us/2350us W8:1055.55us/844us W2:1718.63us/655us W1:1877.96us/797us W5:1843.1us/750us peak 392MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_secure-lab Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 6 C2 W10:2929.19us/1313us W9:678.85us/562us W3:1565.31us/532us W7:7639.45us/1550us W8:1864.21us/765us W2:1033.58us/563us W1:898.02us/641us W5:1130.11us/578us peak 382MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removed 
+ Network mongodb-security-c2_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 6 C1 W10:2154.61us/1421us W9:1442.92us/563us W3:1115.9us/562us W7:3189.6us/800us W8:364.13us/594us W2:1199.59us/547us W1:1202.35us/531us W5:1240us/625us peak 367MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_secure-lab Removed 
+ Network mongodb-security-c1_host-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 6 C5 W10:3413.41us/1640us W9:1762.07us/781us W3:1143.63us/626us W7:23924.6us/750us W8:868.43us/626us W2:1676.49us/703us W1:2076.07us/1095us W5:1872.3us/703us peak 393MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 7 C1 W8:612.01us/735us W10:2515.02us/1156us W3:1110.82us/548us W7:-4175.95us/750us W1:1642.27us/688us W2:1084.83us/578us W9:404.6us/516us W5:1557.43us/703us peak 366MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 7 C3 W8:1460.94us/781us W10:2315.85us/1266us W3:1659.85us/765us W7:27683.8us/0us W1:1141.23us/749us W2:1253.04us/735us W9:1526.95us/656us W5:1769.46us/844us peak 393MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 7 C0 W8:556.04us/624us W10:3803.13us/1453us W3:1439.44us/766us W7:5772.65us/1550us W1:1566.98us/438us W2:1431.25us/765us W9:744.33us/579us W5:1374.54us/468us peak 266MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 7 C4 W8:1313.2us/703us W10:3928.06us/2047us W3:1888.18us/781us W7:7318.3us/0us W1:2097.85us/1218us W2:1872.43us/641us W9:729.47us/688us W5:2449.08us/968us peak 398MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_secure-lab Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 7 C5 W8:955.28us/688us W10:3930.57us/1828us W3:1817.05us/750us W7:6295.6us/0us W1:1910.17us/985us W2:2176.29us/938us W9:868.69us/625us W5:1814.96us/1141us peak 397MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 7 C2 W8:1672.5us/735us W10:2188.21us/1218us W3:1630.04us/688us W7:25568.55us/2350us W1:1611.88us/718us W2:1273.2us/516us W9:653.48us/578us W5:1942.28us/843us peak 396MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 8 C5 W8:959.51us/671us W2:1801.92us/548us W7:11047.6us/3900us W10:3874.54us/1704us W1:1960.23us/953us W5:2161.75us/1016us W9:976.15us/719us W3:1481.54us/719us peak 409MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 8 C4 W8:1329.16us/718us W2:1751.23us/610us W7:7453.35us/0us W10:3993.54us/1828us W1:1870.27us/953us W5:2293.42us/891us W9:768.53us/641us W3:1838.89us/797us peak 395MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_secure-lab Removed 
+ Network mongodb-security-c4_host-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 8 C0 W8:1226.13us/672us W2:2486.24us/907us W7:6941.45us/0us W10:2847.55us/937us W1:1201.02us/766us W5:1626.22us/703us W9:724.02us/625us W3:1380.96us/641us peak 268MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 8 C2 W8:404.22us/595us W2:1240.47us/656us W7:-1260.1us/0us W10:2574.3us/1203us W1:1504.54us/765us W5:1316.18us/704us W9:824.86us/547us W3:858.17us/594us peak 375MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removed 
+ Network mongodb-security-c2_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 8 C3 W8:1405.1us/781us W2:1666.92us/579us W7:6094.3us/0us W10:3552.06us/1390us W1:1224.54us/688us W5:1274.01us/656us W9:1772.51us/672us W3:1751.63us/860us peak 393MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 8 C1 W8:508.39us/594us W2:1147.57us/624us W7:25036.8us/0us W10:2140.33us/1001us W1:1663.59us/624us W5:1452.65us/422us W9:921.72us/562us W3:856.22us/812us peak 365MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removed 
+ Network mongodb-security-c1_host-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 9 C3 W1:1404.74us/734us W2:1733.9us/656us W9:1066.09us/626us W3:2037.08us/828us W8:1446.47us/766us W5:1835.57us/593us W7:6004.6us/0us W10:3434.44us/1392us peak 393MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removed 
+ Network mongodb-security-c3_host-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 9 C0 W1:978.41us/516us W2:1475.76us/859us W9:1707.59us/656us W3:1205.15us/563us W8:539.68us/578us W5:1631.03us/703us W7:7261.6us/0us W10:2983.22us/1516us peak 268MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Network mongodb-security-c0_secure-lab Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 9 C1 W1:1305.28us/719us W2:1017.06us/547us W9:430.9us/578us W3:1183.78us/438us W8:632.59us/719us W5:1469.83us/782us W7:15504.9us/0us W10:2096.03us/1094us peak 366MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 9 C2 W1:1458.58us/749us W2:1320.96us/469us W9:635.77us/547us W3:1425.19us/671us W8:1607.61us/782us W5:1193.12us/578us W7:18210.7us/750us W10:2045.86us/954us peak 372MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removed 
+ Network mongodb-security-c2_secure-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 9 C5 W1:1667.48us/1109us W2:1864.19us/812us W9:1830.5us/656us W3:1151.05us/578us W8:1234.85us/688us W5:2018.07us/891us W7:10859.2us/750us W10:4605.88us/2250us peak 396MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 9 C4 W1:1752.06us/937us W2:2156.85us/938us W9:802.69us/625us W3:1892.93us/719us W8:677.53us/688us W5:2822.73us/1032us W7:26420.9us/0us W10:3258.4us/2015us peak 410MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Network mongodb-security-c3_secure-lab Creating 
+ Network mongodb-security-c3_secure-lab Created 
+ Network mongodb-security-c3_host-lab Creating 
+ Network mongodb-security-c3_host-lab Created 
+ Volume mongodb-security-c3_mongodb-data Creating 
+ Volume mongodb-security-c3_mongodb-data Created 
+ Container mongodb-security-c3 Creating 
+ Container mongodb-security-c3 Created 
+ Container mongodb-security-c3 Starting 
+ Container mongodb-security-c3 Started 
+ Container mongodb-security-c3 Waiting 
+ Container mongodb-security-c3 Healthy 
+block 10 C3 W9:762.08us/640us W8:895.76us/687us W2:1590.37us/751us W7:23413.7us/750us W5:2372.11us/719us W3:1567.11us/735us W10:3126.63us/1515us W1:1825.44us/718us peak 410MiB
+ Container mongodb-security-c3 Stopping 
+ Container mongodb-security-c3 Stopped 
+ Container mongodb-security-c3 Removing 
+ Container mongodb-security-c3 Removed 
+ Network mongodb-security-c3_host-lab Removing 
+ Network mongodb-security-c3_secure-lab Removing 
+ Network mongodb-security-c3_host-lab Removed 
+ Network mongodb-security-c3_secure-lab Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+block 10 C5 W9:1517.44us/595us W8:618.24us/625us W2:2822.6us/1015us W7:7212.15us/1550us W5:2173.57us/860us W3:1850.27us/546us W10:4667.67us/1766us W1:1932.18us/969us peak 409MiB
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removed 
+ Network mongodb-security-c5_host-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Network mongodb-security-c1_secure-lab Creating 
+ Network mongodb-security-c1_secure-lab Created 
+ Network mongodb-security-c1_host-lab Creating 
+ Network mongodb-security-c1_host-lab Created 
+ Volume mongodb-security-c1_mongodb-data Creating 
+ Volume mongodb-security-c1_mongodb-data Created 
+ Container mongodb-security-c1 Creating 
+ Container mongodb-security-c1 Created 
+ Container mongodb-security-c1 Starting 
+ Container mongodb-security-c1 Started 
+ Container mongodb-security-c1 Waiting 
+ Container mongodb-security-c1 Healthy 
+block 10 C1 W9:854.74us/562us W8:1147.83us/704us W2:1358.48us/718us W7:2608us/800us W5:1466.73us/703us W3:1974.37us/796us W10:3042.07us/1625us W1:2723.93us/609us peak 371MiB
+ Container mongodb-security-c1 Stopping 
+ Container mongodb-security-c1 Stopped 
+ Container mongodb-security-c1 Removing 
+ Container mongodb-security-c1 Removed 
+ Network mongodb-security-c1_host-lab Removing 
+ Network mongodb-security-c1_secure-lab Removing 
+ Network mongodb-security-c1_host-lab Removed 
+ Network mongodb-security-c1_secure-lab Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Network mongodb-security-c4_secure-lab Creating 
+ Network mongodb-security-c4_secure-lab Created 
+ Network mongodb-security-c4_host-lab Creating 
+ Network mongodb-security-c4_host-lab Created 
+ Volume mongodb-security-c4_mongodb-data Creating 
+ Volume mongodb-security-c4_mongodb-data Created 
+ Container mongodb-security-c4 Creating 
+ Container mongodb-security-c4 Created 
+ Container mongodb-security-c4 Starting 
+ Container mongodb-security-c4 Started 
+ Container mongodb-security-c4 Waiting 
+ Container mongodb-security-c4 Healthy 
+block 10 C4 W9:1754.24us/672us W8:630.02us/578us W2:2566.77us/843us W7:7868.2us/0us W5:2067.53us/891us W3:1865.74us/703us W10:4679.9us/2125us W1:1872.73us/953us peak 411MiB
+ Container mongodb-security-c4 Stopping 
+ Container mongodb-security-c4 Stopped 
+ Container mongodb-security-c4 Removing 
+ Container mongodb-security-c4 Removed 
+ Network mongodb-security-c4_secure-lab Removing 
+ Network mongodb-security-c4_host-lab Removing 
+ Network mongodb-security-c4_host-lab Removed 
+ Network mongodb-security-c4_secure-lab Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Network mongodb-security-c2_host-lab Creating 
+ Network mongodb-security-c2_host-lab Created 
+ Network mongodb-security-c2_secure-lab Creating 
+ Network mongodb-security-c2_secure-lab Created 
+ Volume mongodb-security-c2_mongodb-data Creating 
+ Volume mongodb-security-c2_mongodb-data Created 
+ Container mongodb-security-c2 Creating 
+ Container mongodb-security-c2 Created 
+ Container mongodb-security-c2 Starting 
+ Container mongodb-security-c2 Started 
+ Container mongodb-security-c2 Waiting 
+ Container mongodb-security-c2 Healthy 
+block 10 C2 W9:1340.46us/594us W8:875.88us/609us W2:1422.98us/735us W7:6092us/800us W5:1700.29us/733us W3:1479.39us/688us W10:2836.95us/1375us W1:2094.06us/875us peak 390MiB
+ Container mongodb-security-c2 Stopping 
+ Container mongodb-security-c2 Stopped 
+ Container mongodb-security-c2 Removing 
+ Container mongodb-security-c2 Removed 
+ Network mongodb-security-c2_secure-lab Removing 
+ Network mongodb-security-c2_host-lab Removing 
+ Network mongodb-security-c2_secure-lab Removed 
+ Network mongodb-security-c2_host-lab Removed 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_secure-lab Creating 
+ Network mongodb-security-c0_secure-lab Created 
+ Network mongodb-security-c0_host-lab Creating 
+ Network mongodb-security-c0_host-lab Created 
+ Volume mongodb-security-c0_mongodb-data Creating 
+ Volume mongodb-security-c0_mongodb-data Created 
+ Container mongodb-security-c0 Creating 
+ Container mongodb-security-c0 Created 
+ Container mongodb-security-c0 Starting 
+ Container mongodb-security-c0 Started 
+ Container mongodb-security-c0 Waiting 
+ Container mongodb-security-c0 Healthy 
+block 10 C0 W9:835.22us/578us W8:596.93us/593us W2:2088.91us/859us W7:28969.4us/2350us W5:1097.08us/469us W3:905.83us/656us W10:2623.57us/1329us W1:1450.13us/578us peak 262MiB
+ Container mongodb-security-c0 Stopping 
+ Container mongodb-security-c0 Stopped 
+ Container mongodb-security-c0 Removing 
+ Container mongodb-security-c0 Removed 
+ Network mongodb-security-c0_host-lab Removing 
+ Volume mongodb-security-c0_mongodb-data Removing 
+ Network mongodb-security-c0_secure-lab Removing 
+ Volume mongodb-security-c0_mongodb-data Removed 
+ Network mongodb-security-c0_host-lab Removed 
+ Network mongodb-security-c0_secure-lab Removed 
+ Volume mongodb-security-c1_mongodb-data Removing 
+ Volume mongodb-security-c1_mongodb-data Removed 
+ Volume mongodb-security-c2_mongodb-data Removing 
+ Volume mongodb-security-c2_mongodb-data Removed 
+ Volume mongodb-security-c3_mongodb-data Removing 
+ Volume mongodb-security-c3_mongodb-data Removed 
+ Volume mongodb-security-c4_mongodb-data Removing 
+ Volume mongodb-security-c4_mongodb-data Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+[
+ {
+  "comparison": "C1/C0",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": -7.56,
+   "W2c1": -22.96,
+   "W3c1": -16.14,
+   "W5c1": -10.28,
+   "W7c1": -64.3,
+   "W8c10": -13.12,
+   "W9c10": 4.76,
+   "W10c1": -16.87
+  },
+  "serverCpuLayerMedianPercent": -14.63,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 2.68,
+   "W2c1": -17.94,
+   "W3c1": -12.62,
+   "W5c1": 8.23,
+   "W7c1": -40.5,
+   "W8c10": -2.98,
+   "W9c10": -7.88,
+   "W10c1": -7.8
+  },
+  "clientCpuLayerMedianPercent": -7.84
+ },
+ {
+  "comparison": "C2/C1",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": 4.95,
+   "W2c1": 6.04,
+   "W3c1": 0.9,
+   "W5c1": 0.26,
+   "W7c1": -52.02,
+   "W8c10": 3.49,
+   "W9c10": -10.05,
+   "W10c1": 1.8
+  },
+  "serverCpuLayerMedianPercent": 1.35,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 11.14,
+   "W2c1": 1.11,
+   "W3c1": -1.07,
+   "W5c1": 9.07,
+   "W7c1": 46.88,
+   "W8c10": -1.93,
+   "W9c10": 2.76,
+   "W10c1": -3.17
+  },
+  "clientCpuLayerMedianPercent": 1.94
+ },
+ {
+  "comparison": "C3/C2",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": 0.33,
+   "W2c1": 32.82,
+   "W3c1": 27.68,
+   "W5c1": 30.81,
+   "W7c1": -29.38,
+   "W8c10": 58.55,
+   "W9c10": 73.92,
+   "W10c1": 24.1
+  },
+  "serverCpuLayerMedianPercent": 29.24,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 4.58,
+   "W2c1": 13.44,
+   "W3c1": 24.67,
+   "W5c1": -0.09,
+   "W7c1": -100,
+   "W8c10": 9.53,
+   "W9c10": 13.97,
+   "W10c1": 16.14
+  },
+  "clientCpuLayerMedianPercent": 11.48
+ },
+ {
+  "comparison": "C4/C3",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": 47.16,
+   "W2c1": 19.24,
+   "W3c1": 5.03,
+   "W5c1": 39.72,
+   "W7c1": 4.4,
+   "W8c10": -13.04,
+   "W9c10": -25.89,
+   "W10c1": 20.62
+  },
+  "serverCpuLayerMedianPercent": 12.13,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 32.76,
+   "W2c1": -3.42,
+   "W3c1": -1.13,
+   "W5c1": 38.53,
+   "W7c1": null,
+   "W8c10": -9.03,
+   "W9c10": -2.39,
+   "W10c1": 39.88
+  },
+  "clientCpuLayerMedianPercent": -0.56
+ },
+ {
+  "comparison": "C5/C4",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": -5.46,
+   "W2c1": -0.46,
+   "W3c1": -14.6,
+   "W5c1": -0.3,
+   "W7c1": -10.84,
+   "W8c10": 0.78,
+   "W9c10": 30.68,
+   "W10c1": -4.69
+  },
+  "serverCpuLayerMedianPercent": -2.58,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 2.52,
+   "W2c1": 12.37,
+   "W3c1": -13.23,
+   "W5c1": -0.95,
+   "W7c1": 0,
+   "W8c10": 2.31,
+   "W9c10": -0.07,
+   "W10c1": -8.74
+  },
+  "clientCpuLayerMedianPercent": -0.04
+ },
+ {
+  "comparison": "C4/C0",
+  "serverCpuPerOpChangePercent": {
+   "W1c1": 31.51,
+   "W2c1": 34.46,
+   "W3c1": 32.49,
+   "W5c1": 45.24,
+   "W7c1": -30.21,
+   "W8c10": 26.68,
+   "W9c10": -2.81,
+   "W10c1": 43.4
+  },
+  "serverCpuLayerMedianPercent": 32,
+  "clientCpuPerOpChangePercent": {
+   "W1c1": 55.58,
+   "W2c1": -10.57,
+   "W3c1": 14.86,
+   "W5c1": 49.34,
+   "W7c1": 24.19,
+   "W8c10": 5.88,
+   "W9c10": 7.04,
+   "W10c1": 36.9
+  },
+  "clientCpuLayerMedianPercent": 19.52
+ }
+]
+ghi D:\Ths\CSDLNCV2\MongoDB\benchmark\extension\e19\resources.json

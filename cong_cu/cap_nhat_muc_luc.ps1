@@ -1,15 +1,21 @@
 ﻿# Update TOC, lists of tables/figures and export PDF with the real Microsoft Word.
-# (On this machine the COM name "Word.Application" opens WPS, so WINWORD.EXE is started directly.)
+# On this machine the COM name "Word.Application" and the .docx file moniker open WPS, so WINWORD.EXE is
+# started directly and the script binds to the document only after Word's window shows it (Word then owns
+# the file moniker in the Running Object Table). The script refuses to run if Word is already open.
 param([string]$Docx, [string]$Pdf)
 $exe = 'C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE'
-$d = $null; $mine = $false
-try { $d = [Runtime.InteropServices.Marshal]::BindToMoniker($Docx) } catch {}
-if (-not $d -or $d.Application.Path -notlike '*Office16*') {
-  if (Get-Process WINWORD -ErrorAction SilentlyContinue) { 'Microsoft Word is already open: close it and run again.'; exit 1 }
-  Start-Process $exe -ArgumentList '/q', '/n', "`"$Docx`"" -WindowStyle Minimized; $mine = $true
-  for ($i = 0; $i -lt 40; $i++) { Start-Sleep 2; try { $d = [Runtime.InteropServices.Marshal]::BindToMoniker($Docx) } catch {}; if ($d -and $d.Application.Path -like '*Office16*') { break } }
-} else { $mine = $true }
-$w = $d.Application; $w.DisplayAlerts = 0
+if (Get-Process WINWORD -ErrorAction SilentlyContinue) { 'Microsoft Word is already open: close it and run again.'; exit 1 }
+$name = [IO.Path]::GetFileNameWithoutExtension($Docx)
+$p = Start-Process $exe -ArgumentList '/q', '/n', "`"$Docx`"" -WindowStyle Minimized -PassThru
+$d = $null
+for ($i = 0; $i -lt 60; $i++) {
+  Start-Sleep 2; $p.Refresh()
+  if ($p.MainWindowTitle -like "*$name*") { Start-Sleep 2; $d = [Runtime.InteropServices.Marshal]::BindToMoniker($Docx); break }
+}
+if (-not $d) { 'Word did not open the document.'; Stop-Process -Id $p.Id; exit 1 }
+$w = $d.Application
+if ($w.Version -ne '16.0' -or $d.ReadOnly) { "Bound to $($w.Name) $($w.Version), read-only: $($d.ReadOnly). Stopping."; Stop-Process -Id $p.Id; exit 1 }
+$w.DisplayAlerts = 0
 try {
   [void]$d.Fields.Update(); $d.Repaginate()
   foreach ($t in $d.TablesOfContents) { $t.Update() }
@@ -20,4 +26,8 @@ try {
   "$($w.Name) $($w.Version); TOC: $($d.TablesOfContents.Count); TOF: $($d.TablesOfFigures.Count); trang: $($d.ComputeStatistics(2)); hinh: $($d.InlineShapes.Count); bang: $($d.Tables.Count)"
   $d.Save()
   $d.ExportAsFixedFormat($Pdf, 17)
-} finally { $d.Close(0); if ($mine -and $w.Documents.Count -eq 0) { try { $w.Quit() } catch {} } }
+} finally {
+  $d.Close(0)
+  try { $w.Quit() } catch {}
+  Start-Sleep 3; if (-not $p.HasExited) { Stop-Process -Id $p.Id }
+}

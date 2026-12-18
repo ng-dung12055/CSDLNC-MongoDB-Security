@@ -120,7 +120,7 @@ K2 và K3 dùng DEK theo chủ thể. Ở C4 và C5, lab dùng một DEK chung c
 
 ### 6.3.1. Thiết kế
 
-Các thí nghiệm trước dùng một `mongod` standalone. Production thường chạy replica set, và Queryable Encryption chỉ chạy trên replica set hoặc sharded cluster ([QE limitations v8.0](https://www.mongodb.com/docs/v8.0/core/queryable-encryption/reference/limitations/)). Thí nghiệm E6 dựng replica set `rs0` gồm ba node, `mongo1` ưu tiên làm primary [E6]:
+Các thí nghiệm trước dùng một `mongod` standalone. Production thường chạy replica set, và Queryable Encryption chỉ chạy trên replica set hoặc sharded cluster [53]. Thí nghiệm E6 dựng replica set `rs0` gồm ba node, `mongo1` ưu tiên làm primary [E6]:
 
 - **Một Docker host.** Ba node chạy trên cùng một máy. Mỗi node có giới hạn 2 CPU và 4 GiB như C0–C5 (`docker/rs/compose.yml`).
 - **Cấu hình `mongod`** (`docker/rs/mongod.conf`): `requireTLS`, `disabledProtocols: TLS1_0,TLS1_1`, `authorization: enabled`, `javascriptEnabled: false`, và `keyFile` cho xác thực giữa các thành viên. Như C5, `allowConnectionsWithoutCertificates: true`, nên client không bắt buộc có chứng chỉ.
@@ -158,7 +158,7 @@ Cả 7/7 ca đạt. Ba ca cần bàn thêm.
 - 110,3 ms và 121,4 ms là thời điểm script nhìn thấy bản ghi trên mongo2 và mongo3. Mỗi secondary được đọc qua một kết nối mới, và mongo3 chỉ được kiểm sau khi kiểm xong mongo2.
 - Script đọc ngay sau khi kết nối, và chỉ chờ 50 ms sau mỗi lần chưa thấy bản ghi. Tệp kết quả không lưu số lần đọc, nên không tách được thời gian chờ.
 
-Độ trễ của ghi w:majority được đo riêng ở mục 6.3.3. Theo tài liệu MongoDB, w:majority xác nhận rằng đa số thành viên có quyền bầu và chứa dữ liệu đã ghi bền vững thay đổi vào oplog cục bộ. Các thành viên áp dụng thay đổi đó sau, theo cách bất đồng bộ. Vì vậy truy vấn trên secondary ngay sau khi ack có thể chưa thấy bản ghi; ứng dụng cần đọc ngay thì dùng causally consistent session ([Write Concern v8.0](https://www.mongodb.com/docs/v8.0/reference/write-concern/)). RS05 không định lượng được khoảng chênh này.
+Độ trễ của ghi w:majority được đo riêng ở mục 6.3.3. Theo tài liệu MongoDB, w:majority xác nhận rằng đa số thành viên có quyền bầu và chứa dữ liệu đã ghi bền vững thay đổi vào oplog cục bộ. Các thành viên áp dụng thay đổi đó sau, theo cách bất đồng bộ. Vì vậy truy vấn trên secondary ngay sau khi ack có thể chưa thấy bản ghi; ứng dụng cần đọc ngay thì dùng causally consistent session [54]. RS05 không định lượng được khoảng chênh này.
 
 ### 6.3.3. Chi phí của write concern
 
@@ -173,7 +173,7 @@ Bảng 6.5 so độ trễ insert giữa w:1 và w:majority.
 
 *Ghi chú Bảng 6.5.* Nguồn: `replica-qe.json`, khóa `writeConcern` [E6]. Mỗi thao tác chèn một document có trường `payload` dài 200 byte, cùng vài trường nhỏ khác, vào collection `wc_probe`. 5 lần lặp × 500 thao tác, mỗi lần lặp có 20 lượt warm-up. Thứ tự đo cố định w:1 → w:majority, hai pha ghi vào cùng một collection (`run-replica-qe.mjs:343–353`).
 
-Trong lượt đo này, p50 của w:majority gấp khoảng 7,4 lần w:1 (5,6079 so với 0,7532 ms). Đổi lại là độ bền: với w:1, dữ liệu có thể bị rollback nếu primary ngừng vai trò trước khi bản ghi tới secondary; với w:majority, server chỉ ack khi đa số thành viên đã ghi bền vững vào oplog ([Write Concern v8.0](https://www.mongodb.com/docs/v8.0/reference/write-concern/)). Lab không chạy failover để kiểm điều này. Ba node nằm trên cùng một host, nên phép đo không gồm độ trễ mạng giữa các máy; chi phí trên cụm nhiều máy chưa được đo. Kết quả cho thấy chi phí của một cấu hình an toàn không chỉ đến từ mã hóa mà còn từ các bảo đảm về độ bền.
+Trong lượt đo này, p50 của w:majority gấp khoảng 7,4 lần w:1 (5,6079 so với 0,7532 ms). Đổi lại là độ bền: với w:1, dữ liệu có thể bị rollback nếu primary ngừng vai trò trước khi bản ghi tới secondary; với w:majority, server chỉ ack khi đa số thành viên đã ghi bền vững vào oplog [54]. Lab không chạy failover để kiểm điều này. Ba node nằm trên cùng một host, nên phép đo không gồm độ trễ mạng giữa các máy; chi phí trên cụm nhiều máy chưa được đo. Kết quả cho thấy chi phí của một cấu hình an toàn không chỉ đến từ mã hóa mà còn từ các bảo đảm về độ bền.
 
 ## 6.4. Queryable Encryption và quy tắc chọn chế độ
 
@@ -230,16 +230,16 @@ p50 của truy vấn bằng gấp khoảng 2,0 lần P; trong lượt `explain` 
 - **Nạp hàng loạt.** Thời gian nạp gấp khoảng 210 lần P (90.172,7 so với 428,9 ms). Đường đo gồm mã hóa ở client, sinh trung bình 13 tag mỗi document, và ghi thêm vào ESC, ECOC ở server. Lab không tách đóng góp của từng phần.
 - **Lưu trữ.** Tổng kích thước dữ liệu chưa nén cộng index gấp khoảng 17,47 lần P (68.626.732 so với 3.928.944 byte).
 - **Metadata không giảm khi xóa document.** Tại thời điểm lấy số liệu, ESC và ECOC mỗi collection có 163.150 document. Con số này đúng bằng 12.550 × 13, tức gồm cả 2.550 bản ghi thử đã chèn rồi xóa ở phép đo insert, không chỉ 10.000 bản ghi còn lại. Nếu quy metadata về 10.000 document theo tỷ lệ, tỷ số lưu trữ còn khoảng 16,2 lần. Đây là ước tính, không phải số đo.
-- **So với tài liệu.** MongoDB nêu mức 2–3 lần dung lượng cho collection mã hóa mọi trường ([Manage collections v8.0](https://www.mongodb.com/docs/v8.0/core/queryable-encryption/fundamentals/manage-collections/)). Số của lab cao hơn nhiều. Một cách giải thích là document của lab nhỏ (295 byte) trong khi truy vấn khoảng sinh nhiều tag; lab chưa thử bộ tham số hay kích thước document khác.
+- **So với tài liệu.** MongoDB nêu mức 2–3 lần dung lượng cho collection mã hóa mọi trường [55]. Số của lab cao hơn nhiều. Một cách giải thích là document của lab nhỏ (295 byte) trong khi truy vấn khoảng sinh nhiều tag; lab chưa thử bộ tham số hay kích thước document khác.
 - **Insert đơn lẻ.** p50 của QE là 10,98 ms so với 6,70 ms của P. Hàng này đo theo thứ tự cố định nên chỉ là số mô tả.
-- **Compaction.** Theo tài liệu, hai collection metadata lớn dần khi chèn hoặc cập nhật document. Lệnh `compactStructuredEncryptionData` làm rỗng ECOC và thu nhỏ ESC, và phải chạy thủ công ([Manage collections v8.0](https://www.mongodb.com/docs/v8.0/core/queryable-encryption/fundamentals/manage-collections/)). Lab chưa chạy lệnh này, nên số liệu lưu trữ ở trên là trước compaction.
+- **Compaction.** Theo tài liệu, hai collection metadata lớn dần khi chèn hoặc cập nhật document. Lệnh `compactStructuredEncryptionData` làm rỗng ECOC và thu nhỏ ESC, và phải chạy thủ công [55]. Lab chưa chạy lệnh này, nên số liệu lưu trữ ở trên là trước compaction.
 
 **Giới hạn của thí nghiệm QE:**
 
 - Ba node chạy trên một Docker host.
 - Chỉ một bộ tham số (contention factor 8, sparsity 2, trimFactor 6).
 - Dùng `bypassQueryAnalysis` với mã hóa tường minh, chạy bằng tài khoản `root`.
-- Mọi truy vấn QE chạy trên primary. Tài liệu MongoDB nêu rằng QE không hỗ trợ đọc từ secondary ([QE limitations v8.0](https://www.mongodb.com/docs/v8.0/core/queryable-encryption/reference/limitations/)), nên replica set không giúp chia tải đọc cho các collection này.
+- Mọi truy vấn QE chạy trên primary. Tài liệu MongoDB nêu rằng QE không hỗ trợ đọc từ secondary [53], nên replica set không giúp chia tải đọc cho các collection này.
 - 0,00% chỉ là kết quả của phép khôi phục tần suất từ một bản sao dữ liệu, với dữ liệu phụ trợ đã định. Kết quả không áp dụng cho kẻ quan sát liên tục mẫu truy cập và khối lượng kết quả; QE không che được hai thông tin này [47], [48].
 
 ### 6.4.3. Quy tắc chọn chế độ mã hóa

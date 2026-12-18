@@ -48,7 +48,7 @@ net:
     disabledProtocols: TLS1_0,TLS1_1
 security:
   authorization: enabled
-  javascriptEnabled: false   # chặn $where, $function, $accumulator, mapReduce JavaScript
+  javascriptEnabled: false   # chặn $where, $function, $accumulator, mapReduce
 ```
 
 *Ví dụ 5.2. Validator, view và quyền của hr_staff ở C5 (rút gọn từ `scripts/seed/seed.mjs` và `docker/shared/init-rbac.js`)*
@@ -66,12 +66,14 @@ db.createCollection("employees", {
   validationLevel: "strict", validationAction: "error" })
 
 db.createCollection("employees_directory", { viewOn: "employees",
-  pipeline: [ { $project: { _id: 1, employeeCode: 1, fullName: 1, departmentId: 1,
-                            email: 1, phone: 1, active: 1, createdAt: 1 } } ] })
+  pipeline: [ { $project: { _id: 1, employeeCode: 1, fullName: 1,
+      departmentId: 1, email: 1, phone: 1, active: 1, createdAt: 1 } } ] })
 
-// hr_staff (C5, sau ngày 17/12/2026): chỉ đọc view và departments, không có quyền ghi
-{ resource: { db: "secure_hr_db", collection: "employees_directory" }, actions: ["find"] },
-{ resource: { db: "secure_hr_db", collection: "departments" }, actions: ["find"] }
+// hr_staff (C5, sau 17/12/2026): chỉ đọc view và departments, không ghi
+{ resource: { db: "secure_hr_db", collection: "employees_directory" },
+  actions: ["find"] },
+{ resource: { db: "secure_hr_db", collection: "departments" },
+  actions: ["find"] }
 ```
 
 View dùng phép chiếu liệt kê trường được giữ (inclusion projection). Một trường mới thêm vào `employees` sẽ không tự xuất hiện trong view nếu không được thêm vào danh sách `DIRECTORY_FIELDS`.
@@ -84,7 +86,7 @@ Mục 1.1 đã nêu ba cách tách quyền đọc trường nhạy cảm nhúng 
 
 | Cách làm | Điểm kiểm soát | Thay đổi lược đồ và ứng dụng | Giới hạn | Trong lab |
 |---|---|---|---|---|
-| View chiếu (C5) | RBAC của server: vai trò chỉ có `find` trên view, không có quyền trên collection gốc | Giữ nguyên lược đồ embedding và đường truy cập của ứng dụng | View chỉ đọc: thao tác ghi lên view trả về lỗi ([Views v8.0](https://www.mongodb.com/docs/v8.0/core/views/)). Vai trò chỉ đọc view thì không tự sửa hồ sơ được (5.1.3). | Đã kiểm: SEC16–SEC18, A3 trên C5 |
+| View chiếu (C5) | RBAC của server: vai trò chỉ có `find` trên view, không có quyền trên collection gốc | Giữ nguyên lược đồ embedding và đường truy cập của ứng dụng | View chỉ đọc: thao tác ghi lên view trả về lỗi [51]. Vai trò chỉ đọc view thì không tự sửa hồ sơ được (5.1.3). | Đã kiểm: SEC16–SEC18, A3 trên C5 |
 | Tách collection (ví dụ `employees_public` / `employees_sensitive`) | RBAC theo collection là đủ | Đổi lược đồ: đọc hồ sơ đầy đủ cần `$lookup` hoặc hai truy vấn; ghi cả hai phần cần transaction nhiều document | Mất hai ưu điểm của embedding nêu ở Bảng 2.2: đọc trong một document và tính nguyên tử trên một document | Chưa làm; đưa vào Hướng phát triển |
 | Chỉ CSFLE (như C4) | Khóa: vai trò không có quyền đọc key vault và không có khóa thì không giải mã được | Không đổi lược đồ | Vai trò vẫn đọc được ciphertext. Nếu còn quyền ghi, vai trò đó làm giả, ghi đè hoặc tráo được ciphertext (WP1–WP3 trên C5 ban đầu, mục 5.2.3) | Đã kiểm: A3 trên C4 |
 | Lọc trường ở ứng dụng (projection hoặc `$redact` trong truy vấn của ứng dụng) | Mã ứng dụng | Không đổi lược đồ | Tài khoản cơ sở dữ liệu vẫn có `find` trên `employees`. Ai dùng trực tiếp credential đó vẫn đọc được trường nhạy cảm | Không dùng |
@@ -290,13 +292,13 @@ Bảng 5.6 ghi độ trễ p50 theo cấu hình, và Hình 5.1 biểu diễn cù
 
 ### 5.4.1. Ước lượng chi phí RBAC qua hai thí nghiệm
 
-Benchmark gốc cho RBAC +4,04% (Bảng 4.8), còn RCBD cho +0,76% (Bảng 5.7). Hai thí nghiệm khác nhau cùng lúc ở năm điểm: thứ tự chạy, máy đo, chỉ số độ trễ, tập workload (16 tổ hợp so với 8) và cách tổng hợp. Để tách một phần các nguồn này, dữ liệu gốc được phân tích lại trên đúng 8 workload chung với RCBD, không đo thêm [E17]. Bảng 5.9 đặt các ước lượng cạnh nhau.
+Benchmark gốc cho RBAC +4,04% (Bảng 4.7), còn RCBD cho +0,76% (Bảng 5.7). Hai thí nghiệm khác nhau cùng lúc ở năm điểm: thứ tự chạy, máy đo, chỉ số độ trễ, tập workload (16 tổ hợp so với 8) và cách tổng hợp. Để tách một phần các nguồn này, dữ liệu gốc được phân tích lại trên đúng 8 workload chung với RCBD, không đo thêm [E17]. Bảng 5.9 đặt các ước lượng cạnh nhau.
 
 *Bảng 5.9. Ước lượng chi phí RBAC (C2/C1) theo dữ liệu, chỉ số và cách tổng hợp*
 
 | Ước lượng | Dữ liệu | Tập workload | Chỉ số trong mỗi lượt | Cách tổng hợp | Giá trị | Workload có ý nghĩa |
 |---|---|---|---|---|---|---|
-| Benchmark gốc (Bảng 4.8) | E1: 22/08/2026, Ryzen 5 5500U, thứ tự cố định | 16 tổ hợp | Độ trễ trung bình | Trung bình qua 10 lượt, % thay đổi, trung vị qua 16 | +4,04% | 0/16 (Holm) |
+| Benchmark gốc (Bảng 4.7) | E1: 22/08/2026, Ryzen 5 5500U, thứ tự cố định | 16 tổ hợp | Độ trễ trung bình | Trung bình qua 10 lượt, % thay đổi, trung vị qua 16 | +4,04% | 0/16 (Holm) |
 | Phân tích lại, theo trung bình | E1 | 8 tổ hợp chung với RCBD | Độ trễ trung bình | Trung bình qua 10 lượt, % thay đổi, trung vị qua 8 | +4,57% | Không kiểm định |
 | Phân tích lại, theo p50 | E1 | 8 tổ hợp chung với RCBD | p50 | Trung vị qua 10 lượt, % thay đổi, trung vị qua 8 | +2,34% | Không kiểm định |
 | RCBD (p50) | E2: 26/11/2026, i7-14700K, thứ tự ngẫu nhiên | 8 | p50 | Tỷ số trong từng khối, trung vị qua 20 khối, trung vị qua 8 | +0,76% [0,21; 1,09] | 0/8 (Holm) |
@@ -306,7 +308,7 @@ Benchmark gốc cho RBAC +4,04% (Bảng 4.8), còn RCBD cho +0,76% (Bảng 5.7).
 
 Trên dữ liệu gốc, chỉ riêng việc đổi cách tóm tắt từ trung bình (trong lượt và qua lượt) sang p50 và trung vị (cùng 8 workload của RCBD) đã giảm ước lượng RBAC từ +4,57% xuống +2,34%. Khi ngẫu nhiên hóa thứ tự trên máy thứ hai và tính tỷ số trong khối, ước lượng còn +0,76% (CI95 bootstrap cấp lớp [0,21; 1,09]%; 0/8 workload có ý nghĩa sau Holm). Phần chênh còn lại gộp ảnh hưởng của thứ tự chạy, phần cứng và cách ghép cặp, tổng hợp; thiết kế hiện tại không tách riêng được. Con số +2,34% là phân tích bổ sung trên dữ liệu cũ, không phải lần chạy lại benchmark. Ở cả benchmark gốc (0/16) và RCBD (0/8), không workload nào có chi phí RBAC có ý nghĩa sau Holm.
 
-Về cơ chế, MongoDB giữ thông tin user và role trong cache sau khi xác thực ([invalidateUserCache v8.0](https://www.mongodb.com/docs/v8.0/reference/command/invalidateUserCache/)). Ước lượng RBAC nhỏ trong RCBD phù hợp với cơ chế này: kiểm một custom role với vài privilege không nhất thiết đắt hơn đáng kể so với role built-in `readWrite`. Nghiên cứu không đo riêng chi phí kiểm quyền, nên đây không phải kết luận đã được chứng minh.
+Về cơ chế, MongoDB giữ thông tin user và role trong cache sau khi xác thực [52]. Ước lượng RBAC nhỏ trong RCBD phù hợp với cơ chế này: kiểm một custom role với vài privilege không nhất thiết đắt hơn đáng kể so với role built-in `readWrite`. Nghiên cứu không đo riêng chi phí kiểm quyền, nên đây không phải kết luận đã được chứng minh.
 
 Với TLS và CSFLE, hai thí nghiệm cùng hướng. TLS: +3,08% ở dữ liệu gốc, +3,81% ở RCBD. CSFLE: ba workload W1, W5, W10 có ý nghĩa ở cả hai thí nghiệm. Hai so sánh này cũng khác nhau về máy đo, chỉ số và cách tổng hợp như RBAC, nên chỉ được đọc là cùng hướng, không được đọc là cùng độ lớn (Hình 5.2).
 
@@ -333,7 +335,7 @@ Bảng 5.10 là nơi duy nhất trong báo cáo trình bày đủ sáu cột c�
 | A9 | Ghi trường nhạy cảm dạng rõ | — | — | — | — | — | Schema |
 | | **Bị chặn** | **0/9** | **1/9** | **2/9** | **3/9** | **6/9** | **9/9** |
 
-*Ghi chú Bảng 5.10.* Nguồn: E3 (C0–C5) và E11 (C5 chạy lại). Viết tắt: Auth = Authentication (SCRAM-SHA-256); RBAC = least-privilege custom role; CSFLE + KV = CSFLE + RBAC trên key vault; RBAC + View = RBAC + view `employees_directory`; TLS = requireTLS; CSFLE = explicit CSFLE; JS off = `security.javascriptEnabled=false`; Guard = input validation tầng ứng dụng; Schema = `$jsonSchema` validator (bsonType binData). Trong 9/9 của C5, tám tấn công bị chặn bởi cấu hình MongoDB và CSFLE; A8 bị chặn bởi mã ứng dụng. Tên control đầy đủ như trong tệp kết quả nằm ở Bảng 4.11 và Bảng 5.4.
+*Ghi chú Bảng 5.10.* Nguồn: E3 (C0–C5) và E11 (C5 chạy lại). Viết tắt: Auth = Authentication (SCRAM-SHA-256); RBAC = least-privilege custom role; CSFLE + KV = CSFLE + RBAC trên key vault; RBAC + View = RBAC + view `employees_directory`; TLS = requireTLS; CSFLE = explicit CSFLE; JS off = `security.javascriptEnabled=false`; Guard = input validation tầng ứng dụng; Schema = `$jsonSchema` validator (bsonType binData). Trong 9/9 của C5, tám tấn công bị chặn bởi cấu hình MongoDB và CSFLE; A8 bị chặn bởi mã ứng dụng. Tên control đầy đủ như trong tệp kết quả nằm ở Bảng 4.10 và Bảng 5.4.
 
 [Hình 5.3. Ma trận tấn công thực nghiệm trên sáu cấu hình — dùng lại Hình 6.4 của v3.0]
 
@@ -411,7 +413,7 @@ Lab dùng `mongodb-client-encryption` 7.2.1 (libmongocrypt 1.20.1). Bản vá c�
 | PII không mã hóa (`fullName`, `email`, `phone`) lộ dạng rõ trên đĩa, backup | Kẻ có bản sao đĩa hoặc backup, DBA | **Đã quan sát** cho `fullName` (A5, A6 trên C5 ở E11); `email`, `phone` suy ra từ lược đồ | Mở rộng CSFLE nếu các trường này được xếp loại nhạy cảm | Mã hóa đĩa ở tầng hệ điều hành; encryption at rest của WiredTiger (Enterprise) |
 | TLS 1.0/1.1 chưa có phép thử bắt tay; chưa bắt buộc chứng chỉ client ở tầng TLS (mục 5.1.1) | Kẻ tấn công mạng, client giả | **Đã kiểm cấu hình** (`mongod.conf` của C5). SEC11 chỉ kiểm kết nối TLS với CA tin cậy thành công. Chưa thử bắt tay TLS 1.0/1.1, chưa thử bắt buộc chứng chỉ client. Cách kiểm đề xuất: `openssl s_client -tls1_1`. | Bắt buộc chứng chỉ client ở tầng TLS (mTLS); tách biệt với xác thực người dùng DB bằng X.509 (lab đang dùng SCRAM) | Quản lý vòng đời chứng chỉ (PKI) |
 
-*Ghi chú Bảng 5.13.* Bảng giữ các rủi ro có bằng chứng quan sát được hoặc gắn trực tiếp với cấu hình C5 (quyền ghi, validator, thư viện mã hóa, khóa, TLS, PII chưa mã hóa). Sáu rủi ro còn lại nằm ở Bảng PL.2 (Phụ lục C). Nguồn về tính năng Enterprise: [Auditing v8.0](https://www.mongodb.com/docs/v8.0/core/auditing/), [Encryption at Rest v8.0](https://www.mongodb.com/docs/v8.0/core/security-encryption-at-rest/). Nguồn CVE: [60] cho CVE-2026-106434 và [61] cho CVE-2026-106433, đối chiếu thêm với Debian Security Tracker và MongoDB Alerts.
+*Ghi chú Bảng 5.13.* Bảng giữ các rủi ro có bằng chứng quan sát được hoặc gắn trực tiếp với cấu hình C5 (quyền ghi, validator, thư viện mã hóa, khóa, TLS, PII chưa mã hóa). Sáu rủi ro còn lại nằm ở Bảng PL.2 (Phụ lục C). Nguồn về tính năng Enterprise: Auditing [12], Encryption at Rest [11]. Nguồn CVE: [60] cho CVE-2026-106434 và [61] cho CVE-2026-106433, đối chiếu thêm với Debian Security Tracker và MongoDB Alerts.
 
 **Tổng hợp 5.4.3.** Với hai tài khoản còn quyền ghi (`application_user`, hr_manager), server chấp nhận cả 14/14 thao tác WPM trên canary: 12/12 thao tác làm giả, tráo và xóa ở WPM2–WPM5, và 2/2 lần ghi BinData subtype 0 ở WPM1 (bước giải mã phía client báo lỗi khi đọc lại bản ghi WPM1). Kết quả vạch ranh giới của bảo vệ thuần tầng cơ sở dữ liệu khi dùng `$jsonSchema` và một DEK chung. Nó dẫn tới ba khuyến nghị: quyền ghi tối thiểu, nâng `mongodb-client-encryption` lên ≥ 7.2.2, và kiểm toàn vẹn ở ứng dụng.
 

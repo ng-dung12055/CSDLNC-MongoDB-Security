@@ -24,6 +24,8 @@ MongoDB thuộc nhóm document và tổ chức dữ liệu theo ba cấp: databa
 | Binary subtype 0 | `BinData(0, "...")` | Dữ liệu nhị phân chung |
 | Binary subtype 6 | `BinData(6, "...")` | Giá trị đã mã hóa bằng CSFLE hoặc Queryable Encryption |
 
+*Ghi chú Bảng 2.1.* Ví dụ trong bảng mang tính minh họa chung. Bộ sinh dữ liệu của lab (`dataset.mjs`) chỉ tạo các giá trị String, ObjectId, Date, số nguyên và Boolean; hồ sơ nhân viên không dùng Decimal128. Binary subtype 6 xuất hiện khi trường được mã hóa. Binary subtype 0 chỉ xuất hiện trong một phép thử ghi giá trị không phải ciphertext (`run-c5-privileged-write-probes.mjs`).
+
 Dữ liệu liên quan có thể đặt chung trong một document (embedding) hoặc tách thành collection riêng rồi tham chiếu (referencing). Lựa chọn thường dựa trên mẫu truy cập, nhưng nó cũng quyết định ranh giới phân quyền (Bảng 2.2).
 
 *Bảng 2.2. So sánh embedding và referencing*
@@ -103,16 +105,16 @@ Mô hình nguy cơ của báo cáo xác định tài sản, mối đe dọa và 
 | Mã | Mối đe dọa | Hậu quả | Control chính | Kịch bản kiểm chứng |
 |---|---|---|---|---|
 | T1 | Không bật xác thực | Truy cập trái phép | Xác thực | A1; SEC01, SEC02 |
-| T2 | Tài khoản có quyền quá lớn | Lạm dụng quyền, phá hủy dữ liệu | RBAC, quyền tối thiểu | A2, A3; SEC05–SEC09 |
-| T3 | Database phơi ra mạng | Tăng bề mặt tấn công | Giới hạn mạng | SEC14 |
+| T2 | Tài khoản có quyền quá lớn | Lạm dụng quyền, phá hủy dữ liệu | RBAC, quyền tối thiểu | A2, A3; SEC05–SEC09, SEC16–SEC18; WP |
+| T3 | Database phơi ra mạng | Tăng bề mặt tấn công | Giới hạn mạng | SEC14 (một phần) |
 | T4 | Đường truyền không mã hóa | Nghe lén dữ liệu | TLS | A4; SEC10, SEC11 |
-| T5 | Dữ liệu nhạy cảm ở dạng rõ | Lộ dữ liệu khi server, đĩa hoặc backup bị đọc | Mã hóa cấp trường | A3, A5, A6; SEC12, SEC13 |
+| T5 | Dữ liệu nhạy cảm ở dạng rõ | Lộ dữ liệu khi server, đĩa hoặc backup bị đọc | Mã hóa cấp trường | A3, A5, A6; SEC12, SEC13; RS06 |
 | T6 | Thiếu log | Khó điều tra và truy vết | Ghi log, auditing | SEC15 (một phần) |
 | T7 | Đầu vào chứa toán tử hoặc JavaScript | Vượt kiểm tra, đọc dữ liệu ngoài ý muốn | Kiểm đầu vào; tắt JavaScript phía server | A7, A8; SEC19, SEC22 |
 | T8 | Client ghi trường nhạy cảm ở dạng rõ | Phá vỡ giả định về mã hóa | Schema validation | A9; SEC20 |
 | T9 | Lộ hoặc mất khóa mã hóa | Mã hóa mất tác dụng hoặc mất dữ liệu | KMS, xoay vòng khóa, phân quyền key vault | K1–K3 (một phần) |
 
-*Ghi chú Bảng 2.4.* Các ca SEC01–SEC15 và kịch bản A1–A9 được định nghĩa ở mục 3.4; SEC16–SEC22 ở mục 5.2; K1–K3 ở mục 6.2. T6 chỉ được kiểm một phần vì bản Community không có native auditing. T9 chỉ được kiểm phần xoay vòng và xóa khóa.
+*Ghi chú Bảng 2.4.* Các ca SEC01–SEC15 và kịch bản A1–A9 được định nghĩa ở mục 3.4; SEC16–SEC22 ở mục 5.2; K1–K3 ở mục 6.2; RS06 ở mục 6.3.2. WP là các phép thử quyền ghi ở mục 5.2.3. SEC14 chỉ kiểm một phần T3 vì container còn nối vào một mạng bridge thông thường (mục 4.1). Việc làm giả hoặc tráo ciphertext bởi tài khoản có quyền ghi không có mã riêng trong bảng; mối đe dọa này được kiểm bằng WP và WPM ở Chương 5. Tấn công từ chối dịch vụ (DoS) nằm ngoài phạm vi báo cáo. T6 chỉ được kiểm một phần vì bản Community không có native auditing. T9 chỉ được kiểm phần xoay vòng và xóa khóa.
 
 ### 2.3.2. Xác thực
 
@@ -169,7 +171,7 @@ MongoDB phân biệt ba lớp mã hóa: trên đường truyền (TLS), khi lưu
 
 **CSFLE.** Ứng dụng mã hóa trường trước khi gửi, server chỉ nhận ciphertext. Bản Community hỗ trợ mã hóa tường minh và tự động giải mã; tự động mã hóa cần bản Enterprise hoặc Atlas [9]. Với mã hóa tường minh, trách nhiệm gọi hàm mã hóa thuộc về mã ứng dụng. Tài liệu MongoDB cảnh báo rằng trường có ít giá trị khác nhau, khi mã hóa deterministic, dễ bị phân tích tần suất [37]. Naveed và cộng sự [22] đã khôi phục phần lớn dữ liệu y tế mã hóa kiểu này bằng dữ liệu phụ trợ công khai.
 
-**Queryable Encryption.** Cơ chế này dựa trên lược đồ OST [46], thuộc họ structured encryption [45]. Giá trị được mã hóa ngẫu nhiên; khả năng truy vấn đến từ tag trong `__safeContent__` và hai collection metadata ESC, ECOC. Phiên bản 8.0 hỗ trợ truy vấn bằng và truy vấn khoảng [10]; truy vấn theo tiền tố, hậu tố và chuỗi con chỉ có ở các phiên bản sau, nằm ngoài phạm vi báo cáo. Cơ chế này được thiết kế để chống kẻ chỉ có bản sao dữ liệu. Kẻ quan sát được cả truy vấn vẫn thu được mẫu truy cập và số lượng kết quả, và với truy vấn khoảng, loại rò rỉ này có thể bị khai thác để tái dựng gần đúng giá trị [47], dù mức khả thi trên dữ liệu thực còn tùy trường hợp [48].
+**Queryable Encryption.** Cơ chế này dựa trên OST, tên mà Kamara và Moataz đặt cho lược đồ mã hóa document database của họ [46]; tài liệu không giải nghĩa chữ viết tắt này. Lược đồ được thiết kế để không lưu trạng thái ở client (stateless), cho phép nhiều client ghi đồng thời và không cần thêm vòng trao đổi khi truy vấn, và thuộc họ structured encryption [45]. Giá trị được mã hóa ngẫu nhiên; khả năng truy vấn đến từ tag trong `__safeContent__` và hai collection metadata ESC, ECOC. Phiên bản 8.0 hỗ trợ truy vấn bằng và truy vấn khoảng [10]; truy vấn theo tiền tố, hậu tố và chuỗi con chỉ có ở các phiên bản sau, nằm ngoài phạm vi báo cáo. Cơ chế này được thiết kế để chống kẻ chỉ có bản sao dữ liệu. Kẻ quan sát được cả truy vấn vẫn thu được mẫu truy cập và số lượng kết quả, và với truy vấn khoảng, loại rò rỉ này có thể bị khai thác để tái dựng gần đúng giá trị [47], dù mức khả thi trên dữ liệu thực còn tùy trường hợp [48].
 
 ### 2.4.2. Schema validation như rào chắn cho mã hóa
 
@@ -205,13 +207,15 @@ Bảng 2.6 gom các đặc điểm đã nêu thành danh sách rủi ro cần ki
 | WiredTiger nén nhưng không mã hóa | File dữ liệu và backup đọc được ngoài tầm kiểm soát của server | A6 (4.4.2) |
 | JavaScript phía server bật mặc định | Bề mặt injection | A7 (4.4.4); SEC19 (5.2.1) |
 | Mã hóa do client thực hiện | Server không biết trường nào phải mã hóa | A9 (4.4.4); SEC20 (5.2.1) |
-| Oplog nhân bản mọi lần ghi | Trường không mã hóa có mặt ở dạng rõ trên mọi node | RS06 (6.3.2) |
+| Oplog nhân bản mọi lần ghi | Trường không mã hóa có mặt ở dạng rõ trên mọi node (suy luận) | RS06 (6.3.2), đo trên secondary và oplog |
 | Write concern chọn được theo thao tác | Đánh đổi độ bền với độ trễ | 6.3.3 |
 | Mỗi lớp bảo vệ thêm việc xử lý | Chi phí độ trễ và throughput | 4.2, 4.3, 5.3 |
 
 Các cơ chế trên bù cho nhau theo nguyên tắc phòng vệ nhiều lớp (Hình 2.2). Xác thực trả lời "ai đang kết nối". RBAC trả lời "được làm gì". Giới hạn mạng và TLS bảo vệ đường đi. Mã hóa cấp trường bảo vệ dữ liệu ngay cả khi server bị đọc. Hai rào chắn ở rìa là kiểm đầu vào tại ứng dụng và schema validation tại server.
 
 [Hình 2.2. Mô hình phòng vệ nhiều lớp và mối đe dọa mà mỗi lớp nhắm tới]
+
+*Ghi chú Hình 2.2.* Các lớp được xếp chồng theo nguyên tắc phòng vệ nhiều lớp; mũi tên chỉ các lớp mà một yêu cầu phải vượt qua để tới dữ liệu, không phải luồng xử lý thực. Riêng CSFLE chạy ở client: giá trị được mã hóa trước khi gửi qua kênh TLS, server chỉ nhận và lưu ciphertext. Hai khung nét đứt là các cơ chế áp dụng xuyên suốt, không thuộc một lớp.
 
 ## 2.6. Tiểu kết chương
 
@@ -234,3 +238,5 @@ Các cơ chế của MongoDB đóng những mối đe dọa khác nhau, và có 
 - Hình 2.2 vẽ lại, thay Hình 3.1 của v3.0 vì hình cũ thiếu hai rào chắn ở rìa và quản lý khóa.
 - Số bảng: Bảng 2.2 giữ đúng số mà mục 5.1.2 đang dẫn.
 - Chương này chưa được Codex và Antigravity đối chiếu.
+
+**Bản 2 (18/12/2026, sau đối chiếu V8):** ghi chú Bảng 2.1 và Hình 2.2; đồng bộ Bảng 2.4 (T2, T3, T5, ghi chú WP/WPM và DoS); Bảng 2.6 dòng oplog; OST: đã đọc PDF của [46], tên OST không được giải nghĩa trong tài liệu nên không đưa vào bảng chữ viết tắt.

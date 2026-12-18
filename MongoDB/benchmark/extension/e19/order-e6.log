@@ -1,0 +1,156 @@
+ Network mongodb-security-rs_secure-lab Creating 
+ Network mongodb-security-rs_secure-lab Created 
+ Network mongodb-security-rs_host-lab Creating 
+ Network mongodb-security-rs_host-lab Created 
+ Volume mongodb-security-rs_mongo1-data Creating 
+ Volume mongodb-security-rs_mongo1-data Created 
+ Volume mongodb-security-rs_mongo2-data Creating 
+ Volume mongodb-security-rs_mongo2-data Created 
+ Volume mongodb-security-rs_mongo3-data Creating 
+ Volume mongodb-security-rs_mongo3-data Created 
+ Container mongo3 Creating 
+ Container mongo1 Creating 
+ Container mongo2 Creating 
+ Container mongo3 Created 
+ Container mongo2 Created 
+ Container mongo1 Created 
+ Container mongo1 Starting 
+ Container mongo2 Starting 
+ Container mongo3 Starting 
+ Container mongo2 Started 
+ Container mongo1 Started 
+ Container mongo3 Started 
+ Container mongo2 Waiting 
+ Container mongo3 Waiting 
+ Container mongo1 Waiting 
+ Container mongo1 Healthy 
+ Container mongo3 Healthy 
+ Container mongo2 Healthy 
+nạp P
+nạp D
+nạp QE
+rep 1 D>P>QE P:ins p50 6.8608 p95 12.6662 eq 2.6389 | D:ins p50 6.181 p95 9.0989 eq 2.7112 | QE:ins p50 13.3089 p95 22.1211 eq 4.4545
+rep 2 P>QE>D P:ins p50 6.0781 p95 9.2909 eq 2.5466 | D:ins p50 5.9871 p95 9.3712 eq 3.3069 | QE:ins p50 12.8844 p95 20.412 eq 4.1703
+rep 3 P>D>QE P:ins p50 6.6342 p95 13.4114 eq 2.5283 | D:ins p50 6.3235 p95 10.8837 eq 2.7095 | QE:ins p50 13.313 p95 27.5376 eq 4.5663
+rep 4 D>QE>P P:ins p50 6.4468 p95 12.4671 eq 2.9199 | D:ins p50 5.9514 p95 9.3037 eq 2.7205 | QE:ins p50 14.7543 p95 28.1679 eq 4.1618
+rep 5 D>QE>P P:ins p50 6.1344 p95 10.7374 eq 2.5088 | D:ins p50 6.2723 p95 9.9983 eq 3.0421 | QE:ins p50 12.9219 p95 22.8908 eq 4.0682
+rep 6 D>P>QE P:ins p50 5.975 p95 9.7207 eq 2.5602 | D:ins p50 6.8042 p95 12.3904 eq 3.2287 | QE:ins p50 13.2884 p95 22.7939 eq 4.2468
+rep 7 QE>P>D P:ins p50 6.2548 p95 8.7918 eq 2.6659 | D:ins p50 5.982 p95 8.8935 eq 2.7161 | QE:ins p50 13.5734 p95 23.1408 eq 4.0877
+rep 8 QE>D>P P:ins p50 6.5318 p95 13.4056 eq 2.5141 | D:ins p50 6.0373 p95 9.5687 eq 2.6888 | QE:ins p50 12.8198 p95 22.3666 eq 4.4161
+rep 9 P>D>QE P:ins p50 5.8458 p95 8.9686 eq 2.7332 | D:ins p50 6.5302 p95 13.8145 eq 2.808 | QE:ins p50 12.3169 p95 17.6579 eq 4.0361
+rep 10 QE>D>P P:ins p50 6.4644 p95 9.9451 eq 2.4594 | D:ins p50 6.8155 p95 14.1417 eq 2.6808 | QE:ins p50 13.3139 p95 22.8564 eq 4.4618
+{
+ "insert": {
+  "P": {
+   "n": 5000,
+   "meanMs": 6.9724,
+   "p50Ms": 6.308,
+   "p95Ms": 11.1309,
+   "p99Ms": 18.0702,
+   "maxMs": 42.0464
+  },
+  "D": {
+   "n": 5000,
+   "meanMs": 6.9061,
+   "p50Ms": 6.2393,
+   "p95Ms": 10.9698,
+   "p99Ms": 17.6283,
+   "maxMs": 49.0882
+  },
+  "QE": {
+   "n": 5000,
+   "meanMs": 14.6501,
+   "p50Ms": 13.1985,
+   "p95Ms": 22.9172,
+   "p99Ms": 36.3421,
+   "maxMs": 96.6466
+  }
+ },
+ "equality": {
+  "P": {
+   "n": 10000,
+   "meanMs": 2.8684,
+   "p50Ms": 2.5795,
+   "p95Ms": 4.5115,
+   "p99Ms": 7.1363,
+   "maxMs": 27.8243
+  },
+  "D": {
+   "n": 10000,
+   "meanMs": 3.096,
+   "p50Ms": 2.7871,
+   "p95Ms": 4.6981,
+   "p99Ms": 7.4228,
+   "maxMs": 29.0718
+  },
+  "QE": {
+   "n": 10000,
+   "meanMs": 4.7048,
+   "p50Ms": 4.2433,
+   "p95Ms": 7.2267,
+   "p99Ms": 10.7714,
+   "maxMs": 29.8741
+  }
+ },
+ "insertP95PerRep": {
+  "P": [
+   12.6662,
+   9.2909,
+   13.4114,
+   12.4671,
+   10.7374,
+   9.7207,
+   8.7918,
+   13.4056,
+   8.9686,
+   9.9451
+  ],
+  "D": [
+   9.0989,
+   9.3712,
+   10.8837,
+   9.3037,
+   9.9983,
+   12.3904,
+   8.8935,
+   9.5687,
+   13.8145,
+   14.1417
+  ],
+  "QE": [
+   22.1211,
+   20.412,
+   27.5376,
+   28.1679,
+   22.8908,
+   22.7939,
+   23.1408,
+   22.3666,
+   17.6579,
+   22.8564
+  ]
+ }
+}
+ghi D:\Ths\CSDLNCV2\MongoDB\benchmark\extension\e19\order-e6.json
+ Container mongo1 Stopping 
+ Container mongo3 Stopping 
+ Container mongo2 Stopping 
+ Container mongo3 Stopped 
+ Container mongo3 Removing 
+ Container mongo1 Stopped 
+ Container mongo1 Removing 
+ Container mongo3 Removed 
+ Container mongo1 Removed 
+ Container mongo2 Stopped 
+ Container mongo2 Removing 
+ Container mongo2 Removed 
+ Volume mongodb-security-rs_mongo2-data Removing 
+ Network mongodb-security-rs_host-lab Removing 
+ Network mongodb-security-rs_secure-lab Removing 
+ Volume mongodb-security-rs_mongo2-data Removed 
+ Volume mongodb-security-rs_mongo1-data Removing 
+ Volume mongodb-security-rs_mongo3-data Removing 
+ Volume mongodb-security-rs_mongo3-data Removed 
+ Network mongodb-security-rs_host-lab Removed 
+ Volume mongodb-security-rs_mongo1-data Removed 
+ Network mongodb-security-rs_secure-lab Removed 

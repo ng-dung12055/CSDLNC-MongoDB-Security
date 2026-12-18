@@ -243,7 +243,7 @@ Bốn điểm về cách đọc kết quả:
 - **A8 so hai phiên bản của hàm tra cứu.** C0–C4 dùng hàm chép thẳng JSON vào bộ lọc; C5 dùng hàm có kiểm đầu vào. Kết quả A8 nói về mã ứng dụng, không nói về lớp bảo mật nào của MongoDB.
 - **A9 chỉ có ý nghĩa bảo mật từ C4.** Ở C0–C3, ghi dạng rõ là hành vi bình thường vì thiết kế không yêu cầu mã hóa.
 
-Ma trận không phủ ba mối đe dọa. T3 (database phơi ra mạng) được kiểm bằng SEC14. T6 (thiếu log) chỉ được kiểm một phần bằng SEC15, vì bản Community không có native auditing. T9 (lộ hoặc mất khóa) được kiểm một phần bằng các thí nghiệm K1–K3 ở mục 6.2.
+Ma trận không phủ ba mối đe dọa. T3 (database phơi ra mạng) được kiểm một phần bằng SEC14. T6 (thiếu log) chỉ được kiểm một phần bằng SEC15, vì bản Community không có native auditing. T9 (lộ hoặc mất khóa) được kiểm một phần bằng các thí nghiệm K1–K3 ở mục 6.2.
 
 ### 3.4.3. Workload W1–W10
 
@@ -366,7 +366,7 @@ systemLog:
 
 | Mã | Tệp hoặc thư mục |
 |---|---|
-| E1 | `raw/`, `summary/benchmark-summary.csv`, `evidence/environment-C0.json` đến `environment-C4.json` |
+| E1 | `raw/`, `summary/benchmark-summary.csv`, `evidence/environment-C0.json` đến `evidence/environment-C4.json` |
 | E1-SEC | `MongoDB/docs/CHAPTER_5_RESULTS.md`, mục 5.7 (không còn tệp JSON của lượt này) |
 | E1-SEC' | `summary/security-test-results.json` |
 | E1-VAL | `evidence/validation/c4-vs-c3-negative-overhead-validation.json` |

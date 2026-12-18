@@ -1,0 +1,726 @@
+{
+  "evidence": "E19",
+  "part": "resources-net",
+  "generatedAt": "2026-12-18T16:28:36.893Z",
+  "idleCpuMsPerSecond": {
+    "C0": 308.52,
+    "C5": 390.71,
+    "C4": 386.62,
+    "C2": 282.94,
+    "C1": 330.06,
+    "C3": 403.15
+  },
+  "blocks": 10,
+  "table": {
+    "C0": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 1282.4,
+        "iqr": [
+          1070.6,
+          1470
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 695.3,
+        "iqr": [
+          554.2,
+          758.1
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 654.6,
+        "iqr": [
+          470.6,
+          946.9
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 581.6,
+        "iqr": [
+          388.4,
+          698.2
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 753.5,
+        "iqr": [
+          594.8,
+          878.9
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 16222.1,
+        "iqr": [
+          5707.6,
+          23175.4
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 412.2,
+        "iqr": [
+          355.2,
+          963.3
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 600.7,
+        "iqr": [
+          529.6,
+          1278.5
+        ]
+      }
+    },
+    "C1": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 770.7,
+        "iqr": [
+          635.8,
+          1111.6
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 487.1,
+        "iqr": [
+          410.4,
+          705.2
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 420.1,
+        "iqr": [
+          349.6,
+          537.1
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 392.1,
+        "iqr": [
+          340.5,
+          450.4
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 606.1,
+        "iqr": [
+          460.5,
+          704.2
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 4260.2,
+        "iqr": [
+          -3154.9,
+          14942.4
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 333.4,
+        "iqr": [
+          231.8,
+          550.2
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 641,
+        "iqr": [
+          246.4,
+          1054.3
+        ]
+      }
+    },
+    "C2": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 1044,
+        "iqr": [
+          774.3,
+          1443.1
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 821.4,
+        "iqr": [
+          566.4,
+          923.3
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 590.5,
+        "iqr": [
+          522.8,
+          647.4
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 652.4,
+        "iqr": [
+          360.2,
+          775.7
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 603.3,
+        "iqr": [
+          508.7,
+          733.4
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 10142.9,
+        "iqr": [
+          -286,
+          19972.3
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 619.9,
+        "iqr": [
+          377.3,
+          1300
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 480.4,
+        "iqr": [
+          301.1,
+          626.5
+        ]
+      }
+    },
+    "C3": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 1208.5,
+        "iqr": [
+          970,
+          1349.5
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 412.5,
+        "iqr": [
+          233,
+          765.9
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 654.1,
+        "iqr": [
+          526.1,
+          755.4
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 629.1,
+        "iqr": [
+          580.4,
+          816.6
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 708.3,
+        "iqr": [
+          427.9,
+          907.4
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 11595,
+        "iqr": [
+          2911.9,
+          22119.3
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 1100.2,
+        "iqr": [
+          920.8,
+          1235.2
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 946,
+        "iqr": [
+          502.6,
+          1296.6
+        ]
+      }
+    },
+    "C4": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 1586.8,
+        "iqr": [
+          1468,
+          1724.2
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 783.5,
+        "iqr": [
+          702.5,
+          814.9
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 878.5,
+        "iqr": [
+          787.7,
+          925.2
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 891.3,
+        "iqr": [
+          774.2,
+          898.5
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 974.8,
+        "iqr": [
+          895,
+          1032.4
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 4017.8,
+        "iqr": [
+          3674.6,
+          19153.6
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 870.9,
+        "iqr": [
+          445.8,
+          1029.3
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 504.2,
+        "iqr": [
+          466,
+          872.6
+        ]
+      }
+    },
+    "C5": {
+      "W10c1": {
+        "netServerCpuUsPerOp": 1512,
+        "iqr": [
+          1262,
+          1857.3
+        ]
+      },
+      "W1c1": {
+        "netServerCpuUsPerOp": 700.5,
+        "iqr": [
+          477.5,
+          835.6
+        ]
+      },
+      "W2c1": {
+        "netServerCpuUsPerOp": 794.2,
+        "iqr": [
+          774.4,
+          838.4
+        ]
+      },
+      "W3c1": {
+        "netServerCpuUsPerOp": 539,
+        "iqr": [
+          305.5,
+          737.4
+        ]
+      },
+      "W5c1": {
+        "netServerCpuUsPerOp": 906.3,
+        "iqr": [
+          844.8,
+          951.5
+        ]
+      },
+      "W7c1": {
+        "netServerCpuUsPerOp": 9317.9,
+        "iqr": [
+          4136.5,
+          18814.1
+        ]
+      },
+      "W8c10": {
+        "netServerCpuUsPerOp": 1009.5,
+        "iqr": [
+          667.6,
+          1389.9
+        ]
+      },
+      "W9c10": {
+        "netServerCpuUsPerOp": 894,
+        "iqr": [
+          734.9,
+          1365.6
+        ]
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "C1/C0",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": -482,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": -101
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": -215.1,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": 15.5
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": -304.2,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": -148
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": -179.4,
+          "positiveBlocks": 2,
+          "clientDiffUsPerOp": -86
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": -168.2,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": 46.5
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": -10041.4,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": -750
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": -106.9,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": -23.5
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": 23.6,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": -46.5
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": -197.3,
+      "layerMedianClientDiffUsPerOp": -66.3
+    },
+    {
+      "comparison": "C2/C1",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": 218.2,
+          "positiveBlocks": 8,
+          "clientDiffUsPerOp": -47
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": 154.7,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 62
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": 179.5,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 7.5
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": 105.4,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": -6.5
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": 114.2,
+          "positiveBlocks": 6,
+          "clientDiffUsPerOp": 54
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": 3937.8,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 0
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": 71.6,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": -16
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": -45.6,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": 15
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": 134.4,
+      "layerMedianClientDiffUsPerOp": 3.8
+    },
+    {
+      "comparison": "C3/C2",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": -71.4,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": 187.5
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": -317,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": 31
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": 119.5,
+          "positiveBlocks": 6,
+          "clientDiffUsPerOp": 94
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": 73.1,
+          "positiveBlocks": 6,
+          "clientDiffUsPerOp": 141.5
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": 67.4,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": -0.5
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": 5125.4,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": -400
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": 306.2,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": 62
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": 263.3,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 78.5
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": 96.3,
+      "layerMedianClientDiffUsPerOp": 70.3
+    },
+    {
+      "comparison": "C4/C3",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": 397.1,
+          "positiveBlocks": 9,
+          "clientDiffUsPerOp": 524
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": 421.8,
+          "positiveBlocks": 9,
+          "clientDiffUsPerOp": 227.5
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": 207.9,
+          "positiveBlocks": 9,
+          "clientDiffUsPerOp": -24
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": 78.4,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": -8
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": 467.5,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 227
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": 243.7,
+          "positiveBlocks": 6,
+          "clientDiffUsPerOp": 25
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": -194.5,
+          "positiveBlocks": 2,
+          "clientDiffUsPerOp": -70.5
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": -358.8,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": -16
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": 225.8,
+      "layerMedianClientDiffUsPerOp": 8.5
+    },
+    {
+      "comparison": "C5/C4",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": -112.2,
+          "positiveBlocks": 2,
+          "clientDiffUsPerOp": -171.5
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": -17.9,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": 23
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": 8,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": 78
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": -211.7,
+          "positiveBlocks": 0,
+          "clientDiffUsPerOp": -109
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": -59.9,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": -8
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": -630.9,
+          "positiveBlocks": 4,
+          "clientDiffUsPerOp": 0
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": 13,
+          "positiveBlocks": 5,
+          "clientDiffUsPerOp": 15.5
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": 234.3,
+          "positiveBlocks": 8,
+          "clientDiffUsPerOp": 0
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": -38.9,
+      "layerMedianClientDiffUsPerOp": 0
+    },
+    {
+      "comparison": "C4/C0",
+      "perWorkload": [
+        {
+          "workload": "W10c1",
+          "netServerDiffUsPerOp": 433.6,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 546.5
+        },
+        {
+          "workload": "W1c1",
+          "netServerDiffUsPerOp": 74.8,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 321
+        },
+        {
+          "workload": "W2c1",
+          "netServerDiffUsPerOp": 271.7,
+          "positiveBlocks": 8,
+          "clientDiffUsPerOp": -70.5
+        },
+        {
+          "workload": "W3c1",
+          "netServerDiffUsPerOp": 212.1,
+          "positiveBlocks": 8,
+          "clientDiffUsPerOp": 94
+        },
+        {
+          "workload": "W5c1",
+          "netServerDiffUsPerOp": 304,
+          "positiveBlocks": 10,
+          "clientDiffUsPerOp": 319.5
+        },
+        {
+          "workload": "W7c1",
+          "netServerDiffUsPerOp": -6766,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": 0
+        },
+        {
+          "workload": "W8c10",
+          "netServerDiffUsPerOp": 171,
+          "positiveBlocks": 7,
+          "clientDiffUsPerOp": 39.5
+        },
+        {
+          "workload": "W9c10",
+          "netServerDiffUsPerOp": -101.5,
+          "positiveBlocks": 3,
+          "clientDiffUsPerOp": 39.5
+        }
+      ],
+      "layerMedianNetServerDiffUsPerOp": 191.6,
+      "layerMedianClientDiffUsPerOp": 66.8
+    }
+  ],
+  "memory": {
+    "C0": {
+      "peakMiB": 266.6,
+      "endMiB": 120.7
+    },
+    "C1": {
+      "peakMiB": 368.8,
+      "endMiB": 218.7
+    },
+    "C2": {
+      "peakMiB": 375.5,
+      "endMiB": 220.4
+    },
+    "C3": {
+      "peakMiB": 397.2,
+      "endMiB": 368
+    },
+    "C4": {
+      "peakMiB": 397.2,
+      "endMiB": 233.2
+    },
+    "C5": {
+      "peakMiB": 396.9,
+      "endMiB": 234
+    }
+  },
+  "notes": [
+    "Hiệu theo khối, đơn vị µs CPU mỗi thao tác; positiveBlocks là số khối (trên 10) có hiệu dương.",
+    "CPU nền đo riêng một lần cho mỗi cấu hình (idle.json), dao động khoảng ±50 ms/s giữa các cửa sổ 10 s; với lượt 2 s, sai số tương ứng khoảng ±0,1 ms CPU mỗi thao tác."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "evidence": "E19",
+  "part": "idle",
+  "generatedAt": "2026-12-18T16:28:14.229Z",
+  "environment": {
+    "hostname": "[đã ẩn khi công khai; máy Ryzen 5 5500U của benchmark gốc]",
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "hostMemoryBytes": 25059454976,
+    "platform": "Windows_NT 10.0.26300",
+    "node": "v24.14.0",
+    "docker": {
+      "serverVersion": "29.6.2",
+      "vmCpus": 12,
+      "vmMemoryBytes": 12189908992,
+      "kernel": "6.6.87.2-microsoft-standard-WSL2"
+    }
+  },
+  "windows": 6,
+  "secondsPerWindow": 10,
+  "waitAfterSeedSeconds": 15,
+  "rows": [
+    {
+      "config": "C0",
+      "cgroupReadOverheadMs": 39.722,
+      "idleCpuMsPerSecond": [
+        256.63,
+        377.29,
+        308.63,
+        308.42,
+        336.83,
+        292.68
+      ],
+      "medianIdleCpuMsPerSecond": 308.52
+    },
+    {
+      "config": "C5",
+      "cgroupReadOverheadMs": 40.977,
+      "idleCpuMsPerSecond": [
+        381.46,
+        436.08,
+        425.05,
+        383.31,
+        387.63,
+        393.79
+      ],
+      "medianIdleCpuMsPerSecond": 390.71
+    },
+    {
+      "config": "C4",
+      "cgroupReadOverheadMs": 62.025,
+      "idleCpuMsPerSecond": [
+        383.91,
+        437.19,
+        411.05,
+        354.81,
+        376.67,
+        389.34
+      ],
+      "medianIdleCpuMsPerSecond": 386.62
+    },
+    {
+      "config": "C2",
+      "cgroupReadOverheadMs": 245.329,
+      "idleCpuMsPerSecond": [
+        298.49,
+        273.03,
+        292.85,
+        320.89,
+        250.24,
+        246.03
+      ],
+      "medianIdleCpuMsPerSecond": 282.94
+    },
+    {
+      "config": "C1",
+      "cgroupReadOverheadMs": 151.341,
+      "idleCpuMsPerSecond": [
+        278.64,
+        357.77,
+        324.46,
+        256.79,
+        335.66,
+        335.94
+      ],
+      "medianIdleCpuMsPerSecond": 330.06
+    },
+    {
+      "config": "C3",
+      "cgroupReadOverheadMs": 38.338,
+      "idleCpuMsPerSecond": [
+        368.17,
+        441.15,
+        413.55,
+        392.59,
+        409.73,
+        396.57
+      ],
+      "medianIdleCpuMsPerSecond": 403.15
+    }
+  ],
+  "notes": [
+    "CPU của container khi không có client nào gửi lệnh, sau khi nạp dữ liệu; đơn vị ms CPU trên mỗi giây (1000 = một lõi)."
+  ]
+}

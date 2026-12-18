@@ -18,7 +18,7 @@ Bảng 4.1 trình bày kết quả 15 ca kiểm thử bảo mật trên C4 của
 | ID | Kỳ vọng | Kết quả thực tế | Trạng thái |
 |---|---|---|---|
 | SEC01 | Đọc dữ liệu không xác thực bị từ chối | Bị từ chối | PASS |
-| SEC02 | Sai tên hoặc mật khẩu bị từ chối | Bị từ chối | PASS |
+| SEC02 | Sai mật khẩu bị từ chối | Bị từ chối | PASS |
 | SEC03 | Tài khoản ứng dụng hợp lệ xác thực được | Xác thực được; đếm được 10.000 nhân viên | PASS |
 | SEC04 | hr_staff đọc được `employees` | Được phép | PASS |
 | SEC05 | hr_staff không đọc được `salaries` | Bị từ chối | PASS |
@@ -53,7 +53,7 @@ Mỗi tổ hợp cấu hình × workload × mức đồng thời được chạy
 - Toàn bộ benchmark gồm 800 lượt chạy và 751.000 quan sát độ trễ, không có lỗi thao tác [E1].
 - Throughput của một tổ hợp là tổng số thao tác chia tổng thời gian đo của 10 lần lặp. p50, p95 và p99 tính trực tiếp từ dữ liệu độ trễ thô.
 
-Các bảng dưới đây lấy từ `MongoDB/benchmark/summary/benchmark-summary.csv` [E1]. Bảng 4.2, 4.3 và 4.4 gồm các workload đơn luồng. Hình 4.1, 4.2 và 4.3 biểu diễn độ trễ trung bình, throughput và p95 của cả năm cấu hình.
+Các bảng dưới đây lấy từ `MongoDB/benchmark/summary/benchmark-summary.csv` [E1]. Bảng 4.2 và 4.3 gồm các workload đơn luồng; độ trễ đuôi p95/p99 của C0 và C4 nằm ở Bảng PL.3 (Phụ lục D). Hình 4.1, 4.2 và 4.3 biểu diễn độ trễ trung bình, throughput và p95 của cả năm cấu hình.
 
 *Bảng 4.2. Độ trễ trung bình (ms) của các workload đơn luồng*
 
@@ -81,28 +81,15 @@ Các bảng dưới đây lấy từ `MongoDB/benchmark/summary/benchmark-summar
 | Aggregation | 93,08 | 97,78 | 92,71 | 99,63 | 79,07 |
 | Sensitive roundtrip | 217,18 | 218,91 | 208,78 | 203,60 | 186,64 |
 
-*Bảng 4.4. Độ trễ đuôi p95/p99 (ms) của C0 và C4*
-
-| Workload | p95 C0 | p95 C4 | p99 C0 | p99 C4 |
-|---|---|---|---|---|
-| Insert | 3,084 | 3,566 | 4,609 | 5,418 |
-| Read theo _id | 3,113 | 3,540 | 4,904 | 5,972 |
-| Read theo index | 2,926 | 3,198 | 3,636 | 4,929 |
-| Update thường | 3,026 | 3,522 | 4,288 | 6,006 |
-| Update trường nhạy cảm | 3,080 | 3,525 | 4,884 | 5,272 |
-| Delete | 2,967 | 3,221 | 3,882 | 4,433 |
-| Aggregation | 14,940 | 18,795 | 18,811 | 26,884 |
-| Sensitive roundtrip | 5,734 | 7,076 | 8,592 | 10,103 |
-
 [Hình 4.1. Độ trễ trung bình theo cấu hình bảo mật — dùng lại Hình 5.1 của v3.0]
 
 [Hình 4.2. Throughput theo cấu hình bảo mật — dùng lại Hình 5.2 của v3.0]
 
 [Hình 4.3. Độ trễ p95 theo cấu hình bảo mật — dùng lại Hình 5.3 của v3.0]
 
-Ở các workload đơn luồng có một thao tác mỗi lần gọi, độ trễ trung bình nằm trong khoảng 2,295–2,750 ms. Aggregation nằm trong khoảng 10,036–12,646 ms, roundtrip trường nhạy cảm trong khoảng 4,568–5,357 ms. C4 có độ trễ cao nhất ở sáu trên tám workload. Hai ngoại lệ là Read theo index và Delete, nơi C3 chậm hơn C4. Ở Bảng 4.5 còn một ngoại lệ thứ ba: W8 với 1 client, C4 có throughput cao hơn C3. Cả ba trường hợp được kiểm lại ở mục 4.2.1. Độ trễ đuôi tăng theo cùng hướng: p99 của Aggregation tăng từ 18,811 ms ở C0 lên 26,884 ms ở C4.
+Ở các workload đơn luồng có một thao tác mỗi lần gọi, độ trễ trung bình nằm trong khoảng 2,295–2,750 ms. Aggregation nằm trong khoảng 10,036–12,646 ms, roundtrip trường nhạy cảm trong khoảng 4,568–5,357 ms. C4 có độ trễ cao nhất ở sáu trên tám workload. Hai ngoại lệ là Read theo index và Delete, nơi C3 chậm hơn C4. Ở Bảng 4.4 còn một ngoại lệ thứ ba: W8 với 1 client, C4 có throughput cao hơn C3. Cả ba trường hợp được kiểm lại ở mục 4.2.1. Độ trễ đuôi tăng theo cùng hướng: p99 của Aggregation tăng từ 18,811 ms ở C0 lên 26,884 ms ở C4 (Bảng PL.3).
 
-*Bảng 4.5. Throughput (ops/s) theo mức đồng thời*
+*Bảng 4.4. Throughput (ops/s) theo mức đồng thời*
 
 | Workload | Client | C0 | C1 | C2 | C3 | C4 |
 |---|---|---|---|---|---|---|
@@ -117,15 +104,15 @@ Các bảng dưới đây lấy từ `MongoDB/benchmark/summary/benchmark-summar
 
 [Hình 4.4. Throughput đọc đồng thời (W8) theo số client — dùng lại Hình 5.4 của v3.0]
 
-Với W8 và W9, throughput tăng rõ khi số client tăng từ 1 lên 5, rồi tăng ít hơn ở 10 và 20 client (Bảng 4.5; Hình 4.4 vẽ riêng W8). Thí nghiệm không đo riêng nguyên nhân của mức tăng chậm lại; giới hạn 2 CPU của container MongoDB là một khả năng. Ở 20 client, C3 và C4 có throughput thấp hơn C0 và C1 ở cả W8 và W9. Kết luận này chỉ áp dụng cho một `mongod` standalone và bốn mức 1, 5, 10, 20 client của thí nghiệm.
+Với W8 và W9, throughput tăng rõ khi số client tăng từ 1 lên 5, rồi tăng ít hơn ở 10 và 20 client (Bảng 4.4; Hình 4.4 vẽ riêng W8). Thí nghiệm không đo riêng nguyên nhân của mức tăng chậm lại; giới hạn 2 CPU của container MongoDB là một khả năng. Ở 20 client, C3 và C4 có throughput thấp hơn C0 và C1 ở cả W8 và W9. Kết luận này chỉ áp dụng cho một `mongod` standalone và bốn mức 1, 5, 10, 20 client của thí nghiệm.
 
 Số liệu CPU và RAM từ Docker stats chỉ được dùng làm chỉ báo phụ, không dùng để kết luận. Có 350/800 lượt chạy không có mẫu Docker stats nào hoàn tất trong cửa sổ đo: toàn bộ W7 và W8, W9 với 5, 10, 20 client (mục 3.4.4) [E1].
 
 ### 4.2.1. Các trường hợp C4 nhanh hơn C3
 
-Benchmark gốc có ba trường hợp C4 đo được nhanh hơn C3: W3, W6 và W8 với 1 client. Cả ba workload này không mã hóa trường nào trong cửa sổ đo. Nhóm đã chạy kiểm tra riêng với thứ tự đảo C4 → C3 để xem kết quả có phụ thuộc thứ tự chạy không. Kết quả kiểm tra ở Bảng 4.6, lấy từ `MongoDB/benchmark/evidence/validation/c4-vs-c3-negative-overhead-validation.json`. Lượt kiểm tra này chạy ngày 22/08/2026 lúc 11:08 UTC; tệp không ghi tên máy [E1-VAL].
+Benchmark gốc có ba trường hợp C4 đo được nhanh hơn C3: W3, W6 và W8 với 1 client. Cả ba workload này không mã hóa trường nào trong cửa sổ đo. Nhóm đã chạy kiểm tra riêng với thứ tự đảo C4 → C3 để xem kết quả có phụ thuộc thứ tự chạy không. Kết quả kiểm tra ở Bảng 4.5, lấy từ `MongoDB/benchmark/evidence/validation/c4-vs-c3-negative-overhead-validation.json`. Lượt kiểm tra này chạy ngày 22/08/2026 lúc 11:08 UTC; tệp không ghi tên máy [E1-VAL].
 
-*Bảng 4.6. Kiểm tra các trường hợp C4 nhanh hơn C3 (thứ tự đảo, CI 95% theo phân phối t)*
+*Bảng 4.5. Kiểm tra các trường hợp C4 nhanh hơn C3 (thứ tự đảo, CI 95% theo phân phối t)*
 
 | Workload | C3 avg (ms) | C4 avg (ms) | C4/C3 (%) | CI95 C3 (ms) | CI95 C4 (ms) | CI chồng lấn |
 |---|---|---|---|---|---|---|
@@ -133,7 +120,7 @@ Benchmark gốc có ba trường hợp C4 đo được nhanh hơn C3: W3, W6 và
 | W6 | 2,353 | 2,455 | 4,36 | ±0,065 | ±0,097 | Có |
 | W8 | 2,469 | 2,424 | −1,84 | ±0,064 | ±0,073 | Có |
 
-*Ghi chú Bảng 4.6.* Độ trễ trung bình và CI95 (ms) được tính lại từ 10 giá trị độ trễ trung bình theo lần lặp của mỗi cấu hình, với phân phối Student t, df = 9. Tệp JSON nguồn lưu nửa độ rộng tính với hệ số 1,96, nên nhỏ hơn số trong bảng (ví dụ ±0,090 so với ±0,104 ở W3, C3) [E1-VAL].
+*Ghi chú Bảng 4.5.* Độ trễ trung bình và CI95 (ms) được tính lại từ 10 giá trị độ trễ trung bình theo lần lặp của mỗi cấu hình, với phân phối Student t, df = 9. Tệp JSON nguồn lưu nửa độ rộng tính với hệ số 1,96, nên nhỏ hơn số trong bảng (ví dụ ±0,090 so với ±0,104 ở W3, C3) [E1-VAL].
 
 Khi đảo thứ tự, W3 và W6 chuyển sang chênh lệch dương, còn W8 vẫn âm nhẹ. Ở cả ba trường hợp, khoảng tin cậy 95% của C3 và C4 chồng lấn nhau. Vì vậy dữ liệu không đủ để kết luận CSFLE làm tăng hiệu năng. Các giá trị âm được giữ nguyên trong bảng như biểu hiện của nhiễu đo. Lượt kiểm tra này là một lượt chạy khác, nên ngoài thứ tự còn khác cả điều kiện chạy. Kết quả chỉ cho thấy dấu của các chênh lệch nhỏ nhạy với điều kiện chạy, trong đó thứ tự là một khả năng; vấn đề được xét tiếp ở mục 4.3 và Chương 5. Chồng lấn khoảng tin cậy ở đây không phải phép kiểm hiệu giữa hai cấu hình.
 
@@ -141,9 +128,9 @@ Khi đảo thứ tự, W3 và W6 chuyển sang chênh lệch dương, còn W8 v�
 
 ### 4.3.1. Chi phí theo lớp: số mô tả
 
-Bảng 4.7 tóm tắt chi phí tăng thêm của từng lớp bảo mật.
+Bảng 4.6 tóm tắt chi phí tăng thêm của từng lớp bảo mật.
 
-*Bảng 4.7. Chi phí tăng thêm của từng lớp bảo mật (số mô tả)*
+*Bảng 4.6. Chi phí tăng thêm của từng lớp bảo mật (số mô tả)*
 
 | So sánh | Lớp hoặc workload | Độ trễ thay đổi (%) | Throughput loss (%) |
 |---|---|---|---|
@@ -154,9 +141,9 @@ Bảng 4.7 tóm tắt chi phí tăng thêm của từng lớp bảo mật.
 | C4/C3 – W5 | Encrypt khi update salary | 6,86 | 6,41 |
 | C4/C3 – W10 | Encrypt + insert + fetch + decrypt | 9,09 | 8,33 |
 
-*Ghi chú Bảng 4.7.* Bốn hàng đầu là trung vị qua 16 tổ hợp workload × mức đồng thời. Hai hàng W5, W10 là giá trị của riêng workload đó ở 1 client. Trong mỗi tổ hợp, throughput của một cấu hình là tỷ số Σ thao tác / Σ thời gian của 10 lần lặp. "Throughput loss" là phần trăm giảm so với cấu hình liền trước; giá trị dương nghĩa là chậm hơn. Đây là số mô tả, chưa qua kiểm định [E1].
+*Ghi chú Bảng 4.6.* Bốn hàng đầu là trung vị qua 16 tổ hợp workload × mức đồng thời. Hai hàng W5, W10 là giá trị của riêng workload đó ở 1 client. Trong mỗi tổ hợp, throughput của một cấu hình là tỷ số Σ thao tác / Σ thời gian của 10 lần lặp. "Throughput loss" là phần trăm giảm so với cấu hình liền trước; giá trị dương nghĩa là chậm hơn. Đây là số mô tả, chưa qua kiểm định [E1].
 
-Theo Bảng 4.7, Authentication thay đổi rất nhỏ (−0,20%), nằm trong mức nhiễu do cache, JIT, lập lịch và trạng thái hệ thống. Giá trị âm không có nghĩa là xác thực làm hệ thống nhanh hơn. Đóng góp chính của C1 là chặn truy cập không xác thực, không phải thay đổi hiệu năng.
+Theo Bảng 4.6, Authentication thay đổi rất nhỏ (−0,20%), nằm trong mức nhiễu do cache, JIT, lập lịch và trạng thái hệ thống. Giá trị âm không có nghĩa là xác thực làm hệ thống nhanh hơn. Đóng góp chính của C1 là chặn truy cập không xác thực, không phải thay đổi hiệu năng.
 
 Ba lớp RBAC, TLS và CSFLE có trung vị độ trễ tăng 4,03%, 3,08% và 5,71%. Với TLS, mức tăng đo trên loopback của Docker gồm chi phí xử lý bản ghi TLS và trạng thái connection pool của Node.js driver. Số này không đại diện cho mạng nhiều máy.
 
@@ -175,9 +162,9 @@ Số mô tả chưa trả lời được câu hỏi chênh lệch có vượt nh
 - **Kiểm định:** kiểm định chính là Welch t-test hai phía [27]. Mann–Whitney U chính xác dùng để kiểm độ vững; Hedges' g đo cỡ hiệu ứng. Giá trị p được hiệu chỉnh Holm–Bonferroni trên toàn bộ họ 64 phép [28].
 - **Cấp lớp:** trung vị của 16 thay đổi được ước lượng khoảng tin cậy bằng bootstrap 10.000 lần, kèm kiểm định dấu và Wilcoxon signed-rank.
 
-Cách làm này theo khuyến nghị đánh giá hiệu năng có kiểm định thống kê của Georges và cộng sự [24]. Bảng 4.7 và Bảng 4.8 ước lượng cùng loại thay đổi độ trễ. Hai bảng lấy từ hai tệp tổng hợp khác nhau, với cách gộp và làm tròn nguồn khác nhau một chút, nên lệch ở chữ số thứ ba: RBAC là 4,03435% ở Bảng 4.7 và 4,035% ở Bảng 4.8, làm tròn thành 4,03% và 4,04%.
+Cách làm này theo khuyến nghị đánh giá hiệu năng có kiểm định thống kê của Georges và cộng sự [24]. Bảng 4.6 và Bảng 4.7 ước lượng cùng loại thay đổi độ trễ. Hai bảng lấy từ hai tệp tổng hợp khác nhau, với cách gộp và làm tròn nguồn khác nhau một chút, nên lệch ở chữ số thứ ba: RBAC là 4,03435% ở Bảng 4.6 và 4,035% ở Bảng 4.7, làm tròn thành 4,03% và 4,04%.
 
-*Bảng 4.8. Kết quả kiểm định độ trễ theo lớp bảo mật (dữ liệu gốc, thứ tự cố định)*
+*Bảng 4.7. Kết quả kiểm định độ trễ theo lớp bảo mật (dữ liệu gốc, thứ tự cố định)*
 
 | Lớp | Δ độ trễ trung vị | CI95 bootstrap (%) | Tổ hợp tăng | Sign test p | Wilcoxon p | Có ý nghĩa (Holm) | g trung vị | MDE trung vị |
 |---|---|---|---|---|---|---|---|---|
@@ -186,27 +173,27 @@ Cách làm này theo khuyến nghị đánh giá hiệu năng có kiểm định
 | C3/C2 TLS | +3,08% | [2,1; 5,8] | 12/16 | 0,0768 | 0,008 | 0/16 | 0,41 | 16,5% |
 | C4/C3 Explicit CSFLE | +5,71% | [1,2; 9,09] | 13/16 | 0,0213 | 0,003 | 3/16 | 0,54 | 11,8% |
 
-*Ghi chú Bảng 4.8.* Nguồn: `MongoDB/benchmark/summary/statistical-layer-summary.csv` [E1-TK]. "g" là Hedges' g. MDE là hiệu ứng nhỏ nhất phát hiện được với công suất 80% ở α = 0,05 chưa hiệu chỉnh, tính theo phương sai quan sát.
+*Ghi chú Bảng 4.7.* Nguồn: `MongoDB/benchmark/summary/statistical-layer-summary.csv` [E1-TK]. "g" là Hedges' g. MDE là hiệu ứng nhỏ nhất phát hiện được với công suất 80% ở α = 0,05 chưa hiệu chỉnh, tính theo phương sai quan sát.
 
-Bảng 4.9 xét cùng các lớp theo throughput.
+Bảng 4.8 xét cùng các lớp theo throughput.
 
-*Bảng 4.9. Throughput change theo lớp bảo mật (dữ liệu gốc)*
+*Bảng 4.8. Throughput change theo lớp bảo mật (dữ liệu gốc)*
 
-| Lớp | Throughput change trung vị (%) | CI95 bootstrap (%) | Throughput loss ở Bảng 4.7 (%) |
+| Lớp | Throughput change trung vị (%) | CI95 bootstrap (%) | Throughput loss ở Bảng 4.6 (%) |
 |---|---|---|---|
 | C1/C0 Authentication | +0,315 | [−0,34; 1,34] | −0,20 |
 | C2/C1 Least-privilege RBAC | −3,327 | [−4,30; −2,50] | 3,90 |
 | C3/C2 TLS | −3,920 | [−5,68; −2,81] | 3,00 |
 | C4/C3 Explicit CSFLE | −4,928 | [−7,41; −1,40] | 5,39 |
 
-*Ghi chú Bảng 4.9.* Nguồn: `statistical-layer-summary.csv`, cột `medianThroughputChangePercent` và `medianThroughputChangeBootstrapCi95` [E1-TK]; cột cuối lấy từ Bảng 4.7 để đối chiếu, không phải cùng đại lượng. Tệp nguồn ghi bỏ số 0 ở cuối (−3,92; [−4,3; −2,5]; [−7,41; −1,4]); bảng thêm số 0 cho đều chữ số thập phân.
+*Ghi chú Bảng 4.8.* Nguồn: `statistical-layer-summary.csv`, cột `medianThroughputChangePercent` và `medianThroughputChangeBootstrapCi95` [E1-TK]; cột cuối lấy từ Bảng 4.6 để đối chiếu, không phải cùng đại lượng. Tệp nguồn ghi bỏ số 0 ở cuối (−3,92; [−4,3; −2,5]; [−7,41; −1,4]); bảng thêm số 0 cho đều chữ số thập phân.
 
 "Throughput change" được tính theo ba bước:
 - Mỗi lần lặp có throughput riêng của nó.
 - Trong mỗi tổ hợp, lấy trung bình cộng throughput của 10 lần lặp, rồi tính phần trăm thay đổi giữa hai cấu hình.
 - Lấy trung vị của 16 thay đổi đó.
 
-Giá trị âm nghĩa là chậm hơn, tức quy ước dấu ngược với "throughput loss" của Bảng 4.7. Hai đại lượng đều là trung vị qua 16 tổ hợp. Chúng chỉ khác nhau ở cách gộp 10 lần lặp trong mỗi tổ hợp: "loss" dùng tỷ số Σ thao tác / Σ thời gian, "change" dùng trung bình cộng throughput của từng lần lặp.
+Giá trị âm nghĩa là chậm hơn, tức quy ước dấu ngược với "throughput loss" của Bảng 4.6. Hai đại lượng đều là trung vị qua 16 tổ hợp. Chúng chỉ khác nhau ở cách gộp 10 lần lặp trong mỗi tổ hợp: "loss" dùng tỷ số Σ thao tác / Σ thời gian, "change" dùng trung bình cộng throughput của từng lần lặp.
 
 Hai đại lượng xếp RBAC và TLS theo thứ tự ngược nhau:
 - Theo "throughput loss", RBAC (3,90%) lớn hơn TLS (3,00%).
@@ -214,9 +201,9 @@ Hai đại lượng xếp RBAC và TLS theo thứ tự ngược nhau:
 
 Khoảng tin cậy của "throughput change" ở hai lớp chồng lấn nhau: [−4,30; −2,50]% và [−5,68; −2,81]%. Chồng lấn khoảng tin cậy không phải là phép kiểm hiệu giữa hai lớp. Tuy vậy, dữ liệu không đủ để xếp hạng RBAC và TLS theo throughput, nên báo cáo không xếp hạng hai lớp này.
 
-Trong 64 phép so sánh, ba khác biệt còn có ý nghĩa sau hiệu chỉnh (Bảng 4.10). Hình 4.6 cho thấy khoảng tin cậy của cả 64 phép.
+Trong 64 phép so sánh, ba khác biệt còn có ý nghĩa sau hiệu chỉnh (Bảng 4.9). Hình 4.6 cho thấy khoảng tin cậy của cả 64 phép.
 
-*Bảng 4.10. Các khác biệt còn có ý nghĩa sau hiệu chỉnh Holm*
+*Bảng 4.9. Các khác biệt còn có ý nghĩa sau hiệu chỉnh Holm*
 
 | So sánh | Workload | Δ độ trễ | CI95 của Δ | Welch p | Holm p | Mann–Whitney p | Hedges g |
 |---|---|---|---|---|---|---|---|
@@ -224,7 +211,7 @@ Trong 64 phép so sánh, ba khác biệt còn có ý nghĩa sau hiệu chỉnh (
 | C4/C3 | W5 c = 1 | +6,86% | [3,42; 10,31] | 5,70·10⁻⁴ | 0,035 | 0,001 | 1,79 |
 | C4/C3 | W10 c = 1 | +9,09% | [6,11; 12,07] | 8,02·10⁻⁶ | 5,13·10⁻⁴ | 7,58·10⁻⁵ | 2,77 |
 
-*Ghi chú Bảng 4.10.* Nguồn: `MongoDB/benchmark/summary/statistical-tests.json`, khóa `tests[]` [E1-TK]. Holm p lưu trong tệp: 0,001667; 0,03532; 0,000513. Mann–Whitney U là phép kiểm chính xác.
+*Ghi chú Bảng 4.9.* Nguồn: `MongoDB/benchmark/summary/statistical-tests.json`, khóa `tests[]` [E1-TK]. Holm p lưu trong tệp: 0,001667; 0,03532; 0,000513. Mann–Whitney U là phép kiểm chính xác.
 
 [Hình 4.6. Thay đổi độ trễ và CI 95% Welch của 64 phép so sánh trên dữ liệu gốc — dùng lại Hình 6.1 của v3.0]
 
@@ -232,7 +219,7 @@ Trong 64 phép so sánh, ba khác biệt còn có ý nghĩa sau hiệu chỉnh (
 
 Kết quả kiểm định có ba điểm chính.
 
-**Thứ nhất, chỉ 3/64 khác biệt còn có ý nghĩa sau hiệu chỉnh Holm.** Cả ba đều là C4/C3 ở W1, W5 và W10, đúng các workload mã hóa hoặc giải mã phía client trong cửa sổ đo (Bảng 4.10) [E1-TK]. Đây là bằng chứng mạnh nhất của benchmark gốc: với n = 10, chỉ khác biệt độ trễ giữa C4 và C3 ở các workload có mã hóa là tách được khỏi nhiễu ở cấp từng workload. Thứ tự chạy cố định chưa cho phép tách riêng phần trôi theo thời gian khỏi chi phí mật mã; Chương 5 kiểm lại điểm này bằng RCBD.
+**Thứ nhất, chỉ 3/64 khác biệt còn có ý nghĩa sau hiệu chỉnh Holm.** Cả ba đều là C4/C3 ở W1, W5 và W10, đúng các workload mã hóa hoặc giải mã phía client trong cửa sổ đo (Bảng 4.9) [E1-TK]. Đây là bằng chứng mạnh nhất của benchmark gốc: với n = 10, chỉ khác biệt độ trễ giữa C4 và C3 ở các workload có mã hóa là tách được khỏi nhiễu ở cấp từng workload. Thứ tự chạy cố định chưa cho phép tách riêng phần trôi theo thời gian khỏi chi phí mật mã; Chương 5 kiểm lại điểm này bằng RCBD.
 
 **Thứ hai, W7 (aggregation) tăng 26,0% ở C4/C3 nhưng không còn ý nghĩa sau Holm** (Welch p = 0,005, g = 1,48). W7 không mã hóa gì. Một cách giải thích hợp lý là document ở C4 lớn hơn: kích thước tăng từ 295 lên 539 byte (+82,7%), đo ở mục 6.1. Pipeline vì thế phải quét nhiều byte hơn. Đây là giả thuyết về cơ chế, chưa được kiểm riêng.
 
@@ -241,7 +228,7 @@ Kết quả kiểm định có ba điểm chính.
 - Muốn phát hiện g ≈ 0,37 với công suất 80% cần khoảng 113 lần lặp mỗi nhóm. Đây là ước lượng ở α chưa hiệu chỉnh, chưa bảo đảm đủ công suất sau hiệu chỉnh Holm.
 - TLS cũng tương tự. Kết quả còn phụ thuộc phép kiểm: kiểm định dấu cho p = 0,0768, Wilcoxon cho p = 0,008.
 
-Vì vậy các con số "RBAC +4,03%, TLS +3,08%" của Bảng 4.7 nên được hiểu là xu hướng nhỏ, nhất quán về hướng, chưa phải chi phí đã được chứng minh cho từng workload.
+Vì vậy các con số "RBAC +4,03%, TLS +3,08%" của Bảng 4.6 nên được hiểu là xu hướng nhỏ, nhất quán về hướng, chưa phải chi phí đã được chứng minh cho từng workload.
 
 Thứ tự cấu hình cố định C0 → C4 còn để lại một nguồn sai lệch nữa. Xu hướng tăng dần có thể chứa phần trôi theo thời gian chạy, như mục 4.2.1 đã gợi ý. Thiết kế này không tách được phần đó. Chương 5 tái lập phép đo bằng thiết kế khối ngẫu nhiên đầy đủ (RCBD), với thứ tự cấu hình ngẫu nhiên trong từng khối. Mục 5.4 so ước lượng RBAC của hai thí nghiệm.
 
@@ -257,9 +244,9 @@ SEC01–SEC15 cho biết chính sách của C4 hoạt động, nhưng không cho
 - Phương pháp và tiêu chí "thành công" của từng tấn công nằm ở Bảng 3.6 (mục 3.4.2).
 - Một tấn công được ghi là thành công khi đạt mục tiêu theo tiêu chí đó. Nếu không đạt, nó được ghi là bị chặn. Tên control do script gán sẵn cho từng tấn công; nhóm đã đối chiếu tên này với thông báo lỗi và bằng chứng lưu trong tệp kết quả, và chúng phù hợp. Riêng tên cơ chế SCRAM-SHA-256 ở A1 lấy từ cấu hình server, vì thông báo lỗi chỉ ghi "requires authentication".
 
-Ma trận chạy ngày 26/11/2026 (20:38 UTC), trên máy Intel Core i7-14700K theo nhóm thực hiện. Tệp kết quả không ghi tên máy [E3]. Ma trận đủ sáu cấu hình C0–C5 nằm ở mục 5.4; mục này chỉ trình bày năm cột C0–C4 (Bảng 4.11).
+Ma trận chạy ngày 26/11/2026 (20:38 UTC), trên máy Intel Core i7-14700K theo nhóm thực hiện. Tệp kết quả không ghi tên máy [E3]. Ma trận đủ sáu cấu hình C0–C5 nằm ở mục 5.4; mục này chỉ trình bày năm cột C0–C4 (Bảng 4.10).
 
-*Bảng 4.11. Control chặn từng tấn công trên C0–C4 ("—" = tấn công thành công)*
+*Bảng 4.10. Control chặn từng tấn công trên C0–C4 ("—" = tấn công thành công)*
 
 | Mã | Tấn công | C0 | C1 | C2 | C3 | C4 |
 |---|---|---|---|---|---|---|
@@ -274,7 +261,7 @@ Ma trận chạy ngày 26/11/2026 (20:38 UTC), trên máy Intel Core i7-14700K t
 | A9 | Ghi trường nhạy cảm dạng rõ (client bỏ qua mã hóa) | — | — | — | — | — |
 | | **Số tấn công bị chặn** | **0/9** | **1/9** | **2/9** | **3/9** | **6/9** |
 
-*Ghi chú Bảng 4.11.* Nguồn: `MongoDB/benchmark/extension/attack-matrix/attack-matrix.json`, cột C0–C4 [E3]. A8 gọi trực tiếp hàm tra cứu trong lab, không đi qua HTTP API; ở C0–C4, đó là hàm cố ý để dễ tổn thương. A9 chỉ có ý nghĩa bảo mật từ C4, vì C0–C3 không yêu cầu mã hóa. Sáu tấn công bị chặn ở C4 đều do cấu hình MongoDB và CSFLE chặn.
+*Ghi chú Bảng 4.10.* Nguồn: `MongoDB/benchmark/extension/attack-matrix/attack-matrix.json`, cột C0–C4 [E3]. A8 gọi trực tiếp hàm tra cứu trong lab, không đi qua HTTP API; ở C0–C4, đó là hàm cố ý để dễ tổn thương. A9 chỉ có ý nghĩa bảo mật từ C4, vì C0–C3 không yêu cầu mã hóa. Sáu tấn công bị chặn ở C4 đều do cấu hình MongoDB và CSFLE chặn.
 
 Số tấn công bị chặn tăng đơn điệu 0 → 1 → 2 → 3 → 6 (trên 9) từ C0 đến C4. Mỗi bước khớp với đúng một nhóm control:
 - Authentication đóng A1.
@@ -321,7 +308,7 @@ Ba tấn công A7, A8 và A9 vẫn thành công ở C4 [E3]. Cả ba đều dùn
 
 **Về RQ2, phần dữ liệu gốc:**
 - Authentication không tạo chi phí vượt nhiễu đo.
-- RBAC, TLS và CSFLE có trung vị độ trễ tăng 4,04%, 3,08% và 5,71% (Bảng 4.8).
+- RBAC, TLS và CSFLE có trung vị độ trễ tăng 4,04%, 3,08% và 5,71% (Bảng 4.7).
 - Sau hiệu chỉnh Holm, chỉ 3/64 khác biệt còn có ý nghĩa, đều là C4/C3 ở các workload có mã hóa W1, W5 và W10.
 - Thứ tự chạy cố định của benchmark gốc chưa cho phép tách chi phí nhỏ của RBAC và TLS khỏi phần trôi theo thời gian. Chương 5 xét lại câu hỏi này bằng RCBD và bổ sung control cho A7–A9.
 - Đối chiếu với H2: dữ liệu gốc ủng hộ vế "độ trễ có xu hướng tăng theo số lớp". Phần tài nguyên của H2 chưa kết luận được, vì 350/800 lượt chạy không có mẫu Docker stats hoàn tất trong cửa sổ đo. Vế "chi phí vẫn còn khi đã kiểm soát thứ tự chạy" được kiểm ở Chương 5.
@@ -374,3 +361,5 @@ Ba tấn công A7, A8 và A9 vẫn thành công ở C4 [E3]. Cả ba đều dùn
 4. Chuyển Bảng 4.4 (p95/p99) sang phụ lục khi dàn Word; giữ Bảng 4.5 trong chương vì nối sang W8, W9 với 10 client của RCBD.
 
 **Còn để lại cho bước dàn Word:** thống nhất kiểu chữ tên role (`hr_staff`, `auditor`…); quyết định có đổi mã bằng chứng [E1] sang (E1) để khỏi lẫn với tài liệu tham khảo [24]; Việt hóa hay giữ nguyên văn tiếng Anh ở cột Kỳ vọng/Kết quả của Bảng 4.1 (nếu giữ, ghi "trích nguyên văn đầu ra kiểm thử").
+
+**Bản 6 (18/12/2026, sau đối chiếu V8):** Bảng 4.4 (p95/p99) chuyển sang Phụ lục D thành Bảng PL.3; Bảng 4.5–4.11 đánh lại thành 4.4–4.10 trong phần thân Chương 4, 5 và phần cuối (các ghi chú cũ ở trên vẫn dùng số cũ). Bảng 4.1 SEC02: "Sai mật khẩu bị từ chối".

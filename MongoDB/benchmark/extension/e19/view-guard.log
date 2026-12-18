@@ -1,0 +1,218 @@
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+round 1 {
+  V0_collection_app: 2.3885,
+  V1_view_hr_staff: 2.6652,
+  G0_unguarded_app: 2.4794,
+  G1_safeEmployeeLookup_app: 2.4096
+}
+round 2 {
+  V0_collection_app: 2.5036,
+  V1_view_hr_staff: 2.5065,
+  G0_unguarded_app: 2.4073,
+  G1_safeEmployeeLookup_app: 2.3642
+}
+round 3 {
+  V0_collection_app: 2.3492,
+  V1_view_hr_staff: 2.6354,
+  G0_unguarded_app: 2.3597,
+  G1_safeEmployeeLookup_app: 2.4781
+}
+round 4 {
+  V0_collection_app: 2.328,
+  V1_view_hr_staff: 2.461,
+  G0_unguarded_app: 2.386,
+  G1_safeEmployeeLookup_app: 2.4749
+}
+round 5 {
+  V0_collection_app: 2.3081,
+  V1_view_hr_staff: 2.4099,
+  G0_unguarded_app: 2.3469,
+  G1_safeEmployeeLookup_app: 2.3387
+}
+round 6 {
+  V0_collection_app: 2.2765,
+  V1_view_hr_staff: 2.5528,
+  G0_unguarded_app: 2.3063,
+  G1_safeEmployeeLookup_app: 2.2839
+}
+round 7 {
+  V0_collection_app: 2.4203,
+  V1_view_hr_staff: 2.6767,
+  G0_unguarded_app: 2.3211,
+  G1_safeEmployeeLookup_app: 2.2843
+}
+round 8 {
+  V0_collection_app: 2.3505,
+  V1_view_hr_staff: 2.4618,
+  G0_unguarded_app: 2.548,
+  G1_safeEmployeeLookup_app: 2.6481
+}
+round 9 {
+  V0_collection_app: 2.2944,
+  V1_view_hr_staff: 2.5085,
+  G0_unguarded_app: 2.3126,
+  G1_safeEmployeeLookup_app: 2.3171
+}
+round 10 {
+  V0_collection_app: 2.2735,
+  V1_view_hr_staff: 2.429,
+  G0_unguarded_app: 2.4535,
+  G1_safeEmployeeLookup_app: 2.3656
+}
+round 11 {
+  V0_collection_app: 2.415,
+  V1_view_hr_staff: 2.5094,
+  G0_unguarded_app: 2.337,
+  G1_safeEmployeeLookup_app: 2.3161
+}
+round 12 {
+  V0_collection_app: 2.2849,
+  V1_view_hr_staff: 2.4418,
+  G0_unguarded_app: 2.3698,
+  G1_safeEmployeeLookup_app: 2.4141
+}
+round 13 {
+  V0_collection_app: 2.4132,
+  V1_view_hr_staff: 2.4368,
+  G0_unguarded_app: 2.5376,
+  G1_safeEmployeeLookup_app: 2.4405
+}
+round 14 {
+  V0_collection_app: 2.2749,
+  V1_view_hr_staff: 2.445,
+  G0_unguarded_app: 2.2752,
+  G1_safeEmployeeLookup_app: 2.355
+}
+round 15 {
+  V0_collection_app: 2.2873,
+  V1_view_hr_staff: 2.5449,
+  G0_unguarded_app: 2.3243,
+  G1_safeEmployeeLookup_app: 2.443
+}
+round 16 {
+  V0_collection_app: 2.2657,
+  V1_view_hr_staff: 2.4599,
+  G0_unguarded_app: 2.3956,
+  G1_safeEmployeeLookup_app: 2.3304
+}
+round 17 {
+  V0_collection_app: 2.2913,
+  V1_view_hr_staff: 2.5187,
+  G0_unguarded_app: 2.3375,
+  G1_safeEmployeeLookup_app: 2.3124
+}
+round 18 {
+  V0_collection_app: 2.2863,
+  V1_view_hr_staff: 2.4416,
+  G0_unguarded_app: 2.3363,
+  G1_safeEmployeeLookup_app: 2.4184
+}
+round 19 {
+  V0_collection_app: 2.2986,
+  V1_view_hr_staff: 2.63,
+  G0_unguarded_app: 2.3884,
+  G1_safeEmployeeLookup_app: 2.2704
+}
+round 20 {
+  V0_collection_app: 2.2959,
+  V1_view_hr_staff: 2.4429,
+  G0_unguarded_app: 2.2579,
+  G1_safeEmployeeLookup_app: 2.3283
+}
+{
+ "p50MedianMs": {
+  "V0_collection_app": 2.2973,
+  "V1_view_hr_staff": 2.4842,
+  "G0_unguarded_app": 2.3533,
+  "G1_safeEmployeeLookup_app": 2.3596
+ },
+ "viewVsCollectionPercent": {
+  "median": 7.17,
+  "perRound": [
+   11.58,
+   0.12,
+   12.18,
+   5.71,
+   4.41,
+   12.14,
+   10.59,
+   4.74,
+   9.33,
+   6.84,
+   3.91,
+   6.87,
+   0.98,
+   7.48,
+   11.26,
+   8.57,
+   9.92,
+   6.79,
+   14.42,
+   6.4
+  ]
+ },
+ "guardVsUnguardedPercent": {
+  "median": -0.62,
+  "perRound": [
+   -2.82,
+   -1.79,
+   5.02,
+   3.73,
+   -0.35,
+   -0.97,
+   -1.59,
+   3.93,
+   0.19,
+   -3.58,
+   -0.89,
+   1.87,
+   -3.83,
+   3.51,
+   5.11,
+   -2.72,
+   -1.07,
+   3.51,
+   -4.94,
+   3.12
+  ]
+ },
+ "guardOnlyMicroseconds": {
+  "median": 0.458,
+  "min": 0.418,
+  "max": 0.603,
+  "callsPerRep": 200000,
+  "reps": 20
+ }
+}
+ghi d:\Ths\CSDLNCV2\MongoDB\benchmark\extension\e19\view-guard.json
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Network mongodb-security-c5_secure-lab Removing 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_secure-lab Removed 
+ Network mongodb-security-c5_host-lab Removed 

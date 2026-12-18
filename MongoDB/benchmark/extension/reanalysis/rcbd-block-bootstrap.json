@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-18T15:14:43.502Z",
+  "source": "benchmark/extension/rcbd/raw (RCBD of 26/11/2026, 20 blocks x 6 configurations x 8 workloads)",
+  "method": "block bootstrap: 20 blocks drawn with replacement, same draw for all 8 workloads; per-workload median of r_b over drawn blocks; layer = median of 8",
+  "resamples": 10000,
+  "seed": 20261218,
+  "workloads": [
+    "W1c1",
+    "W2c1",
+    "W3c1",
+    "W5c1",
+    "W7c1",
+    "W8c10",
+    "W9c10",
+    "W10c1"
+  ],
+  "rows": [
+    {
+      "comparison": "C1/C0",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": 0.2139187847774171,
+      "blockBootstrapCi95": [
+        -1.3059973860489014,
+        2.307759426072992
+      ],
+      "resamplesAtOrBelowZero": 4476
+    },
+    {
+      "comparison": "C2/C1",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": 0.758075753623505,
+      "blockBootstrapCi95": [
+        -1.913980947706437,
+        2.841711289334692
+      ],
+      "resamplesAtOrBelowZero": 1973
+    },
+    {
+      "comparison": "C3/C2",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": 3.810537192652835,
+      "blockBootstrapCi95": [
+        1.3374362080738222,
+        7.305800762487163
+      ],
+      "resamplesAtOrBelowZero": 56
+    },
+    {
+      "comparison": "C4/C3",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": 8.187168532047355,
+      "blockBootstrapCi95": [
+        5.935343929155295,
+        13.462101478052407
+      ],
+      "resamplesAtOrBelowZero": 0
+    },
+    {
+      "comparison": "C5/C4",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": -0.3096050178125975,
+      "blockBootstrapCi95": [
+        -2.7642675167161377,
+        1.3737415882456916
+      ],
+      "resamplesAtOrBelowZero": 6654
+    },
+    {
+      "comparison": "C4/C0",
+      "workloads": 8,
+      "blocks": 20,
+      "medianLatencyChangePercent": 12.85979758689491,
+      "blockBootstrapCi95": [
+        9.62067137011956,
+        19.422315831403743
+      ],
+      "resamplesAtOrBelowZero": 0
+    }
+  ]
+}

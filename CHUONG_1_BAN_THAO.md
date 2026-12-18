@@ -1,6 +1,6 @@
 # CHƯƠNG 1. BÀI TOÁN SECUREHR VÀ CÂU HỎI NGHIÊN CỨU
 
-Một hệ nhân sự phải cho nhiều người đọc hồ sơ nhân viên, nhưng chỉ ít người được xem lương và số định danh. Khi các trường này nằm chung trong một document, câu hỏi đặt ra là: cần những lớp bảo vệ nào, và mỗi lớp tốn bao nhiêu? Chương này mô tả bài toán SecureHR, phát biểu câu hỏi và giả thuyết nghiên cứu, nêu khoảng trống so với các công trình liên quan, rồi xác định phạm vi và phương pháp.
+Trong một công ty, nhiều người cần xem hồ sơ nhân viên, nhưng chỉ một số ít người được phép xem lương và số định danh cá nhân. Khi các trường này nằm chung trong một document, câu hỏi đặt ra là: cần những lớp bảo vệ nào, và mỗi lớp tốn bao nhiêu? Chương này mô tả bài toán SecureHR, phát biểu câu hỏi và giả thuyết nghiên cứu, nêu khoảng trống so với các công trình liên quan, rồi xác định phạm vi và phương pháp.
 
 ## 1.1. Bài toán SecureHR
 
@@ -22,7 +22,7 @@ Dữ liệu chính là collection `employees` với 10.000 hồ sơ giả lập.
 
 Cách xếp loại này dựa trên hậu quả khi lộ dữ liệu, không phải phân loại pháp lý. Luật Bảo vệ dữ liệu cá nhân [32] và Nghị định 356/2025/NĐ-CP [31] có danh mục dữ liệu cá nhân cơ bản và nhạy cảm riêng; một hệ thống thật phải đối chiếu với danh mục đó.
 
-Năm vai trò truy cập hệ thống. Bảng 1.1 so nhu cầu nghiệp vụ với những gì từng cấu hình cho phép trên ba trường nhạy cảm. Các cấu hình C0–C5 tăng dần số lớp bảo vệ và được định nghĩa ở mục 3.2 và 5.1.
+Năm vai trò truy cập hệ thống. Trong bài toán này, `hr_staff` làm công việc hành chính và tra cứu hồ sơ nhân sự, không xử lý bảng lương; `auditor` kiểm toán hệ thống và an toàn thông tin, không phải kiểm toán tài chính. Vì vậy cả hai được giả định không cần giá trị lương rõ. Bảng 1.1 so nhu cầu nghiệp vụ với những gì từng cấu hình cho phép trên ba trường nhạy cảm. Các cấu hình C0–C5 tăng dần số lớp bảo vệ và được định nghĩa ở mục 3.2 và 5.1.
 
 *Bảng 1.1. Khả năng tiếp cận ba trường nhạy cảm theo vai trò và cấu hình*
 
@@ -34,7 +34,7 @@ Năm vai trò truy cập hệ thống. Bảng 1.1 so nhu cầu nghiệp vụ v�
 | `auditor` (kiểm toán) | Không | Chưa có vai trò này | **Đọc dạng rõ** | Đọc ciphertext; không giải mã được | Không đọc |
 | `system_admin` (quản trị) | Không | Chưa có vai trò này | **Đọc, ghi dạng rõ** | Đọc, ghi ciphertext; không giải mã được | Như C4 |
 
-*Ghi chú Bảng 1.1.* Lập từ `MongoDB/docker/shared/init-auth-basic.js` (C1) và `MongoDB/docker/shared/init-rbac.js` (C2–C5). C0 không có kiểm soát truy cập, nên bất kỳ ai kết nối được đều đọc, ghi được. C1 chỉ có một tài khoản ứng dụng. "Đọc, ghi" ở cột C4 nói về quyền trên document; "không giải mã được" vì vai trò không có quyền đọc key vault. Quyền của `hr_staff` ở C5 là quyền sau lần sửa ngày 17/12/2026 (mục 5.2.3). Cột nhu cầu là giả định nghiệp vụ của nhóm. Các ô in đậm là chỗ quyền rộng hơn nhu cầu.
+*Ghi chú Bảng 1.1.* Bảng được lập từ hai script tạo tài khoản và phân quyền: `MongoDB/docker/shared/init-auth-basic.js` (C1) và `MongoDB/docker/shared/init-rbac.js` (C2–C5). Cột "Cần giá trị rõ?" là giả định của nhóm về nhu cầu công việc của từng vai trò. Các ô in đậm là chỗ một vai trò không cần xem nhưng vẫn đọc được giá trị rõ, tức được cấp quyền rộng hơn nhu cầu. Ở C0, server không yêu cầu đăng nhập nên ai kết nối được cũng đọc, ghi được mọi dữ liệu. Ở C1, hệ thống chỉ có một tài khoản duy nhất là tài khoản ứng dụng, nên các vai trò khác ghi "Chưa có vai trò này". Ở C4, "Đọc, ghi" nghĩa là vai trò vẫn truy cập được document, nhưng ba trường nhạy cảm đã được mã hóa; vai trò không có quyền đọc key vault nên chỉ thấy ciphertext. Quyền của `hr_staff` ở C5 là quyền sau lần sửa ngày 17/12/2026 (mục 5.2.3). Riêng `system_admin`, ngoài quyền đọc, ghi dữ liệu còn có quyền quản trị người dùng và database (`userAdmin`, `dbAdmin`) trên `secure_hr_db`. Với các quyền này, vai trò có thể tắt schema validation bằng lệnh `collMod` hoặc tự cấp thêm quyền cho mình; rủi ro này được phân tích ở Phụ lục C.
 
 Bảng 1.1 cho thấy vấn đề trung tâm của báo cáo: ở C2 và C3, dù đã có phân quyền tối thiểu theo collection, ba vai trò không cần lương vẫn đọc được lương.
 
@@ -69,7 +69,7 @@ Báo cáo trả lời ba câu hỏi (Bảng 1.2). Hai câu đầu đi cùng gi�
 Hai giả thuyết được phát biểu như sau:
 
 - **H1.** Authentication, RBAC, TLS và CSFLE lần lượt giảm khả năng truy cập vượt quyền, nghe lén đường truyền và đọc plaintext trên server. C4 vẫn để hở các tấn công ở tầng ứng dụng và tầng toàn vẹn dữ liệu, và chỉ control bổ sung mới đóng được.
-- **H2.** Cấu hình càng đầy đủ thì latency và tài nguyên càng có xu hướng tăng, và chi phí của từng lớp vẫn còn khi đã kiểm soát thứ tự chạy.
+- **H2.** Cấu hình càng đầy đủ thì độ trễ và tài nguyên càng có xu hướng tăng, và chi phí của từng lớp vẫn còn khi đã kiểm soát thứ tự chạy.
 
 Hai giả thuyết này gom lại các giả thuyết nhóm đặt ra trong quá trình nghiên cứu. Chúng không được đăng ký trước, nên kết quả được đọc là bằng chứng ủng hộ hoặc không ủng hộ trong phạm vi đã kiểm, không phải phép xác nhận độc lập.
 
@@ -102,7 +102,7 @@ Trong phạm vi tìm kiếm của nhóm, chưa có công trình bình duyệt gi
 | Song và cộng sự, 2025 [39] | Honeypot cơ sở dữ liệu | Tấn công thật | Không | Có |
 | Islam và cộng sự, 2019 [42] | Phát hiện NoSQL injection | Tập dữ liệu gán nhãn | Không | Một phần |
 | Naveed và cộng sự, 2015 [22] | Tấn công suy luận | Dữ liệu y tế | Không | Không |
-| Kamara và Moataz, 2023 [46] | Lược đồ nền tảng của QE | Chứng minh lý thuyết | Không | Thiết kế |
+| Kamara và Moataz, 2023 [46] | Lược đồ nền tảng của QE | Chứng minh lý thuyết | Không (phân tích lý thuyết) | Thiết kế |
 | Papadopoulos và cộng sự, 2021 [49] | Phương pháp đo tái lập được | Không | Phương pháp | Không |
 | Báo cáo này | Phòng vệ nhiều lớp trên MongoDB 8.0 | 9 tấn công × 6 cấu hình; phép thử quyền ghi; replica set | Welch, Holm, RCBD; chi phí QE | 8.0.13, driver 7.5.0 |
 
@@ -141,7 +141,7 @@ Báo cáo không đề xuất thuật toán mới. Đóng góp nằm ở bốn �
 
 - **Một chuỗi cấu hình tái lập được.** C0–C5 được đóng gói bằng mã nguồn, với dữ liệu sinh từ seed cố định và ranh giới rõ giữa tính năng Community và Enterprise.
 - **Bằng chứng theo từng lớp.** Ma trận 9 tấn công × 6 cấu hình chỉ ra lớp nào chặn mối đe dọa nào. Nó cũng cho thấy một kiểm thử phân quyền theo collection có thể đạt trong khi lương nhúng trong document vẫn đọc được.
-- **Chi phí có kiểm định.** Hai thí nghiệm, một với thứ tự chạy cố định và một với thứ tự ngẫu nhiên, cho biết ước lượng nào đứng vững và ước lượng nào thay đổi theo cách đo.
+- **Chi phí có kiểm định.** Hai thí nghiệm, một với thứ tự chạy cố định và một với thứ tự ngẫu nhiên, cho biết ước lượng nào đứng vững và ước lượng nào thay đổi theo cách đo và môi trường.
 - **Số đo về chế độ mã hóa.** Báo cáo định lượng truy vấn, lưu trữ và rò rỉ tần suất của CSFLE randomized, deterministic, blind index và Queryable Encryption trên cùng bộ dữ liệu.
 
 ### 1.4.4. Cấu trúc báo cáo
@@ -160,3 +160,5 @@ Chương 2 trình bày kiến trúc MongoDB và các rủi ro cần kiểm. Chư
   - Công trình [39]: không gán kiểu tấn công tống tiền riêng cho honeypot MongoDB vì phần tóm tắt của bài không nêu rõ.
   - Công trình [50]: bỏ con số "trung bình khoảng năm lỗi" vì chưa đối chiếu lại với bài gốc.
 - Chương này chưa được Codex và Antigravity đối chiếu.
+
+**Bản 2 (18/12/2026, sau đối chiếu V8):** H2 dùng "độ trễ"; mô tả vai trò hr_staff và auditor; ghi chú quyền system_admin; Bảng 1.3 [46] "Không (phân tích lý thuyết)"; giữ [39] "Có" (Song et al. có Mongo-honeypot tương tác cao).
