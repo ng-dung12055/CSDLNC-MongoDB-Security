@@ -1,0 +1,236 @@
+[
+  {
+    "testId": "SEC01",
+    "expected": "Unauthenticated database read is rejected",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.609Z",
+    "message": "Command find requires authentication",
+    "evidence": "Rejected by Authentication (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC02",
+    "expected": "Wrong username/password is rejected",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.656Z",
+    "message": "Authentication failed.",
+    "evidence": "Rejected by Authentication (code 18 AuthenticationFailed); error=MongoServerError; code=18 (AuthenticationFailed)",
+    "errorName": "MongoServerError",
+    "errorCode": 18,
+    "errorCodeName": "AuthenticationFailed"
+  },
+  {
+    "testId": "SEC03",
+    "expected": "Valid application credential authenticates",
+    "actual": "Authenticated; employee count=10000",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.708Z",
+    "message": "SCRAM-SHA-256 application credential accepted.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC04",
+    "expected": "hr_staff can read the employees_directory view",
+    "actual": "Allowed",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.759Z",
+    "message": "Collection-level find privilege evaluated.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC05",
+    "expected": "hr_staff cannot read salaries",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.805Z",
+    "message": "not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"3149110a-b31d-4f46-9419-7ed1f2328c03\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC06",
+    "expected": "auditor cannot insert employees",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.852Z",
+    "message": "not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b2638ea1b0748bccecebd5c'), employeeCode: \"SEC06-NO-WRITE\" } ], ordered: true, lsid: { id: UUID(\"448e1672-7e0d-4429-99b6-e3c8b551b476\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC07",
+    "expected": "auditor cannot update employees",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.896Z",
+    "message": "not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, u: { $set: { benchmarkTag: \"SEC07\" } } } ], ordered: true, lsid: { id: UUID(\"773ec5c1-b042-43f4-b3b7-8aaa688bfac7\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC08",
+    "expected": "auditor cannot delete employees",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.942Z",
+    "message": "not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, limit: 1 } ], ordered: true, lsid: { id: UUID(\"b71a8e7b-27ab-4f03-99ec-c3ab8478f4f0\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC09",
+    "expected": "application_user cannot drop secure_hr_db",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:30.989Z",
+    "message": "not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"6c1d4ea6-2680-444c-90f8-1439432312d1\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC10",
+    "expected": "Plaintext connection is rejected by requireTLS",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:31.039Z",
+    "message": "connection <monitor> to 127.0.0.1:27017 closed",
+    "evidence": "tlsPingBefore=true; tlsPingAfter=true; serverClosedConnection=true; mongodLoggedSSLHandshakeFailed=true; error=MongoServerSelectionError",
+    "errorName": "MongoServerSelectionError",
+    "errorCode": null,
+    "errorCodeName": null
+  },
+  {
+    "testId": "SEC11",
+    "expected": "TLS connection with trusted CA and hostname validation succeeds",
+    "actual": "TLS verified and read succeeded",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.232Z",
+    "message": "CA file=certs\\generated\\ca.crt; invalid-certificate bypass=false",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC12",
+    "expected": "Direct MongoDB read sees BSON Binary subtype 6 for sensitive fields",
+    "actual": "All three fields are ciphertext (BSON Binary subtype 6)",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.264Z",
+    "message": "Checked citizenId, salary, and bankAccount without printing values.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC13",
+    "expected": "Authorized application with key decrypts sensitive fields",
+    "actual": "Decryption succeeded",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.295Z",
+    "message": "Plaintext was validated in memory and was not logged.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC14",
+    "expected": "MongoDB host port is loopback-only and Docker network is internal",
+    "actual": "Host bindings=127.0.0.1:27017; internal=true",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.352Z",
+    "message": "Runtime Docker inspection used as evidence.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC15",
+    "expected": "Application security log has required fields and no plaintext secret/identifier",
+    "actual": "Structured redacted event found",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.543Z",
+    "message": "Log path=logs\\security-events.jsonl",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC16",
+    "expected": "hr_staff cannot read the base employees collection (field-level least privilege)",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.548Z",
+    "message": "not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"1ba2d977-fc4a-4dc4-b4f1-9dba37a328a1\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC17",
+    "expected": "employees_directory view never returns citizenId/salary/bankAccount",
+    "actual": "200 documents checked; 0 contained a sensitive field",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.581Z",
+    "message": "View projection enforced by the server.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC18",
+    "expected": "auditor reads the directory view but not the base collection",
+    "actual": "Base denied; view allowed",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.616Z",
+    "message": "not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"af9f8492-b2e1-40b4-9af7-1f94394f953d\") }, $db: \"secure_hr_db\" }",
+    "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+    "errorName": "MongoServerError",
+    "errorCode": 13,
+    "errorCodeName": "Unauthorized"
+  },
+  {
+    "testId": "SEC19",
+    "expected": "Server-side JavaScript ($where) is rejected (javascriptEnabled=false)",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.674Z",
+    "message": "no globalScriptEngine in $where parsing",
+    "evidence": "Rejected by security.javascriptEnabled=false; error=MongoServerError; code=6108304 (Location6108304)",
+    "errorName": "MongoServerError",
+    "errorCode": 6108304,
+    "errorCodeName": "Location6108304"
+  },
+  {
+    "testId": "SEC20",
+    "expected": "$jsonSchema rejects a plaintext salary/citizenId/bankAccount write",
+    "actual": "Rejected",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.709Z",
+    "message": "Document failed validation",
+    "evidence": "Rejected by $jsonSchema (code 121 DocumentValidationFailure); error=MongoServerError; code=121",
+    "errorName": "MongoServerError",
+    "errorCode": 121,
+    "errorCodeName": null
+  },
+  {
+    "testId": "SEC21",
+    "expected": "hr_manager holding the KMS key can decrypt salary (key vault find granted)",
+    "actual": "Decryption succeeded",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.741Z",
+    "message": "Value validated in memory and not logged.",
+    "evidence": ""
+  },
+  {
+    "testId": "SEC22",
+    "expected": "NoSQL operator injection payload is rejected by the input guard; legitimate lookup succeeds",
+    "actual": "Injection rejected; legitimate lookup returned EMP000001",
+    "status": "PASS",
+    "timestamp": "2026-12-19T07:57:34.776Z",
+    "message": "Application-layer control (OWASP NoSQL injection).",
+    "evidence": ""
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "experiment": "E21",
+  "startedAt": "2026-12-19T07:56:53.045Z",
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "totalRamGiB": 23.338,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0",
+    "libmongocrypt": "1.20.1"
+  },
+  "docker": "29.6.2",
+  "gitHead": "c4f31cd",
+  "scriptsSha256": {
+    "scripts/security/lib/outcome-classifier.mjs": "7b64ea7132190ddde53b1b7e5b2132e7b1c9b175a5740d07969cea759104fd5e",
+    "scripts/security/run-security-tests.mjs": "d82242315d851c0055b0bf3c7bd477459f0194ec6a9479f4691e59a5f392a505",
+    "scripts/security/run-attack-matrix.mjs": "da876916c02ae24b3e62aa1645ee6668eb8db2fae5d95ee32f6c7042c5a03e62",
+    "benchmark/scripts/extra/run-e21.mjs": "41e9605f8c2408c07b1cd020decefc7c1f48d27f8914f2d4adaaa71cfb0f76d7"
+  },
+  "note": "Scripts were modified after commit gitHead (error classification); their SHA-256 identifies the version used.",
+  "finishedAt": "2026-12-19T07:59:26.118Z",
+  "summary": {
+    "sec": {
+      "C4": {
+        "dataset": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+        "total": 15,
+        "PASS": 15,
+        "FAIL": 0,
+        "ERROR": 0
+      },
+      "C5": {
+        "dataset": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+        "total": 22,
+        "PASS": 22,
+        "FAIL": 0,
+        "ERROR": 0
+      }
+    },
+    "attackMatrix": {
+      "C0": {
+        "BLOCKED": 0,
+        "SUCCEEDED": 9,
+        "ERROR": 0
+      },
+      "C1": {
+        "BLOCKED": 1,
+        "SUCCEEDED": 8,
+        "ERROR": 0
+      },
+      "C2": {
+        "BLOCKED": 2,
+        "SUCCEEDED": 7,
+        "ERROR": 0
+      },
+      "C3": {
+        "BLOCKED": 3,
+        "SUCCEEDED": 6,
+        "ERROR": 0
+      },
+      "C4": {
+        "BLOCKED": 6,
+        "SUCCEEDED": 3,
+        "ERROR": 0
+      },
+      "C5": {
+        "BLOCKED": 9,
+        "SUCCEEDED": 0,
+        "ERROR": 0
+      }
+    },
+    "datasetChecksums": {
+      "C0": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "C1": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "C2": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "C3": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "C4": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+      "C5": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f"
+    }
+  }
+}

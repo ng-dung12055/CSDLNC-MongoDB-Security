@@ -1,0 +1,201 @@
+{
+  "generatedAt": "2026-12-19T07:57:14.165Z",
+  "config": "C4",
+  "classification": "PASS only for the expected refusal (lib/outcome-classifier.mjs); environment or unexpected errors are ERROR.",
+  "preflight": [
+    {
+      "identity": "root",
+      "ok": true,
+      "authenticatedAs": [
+        "lab_root@admin"
+      ]
+    },
+    {
+      "identity": "app",
+      "ok": true,
+      "authenticatedAs": [
+        "application_benchmark@secure_hr_db"
+      ]
+    },
+    {
+      "identity": "hr_staff",
+      "ok": true,
+      "authenticatedAs": [
+        "hr_staff@secure_hr_db"
+      ]
+    },
+    {
+      "identity": "auditor",
+      "ok": true,
+      "authenticatedAs": [
+        "auditor@secure_hr_db"
+      ]
+    }
+  ],
+  "counts": {
+    "PASS": 15,
+    "FAIL": 0,
+    "ERROR": 0
+  },
+  "results": [
+    {
+      "testId": "SEC01",
+      "expected": "Unauthenticated database read is rejected",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.301Z",
+      "message": "Command find requires authentication",
+      "evidence": "Rejected by Authentication (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC02",
+      "expected": "Wrong username/password is rejected",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.331Z",
+      "message": "Authentication failed.",
+      "evidence": "Rejected by Authentication (code 18 AuthenticationFailed); error=MongoServerError; code=18 (AuthenticationFailed)",
+      "errorName": "MongoServerError",
+      "errorCode": 18,
+      "errorCodeName": "AuthenticationFailed"
+    },
+    {
+      "testId": "SEC03",
+      "expected": "Valid application credential authenticates",
+      "actual": "Authenticated; employee count=10000",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.362Z",
+      "message": "SCRAM-SHA-256 application credential accepted.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC04",
+      "expected": "hr_staff can read employees",
+      "actual": "Allowed",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.399Z",
+      "message": "Collection-level find privilege evaluated.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC05",
+      "expected": "hr_staff cannot read salaries",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.431Z",
+      "message": "not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true, lsid: { id: UUID(\"4c900508-ccea-4e95-bf63-48743831ec49\") }, $db: \"secure_hr_db\" }",
+      "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC06",
+      "expected": "auditor cannot insert employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.462Z",
+      "message": "not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _id: ObjectId('6b2638d61b0748bccecebd5b'), employeeCode: \"SEC06-NO-WRITE\" } ], ordered: true, lsid: { id: UUID(\"b251675e-3550-41e9-9afe-8a2dc0eb603e\") }, $db: \"secure_hr_db\" }",
+      "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC07",
+      "expected": "auditor cannot update employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.505Z",
+      "message": "not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, u: { $set: { benchmarkTag: \"SEC07\" } } } ], ordered: true, lsid: { id: UUID(\"3230f2fa-e169-4cc5-984d-177dc4b6e36a\") }, $db: \"secure_hr_db\" }",
+      "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC08",
+      "expected": "auditor cannot delete employees",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.548Z",
+      "message": "not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: { _id: ObjectId('ffffffffffffffffffffffff') }, limit: 1 } ], ordered: true, lsid: { id: UUID(\"f7fb176f-74c3-447f-81f2-de1b67434a74\") }, $db: \"secure_hr_db\" }",
+      "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC09",
+      "expected": "application_user cannot drop secure_hr_db",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.588Z",
+      "message": "not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"f6c19d81-07cc-403c-9ba1-57d921e8802e\") }, $db: \"secure_hr_db\" }",
+      "evidence": "Rejected by RBAC (code 13 Unauthorized); error=MongoServerError; code=13 (Unauthorized)",
+      "errorName": "MongoServerError",
+      "errorCode": 13,
+      "errorCodeName": "Unauthorized"
+    },
+    {
+      "testId": "SEC10",
+      "expected": "Plaintext connection is rejected by requireTLS",
+      "actual": "Rejected",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:10.638Z",
+      "message": "connection <monitor> to 127.0.0.1:27017 closed",
+      "evidence": "tlsPingBefore=true; tlsPingAfter=true; serverClosedConnection=true; mongodLoggedSSLHandshakeFailed=true; error=MongoServerSelectionError",
+      "errorName": "MongoServerSelectionError",
+      "errorCode": null,
+      "errorCodeName": null
+    },
+    {
+      "testId": "SEC11",
+      "expected": "TLS connection with trusted CA and hostname validation succeeds",
+      "actual": "TLS verified and read succeeded",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:13.843Z",
+      "message": "CA file=certs\\generated\\ca.crt; invalid-certificate bypass=false",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC12",
+      "expected": "Direct MongoDB read sees BSON Binary subtype 6 for sensitive fields",
+      "actual": "All three fields are ciphertext (BSON Binary subtype 6)",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:13.873Z",
+      "message": "Checked citizenId, salary, and bankAccount without printing values.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC13",
+      "expected": "Authorized application with key decrypts sensitive fields",
+      "actual": "Decryption succeeded",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:13.902Z",
+      "message": "Plaintext was validated in memory and was not logged.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC14",
+      "expected": "MongoDB host port is loopback-only and Docker network is internal",
+      "actual": "Host bindings=127.0.0.1:27017; internal=true",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:13.978Z",
+      "message": "Runtime Docker inspection used as evidence.",
+      "evidence": ""
+    },
+    {
+      "testId": "SEC15",
+      "expected": "Application security log has required fields and no plaintext secret/identifier",
+      "actual": "Structured redacted event found",
+      "status": "PASS",
+      "timestamp": "2026-12-19T07:57:14.160Z",
+      "message": "Log path=logs\\security-events.jsonl",
+      "evidence": ""
+    }
+  ]
+}

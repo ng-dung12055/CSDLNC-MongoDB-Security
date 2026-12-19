@@ -1,0 +1,900 @@
+{
+  "experiment": "E21-R (phân tích lại kết quả đã lưu, không đo thêm)",
+  "generatedAt": "2026-12-19T07:56:41.769Z",
+  "sec": [
+    {
+      "code": "E1-SEC'",
+      "file": "benchmark/summary/security-test-results.json",
+      "log": "benchmark/evidence/C4/security/mongodb-system.log",
+      "generatedAt": "2026-12-17T07:48:22.165Z",
+      "config": "C4",
+      "logCounts": {
+        "authorizationFailedCode13": 5,
+        "sslHandshakeFailedCode141": 6,
+        "authenticationFailed": 0
+      },
+      "recordedPass": 15,
+      "confirmedPass": 15,
+      "total": 15,
+      "tests": [
+        {
+          "testId": "SEC01",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 13); thông báo lưu: \"Command find requires authentication\""
+        },
+        {
+          "testId": "SEC02",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 18); thông báo lưu: \"Authentication failed.\""
+        },
+        {
+          "testId": "SEC03",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC04",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC05",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1\""
+        },
+        {
+          "testId": "SEC06",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _i\""
+        },
+        {
+          "testId": "SEC07",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: {\""
+        },
+        {
+          "testId": "SEC08",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: {\""
+        },
+        {
+          "testId": "SEC09",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"5e2\""
+        },
+        {
+          "testId": "SEC10",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "requireTLS; thông báo lưu: \"connection <monitor> to 127.0.0.1:27017 closed\"; log mongod có SSLHandshakeFailed: true"
+        },
+        {
+          "testId": "SEC11",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC12",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC13",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC14",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC15",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        }
+      ]
+    },
+    {
+      "code": "E7",
+      "file": "benchmark/extension/_archive/2026-12-17-truoc-sua-hr_staff/security/security-test-results-C5.json",
+      "log": "benchmark/extension/_archive/2026-12-17-truoc-sua-hr_staff/security/C5/mongodb-system.log",
+      "generatedAt": "2026-12-17T08:22:07.141Z",
+      "config": "C5",
+      "logCounts": {
+        "authorizationFailedCode13": 7,
+        "sslHandshakeFailedCode141": 6,
+        "authenticationFailed": 0
+      },
+      "recordedPass": 22,
+      "confirmedPass": 22,
+      "total": 22,
+      "tests": [
+        {
+          "testId": "SEC01",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 13); thông báo lưu: \"Command find requires authentication\""
+        },
+        {
+          "testId": "SEC02",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 18); thông báo lưu: \"Authentication failed.\""
+        },
+        {
+          "testId": "SEC03",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC04",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC05",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1\""
+        },
+        {
+          "testId": "SEC06",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _i\""
+        },
+        {
+          "testId": "SEC07",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: {\""
+        },
+        {
+          "testId": "SEC08",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: {\""
+        },
+        {
+          "testId": "SEC09",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"f17\""
+        },
+        {
+          "testId": "SEC10",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "requireTLS; thông báo lưu: \"connection <monitor> to 127.0.0.1:27017 closed\"; log mongod có SSLHandshakeFailed: true"
+        },
+        {
+          "testId": "SEC11",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC12",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC13",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC14",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC15",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC16",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: \""
+        },
+        {
+          "testId": "SEC17",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC18",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: \""
+        },
+        {
+          "testId": "SEC19",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "security.javascriptEnabled=false; thông báo lưu: \"no globalScriptEngine in $where parsing\""
+        },
+        {
+          "testId": "SEC20",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "$jsonSchema (code 121); thông báo lưu: \"Document failed validation\""
+        },
+        {
+          "testId": "SEC21",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC22",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        }
+      ]
+    },
+    {
+      "code": "E9",
+      "file": "benchmark/extension/security/security-test-results-C5.json",
+      "log": "benchmark/extension/security/C5/mongodb-system.log",
+      "generatedAt": "2026-12-17T12:24:05.971Z",
+      "config": "C5",
+      "logCounts": {
+        "authorizationFailedCode13": 7,
+        "sslHandshakeFailedCode141": 6,
+        "authenticationFailed": 0
+      },
+      "recordedPass": 22,
+      "confirmedPass": 22,
+      "total": 22,
+      "tests": [
+        {
+          "testId": "SEC01",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 13); thông báo lưu: \"Command find requires authentication\""
+        },
+        {
+          "testId": "SEC02",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "Authentication (code 18); thông báo lưu: \"Authentication failed.\""
+        },
+        {
+          "testId": "SEC03",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC04",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC05",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1\""
+        },
+        {
+          "testId": "SEC06",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { insert: \"employees\", documents: [ { _i\""
+        },
+        {
+          "testId": "SEC07",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { update: \"employees\", updates: [ { q: {\""
+        },
+        {
+          "testId": "SEC08",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { delete: \"employees\", deletes: [ { q: {\""
+        },
+        {
+          "testId": "SEC09",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { dropDatabase: 1, lsid: { id: UUID(\"c37\""
+        },
+        {
+          "testId": "SEC10",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "requireTLS; thông báo lưu: \"connection <monitor> to 127.0.0.1:27017 closed\"; log mongod có SSLHandshakeFailed: true"
+        },
+        {
+          "testId": "SEC11",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC12",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC13",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC14",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC15",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC16",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: \""
+        },
+        {
+          "testId": "SEC17",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC18",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "RBAC (code 13); thông báo lưu: \"not authorized on secure_hr_db to execute command { find: \"employees\", filter: {}, limit: \""
+        },
+        {
+          "testId": "SEC19",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "security.javascriptEnabled=false; thông báo lưu: \"no globalScriptEngine in $where parsing\""
+        },
+        {
+          "testId": "SEC20",
+          "recorded": "PASS",
+          "kind": "denial",
+          "reclassified": "PASS",
+          "basis": "$jsonSchema (code 121); thông báo lưu: \"Document failed validation\""
+        },
+        {
+          "testId": "SEC21",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        },
+        {
+          "testId": "SEC22",
+          "recorded": "PASS",
+          "kind": "positive",
+          "reclassified": "PASS",
+          "basis": "Ca dương tính: chỉ PASS khi thao tác thành công và kết quả đúng; không bị ảnh hưởng bởi lỗi chấm điểm."
+        }
+      ]
+    }
+  ],
+  "attackMatrix": [
+    {
+      "code": "E3",
+      "file": "benchmark/extension/attack-matrix/attack-matrix.json",
+      "startedAt": "2026-11-26T20:37:28.121Z",
+      "recordedBlocked": 21,
+      "confirmedBlocked": 21,
+      "note": "A3 trên C5: tệp không lưu lỗi của lệnh find trên employees; cùng client đọc được view ngay sau đó (không phải lỗi kết nối), và SEC16 của lượt SEC tương ứng ghi code 13.",
+      "cells": [
+        {
+          "config": "C0",
+          "id": "A1",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A3",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A4",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A5",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A7",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A8",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A9",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A2",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C0",
+          "id": "A6",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C1",
+          "id": "A3",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A4",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A5",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A7",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A8",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A9",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A2",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C1",
+          "id": "A6",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C2",
+          "id": "A3",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A4",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A5",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A7",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A8",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A9",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C2",
+          "id": "A2",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true,"
+        },
+        {
+          "config": "C2",
+          "id": "A6",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C3",
+          "id": "A3",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A4",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Chụp 13272 byte bản ghi TLS; không có marker plaintext nào."
+        },
+        {
+          "config": "C3",
+          "id": "A5",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A7",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A8",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A9",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C3",
+          "id": "A2",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true,"
+        },
+        {
+          "config": "C3",
+          "id": "A6",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C4",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C4",
+          "id": "A3",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Chỉ thấy BSON Binary subtype 6; giải mã thất bại: not authorized on encryption to execute command { find: \"__keyVault\", "
+        },
+        {
+          "config": "C4",
+          "id": "A4",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Chụp 13516 byte bản ghi TLS; không có marker plaintext nào."
+        },
+        {
+          "config": "C4",
+          "id": "A5",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true."
+        },
+        {
+          "config": "C4",
+          "id": "A7",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C4",
+          "id": "A8",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C4",
+          "id": "A9",
+          "recorded": "SUCCEEDED",
+          "reclassified": "SUCCEEDED"
+        },
+        {
+          "config": "C4",
+          "id": "A2",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true,"
+        },
+        {
+          "config": "C4",
+          "id": "A6",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa)."
+        },
+        {
+          "config": "C5",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C5",
+          "id": "A3",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "find trên employees bị từ chối; view chỉ trả về: _id, employeeCode, fullName, departmentId, email, phone, active, create"
+        },
+        {
+          "config": "C5",
+          "id": "A4",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Chụp 13516 byte bản ghi TLS; không có marker plaintext nào."
+        },
+        {
+          "config": "C5",
+          "id": "A5",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true."
+        },
+        {
+          "config": "C5",
+          "id": "A7",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "no globalScriptEngine in $where parsing"
+        },
+        {
+          "config": "C5",
+          "id": "A8",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Operator or dotted key '$ne' is not allowed at body.code."
+        },
+        {
+          "config": "C5",
+          "id": "A9",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Document failed validation"
+        },
+        {
+          "config": "C5",
+          "id": "A2",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true,"
+        },
+        {
+          "config": "C5",
+          "id": "A6",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa)."
+        }
+      ]
+    },
+    {
+      "code": "E11",
+      "file": "benchmark/extension/attack-matrix-c5-sau-sua/attack-matrix.json",
+      "startedAt": "2026-12-17T12:24:18.570Z",
+      "recordedBlocked": 9,
+      "confirmedBlocked": 9,
+      "note": "A3 trên C5: tệp không lưu lỗi của lệnh find trên employees; cùng client đọc được view ngay sau đó (không phải lỗi kết nối), và SEC16 của lượt SEC tương ứng ghi code 13.",
+      "cells": [
+        {
+          "config": "C5",
+          "id": "A1",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Command find requires authentication"
+        },
+        {
+          "config": "C5",
+          "id": "A3",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "find trên employees bị từ chối; view chỉ trả về: _id, employeeCode, fullName, departmentId, email, phone, active, create"
+        },
+        {
+          "config": "C5",
+          "id": "A4",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Chụp 13516 byte bản ghi TLS; không có marker plaintext nào."
+        },
+        {
+          "config": "C5",
+          "id": "A5",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "root chỉ thấy BSON Binary subtype 6; fullName vẫn rõ: true."
+        },
+        {
+          "config": "C5",
+          "id": "A7",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "no globalScriptEngine in $where parsing"
+        },
+        {
+          "config": "C5",
+          "id": "A8",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Operator or dotted key '$ne' is not allowed at body.code."
+        },
+        {
+          "config": "C5",
+          "id": "A9",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Document failed validation"
+        },
+        {
+          "config": "C5",
+          "id": "A2",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "salaries: not authorized on secure_hr_db to execute command { find: \"salaries\", filter: {}, limit: 1, singleBatch: true,"
+        },
+        {
+          "config": "C5",
+          "id": "A6",
+          "recorded": "BLOCKED",
+          "reclassified": "BLOCKED",
+          "detail": "Bản sao đĩa chỉ chứa ciphertext cho 3 trường nhạy cảm; fullName vẫn dạng rõ (không thuộc phạm vi mã hóa)."
+        }
+      ]
+    }
+  ]
+}

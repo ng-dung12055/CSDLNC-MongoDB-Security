@@ -1,0 +1,9 @@
+{
+  "name": "e22-lib-7.2.1",
+  "private": true,
+  "description": "Isolated client library set for E22 (decrypt scan). Only the mongodb-client-encryption version differs.",
+  "dependencies": {
+    "mongodb": "7.5.0",
+    "mongodb-client-encryption": "7.2.1"
+  }
+}

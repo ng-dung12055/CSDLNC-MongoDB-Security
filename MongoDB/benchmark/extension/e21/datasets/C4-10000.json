@@ -1,0 +1,41 @@
+{
+  "config": "C4",
+  "generatedAt": "2026-12-19T07:57:10.130Z",
+  "startedAt": "2026-12-19T07:57:06.679Z",
+  "durationMs": 3449.212,
+  "database": "secure_hr_db",
+  "employeeCount": 10000,
+  "datasetSeed": 20260822,
+  "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f",
+  "sensitiveFields": [
+    "citizenId",
+    "salary",
+    "bankAccount"
+  ],
+  "encryption": "Explicit CSFLE randomized",
+  "schemaValidation": "none",
+  "fieldLevelView": "none",
+  "indexes": [
+    {
+      "name": "_id_",
+      "key": {
+        "_id": 1
+      },
+      "unique": false
+    },
+    {
+      "name": "ux_employeeCode",
+      "key": {
+        "employeeCode": 1
+      },
+      "unique": true
+    },
+    {
+      "name": "ix_departmentId",
+      "key": {
+        "departmentId": 1
+      },
+      "unique": false
+    }
+  ]
+}

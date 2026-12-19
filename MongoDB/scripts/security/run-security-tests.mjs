@@ -8,6 +8,7 @@ import { connectionSettings, containerName, envRequired, normalizeConfig, projec
 import { createClientEncryption } from "../lib/encryption.mjs";
 import { safeEmployeeLookup } from "../lib/input-guard.mjs";
 import { hashIdentifier, logSecurityEvent, readSecurityEvents } from "../lib/security-logger.mjs";
+import { EXPECTED, classifyDenial, errorInfo, isServerClosedConnection } from "./lib/outcome-classifier.mjs";
 
 const execFileAsync = promisify(execFile);
 
@@ -30,13 +31,45 @@ async function withClient(settings, callback) {
   }
 }
 
-async function expectDenied(settings, operation) {
+// A denial test passes only when the refusal matches `expected` (see lib/outcome-classifier.mjs).
+// Before 19/12/2026 any thrown error counted as PASS, including connection errors and timeouts.
+async function expectDenied(settings, operation, expected) {
   try {
     await withClient(settings, operation);
-    return { pass: false, actual: "Operation unexpectedly succeeded.", message: "Expected the server to reject the operation." };
+    return { status: "FAIL", actual: "Operation unexpectedly succeeded.", message: "Expected the server to reject the operation." };
   } catch (error) {
-    return { pass: true, actual: "Rejected", message: scrub(error.message) };
+    const info = errorInfo(error);
+    const verdict = classifyDenial(info, expected);
+    return {
+      status: verdict.status,
+      actual: verdict.status === "PASS" ? "Rejected" : "Inconclusive",
+      message: scrub(info.message),
+      evidence: `${verdict.reason}; error=${info.name ?? "?"}; code=${info.code ?? "none"}${info.codeName ? ` (${info.codeName})` : ""}`,
+      error: info
+    };
   }
+}
+
+// Every identity used by the suite must authenticate before any denial is interpreted: a denial
+// observed with a broken credential or an unreachable server proves nothing about authorization.
+async function preflight(config, identities) {
+  const checks = [];
+  for (const identity of identities) {
+    const settings = connectionSettings(config, identity);
+    try {
+      const users = await withClient(settings, async (client) => {
+        const db = client.db(identity === "root" ? "admin" : "secure_hr_db");
+        await db.command({ ping: 1 });
+        const status = await db.command({ connectionStatus: 1 });
+        return (status.authInfo?.authenticatedUsers ?? []).map((user) => `${user.user}@${user.db}`);
+      });
+      checks.push({ identity, ok: users.length > 0, authenticatedAs: users });
+    } catch (error) {
+      const info = errorInfo(error);
+      checks.push({ identity, ok: false, error: `${info.name}: ${scrub(info.message)}` });
+    }
+  }
+  return checks;
 }
 
 function csv(rows) {
@@ -48,12 +81,18 @@ function csv(rows) {
   return `${headers.join(",")}\n${rows.map((row) => headers.map((header) => escape(row[header])).join(",")).join("\n")}\n`;
 }
 
-export async function runSecurityTests(configInput = "C4") {
+export async function runSecurityTests(configInput = "C4", options = {}) {
   const config = normalizeConfig(configInput);
   if (!["C4", "C5"].includes(config)) throw new Error("The complete SEC01-SEC15 suite targets C4 (or the hardened C5) because it must verify both required TLS and field encryption.");
   const hardened = config === "C5";
   const testStartedAt = new Date();
   const results = [];
+
+  const identities = ["root", "app", "hr_staff", "auditor", ...(hardened ? ["hr_manager"] : [])];
+  const preflightChecks = await preflight(config, identities);
+  if (!preflightChecks.every((check) => check.ok)) {
+    throw new Error(`Preflight failed; no SEC verdict is recorded: ${JSON.stringify(preflightChecks)}`);
+  }
 
   async function test(testId, expected, operation) {
     const timestamp = new Date().toISOString();
@@ -61,16 +100,19 @@ export async function runSecurityTests(configInput = "C4") {
     try {
       outcome = await operation();
     } catch (error) {
-      outcome = { pass: false, actual: "Unhandled test error", message: scrub(error.stack ?? error.message) };
+      const info = errorInfo(error);
+      outcome = { status: "ERROR", actual: "Unhandled test error", message: scrub(error.stack ?? error.message), evidence: `error=${info.name ?? "?"}; code=${info.code ?? "none"}` };
     }
+    const status = outcome.status ?? (outcome.pass ? "PASS" : "FAIL");
     const result = {
       testId,
       expected,
       actual: outcome.actual,
-      status: outcome.pass ? "PASS" : "FAIL",
+      status,
       timestamp,
       message: scrub(outcome.message),
-      evidence: scrub(outcome.evidence ?? "")
+      evidence: scrub(outcome.evidence ?? ""),
+      ...(outcome.error ? { errorName: outcome.error.name, errorCode: outcome.error.code, errorCodeName: outcome.error.codeName } : {})
     };
     results.push(result);
     await logSecurityEvent({ user: "security-test-runner", role: "lab-test", operation: testId, resource: "mongodb-security-lab", status: result.status, reason: result.message });
@@ -84,12 +126,12 @@ export async function runSecurityTests(configInput = "C4") {
 
   await test("SEC01", "Unauthenticated database read is rejected", async () => {
     const settings = connectionSettings(config, "none");
-    return expectDenied(settings, (client) => client.db("secure_hr_db").collection("employees").findOne({}));
+    return expectDenied(settings, (client) => client.db("secure_hr_db").collection("employees").findOne({}), EXPECTED.unauthenticated);
   });
 
   await test("SEC02", "Wrong username/password is rejected", async () => {
     const wrongUri = `mongodb://${encodeURIComponent(envRequired("MONGO_APP_USERNAME"))}:${encodeURIComponent("definitely-wrong-password")}@${app.host}:${app.port}/?directConnection=true&authSource=secure_hr_db&authMechanism=SCRAM-SHA-256&tls=true`;
-    return expectDenied({ ...app, uri: wrongUri }, (client) => client.db("secure_hr_db").collection("employees").findOne({}));
+    return expectDenied({ ...app, uri: wrongUri }, (client) => client.db("secure_hr_db").collection("employees").findOne({}), EXPECTED.badCredentials);
   });
 
   await test("SEC03", "Valid application credential authenticates", async () => {
@@ -102,15 +144,40 @@ export async function runSecurityTests(configInput = "C4") {
     return { pass: Boolean(document), actual: document ? "Allowed" : "No document returned", message: "Collection-level find privilege evaluated." };
   });
 
-  await test("SEC05", "hr_staff cannot read salaries", () => expectDenied(hrStaff, (client) => client.db("secure_hr_db").collection("salaries").findOne({})));
-  await test("SEC06", "auditor cannot insert employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").insertOne({ _id: new ObjectId(), employeeCode: "SEC06-NO-WRITE" })));
-  await test("SEC07", "auditor cannot update employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").updateOne({ _id: new ObjectId("ffffffffffffffffffffffff") }, { $set: { benchmarkTag: "SEC07" } })));
-  await test("SEC08", "auditor cannot delete employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").deleteOne({ _id: new ObjectId("ffffffffffffffffffffffff") })));
-  await test("SEC09", "application_user cannot drop secure_hr_db", () => expectDenied(app, (client) => client.db("secure_hr_db").dropDatabase()));
+  await test("SEC05", "hr_staff cannot read salaries", () => expectDenied(hrStaff, (client) => client.db("secure_hr_db").collection("salaries").findOne({}), EXPECTED.unauthorized));
+  await test("SEC06", "auditor cannot insert employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").insertOne({ _id: new ObjectId(), employeeCode: "SEC06-NO-WRITE" }), EXPECTED.unauthorized));
+  await test("SEC07", "auditor cannot update employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").updateOne({ _id: new ObjectId("ffffffffffffffffffffffff") }, { $set: { benchmarkTag: "SEC07" } }), EXPECTED.unauthorized));
+  await test("SEC08", "auditor cannot delete employees", () => expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").deleteOne({ _id: new ObjectId("ffffffffffffffffffffffff") }), EXPECTED.unauthorized));
+  await test("SEC09", "application_user cannot drop secure_hr_db", () => expectDenied(app, (client) => client.db("secure_hr_db").dropDatabase(), EXPECTED.unauthorized));
 
+  // SEC10: the expected failure is itself a network error, so it is accepted only if (1) a TLS client reaches
+  // the server just before and just after the attempt, (2) the server closed the plaintext connection
+  // (not refused / timed out), and (3) mongod logged SSLHandshakeFailed in the attempt window.
   await test("SEC10", "Plaintext connection is rejected by requireTLS", async () => {
+    const tlsPing = () => withClient(app, (client) => client.db("secure_hr_db").command({ ping: 1 })).then(() => true, () => false);
+    const before = await tlsPing();
+    const windowStart = new Date(Date.now() - 1000);
     const noTls = connectionSettings(config, "app", { disableTls: true, serverSelectionTimeoutMS: 3000 });
-    return expectDenied(noTls, (client) => client.db("secure_hr_db").collection("employees").findOne({}));
+    let info = null;
+    let succeeded = false;
+    try {
+      await withClient(noTls, (client) => client.db("secure_hr_db").collection("employees").findOne({}));
+      succeeded = true;
+    } catch (error) {
+      info = errorInfo(error);
+    }
+    const after = await tlsPing();
+    let serverLogged = false;
+    try {
+      const { stdout = "", stderr = "" } = await execFileAsync("docker", ["logs", "--since", windowStart.toISOString(), containerName(config)], { windowsHide: true, maxBuffer: 16 * 1024 * 1024 });
+      serverLogged = /SSLHandshakeFailed/.test(`${stdout}${stderr}`);
+    } catch {
+      serverLogged = false;
+    }
+    const evidence = `tlsPingBefore=${before}; tlsPingAfter=${after}; serverClosedConnection=${isServerClosedConnection(info)}; mongodLoggedSSLHandshakeFailed=${serverLogged}; error=${info?.name ?? "none"}`;
+    if (succeeded) return { status: "FAIL", actual: "Plaintext connection accepted", message: "Expected requireTLS to reject the plaintext connection.", evidence };
+    const pass = before && after && isServerClosedConnection(info) && serverLogged;
+    return { status: pass ? "PASS" : "ERROR", actual: pass ? "Rejected" : "Inconclusive", message: info?.message ?? "", evidence, error: info };
   });
 
   await test("SEC11", "TLS connection with trusted CA and hostname validation succeeds", async () => {
@@ -163,7 +230,7 @@ export async function runSecurityTests(configInput = "C4") {
     const hrManager = connectionSettings(config, "hr_manager");
     const sensitive = ["citizenId", "salary", "bankAccount"];
 
-    await test("SEC16", "hr_staff cannot read the base employees collection (field-level least privilege)", () => expectDenied(hrStaff, (client) => client.db("secure_hr_db").collection("employees").findOne({})));
+    await test("SEC16", "hr_staff cannot read the base employees collection (field-level least privilege)", () => expectDenied(hrStaff, (client) => client.db("secure_hr_db").collection("employees").findOne({}), EXPECTED.unauthorized));
 
     await test("SEC17", "employees_directory view never returns citizenId/salary/bankAccount", async () => {
       const documents = await withClient(hrStaff, (client) => client.db("secure_hr_db").collection("employees_directory").find({}).limit(200).toArray());
@@ -172,18 +239,19 @@ export async function runSecurityTests(configInput = "C4") {
     });
 
     await test("SEC18", "auditor reads the directory view but not the base collection", async () => {
-      const denied = await expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").findOne({}));
+      const denied = await expectDenied(auditor, (client) => client.db("secure_hr_db").collection("employees").findOne({}), EXPECTED.unauthorized);
       const viewDoc = await withClient(auditor, (client) => client.db("secure_hr_db").collection("employees_directory").findOne({}));
-      const pass = denied.pass && Boolean(viewDoc);
-      return { pass, actual: pass ? "Base denied; view allowed" : "Unexpected auditor privilege", message: denied.message };
+      if (denied.status === "ERROR") return { ...denied, evidence: `base collection: ${denied.evidence}` };
+      const pass = denied.status === "PASS" && Boolean(viewDoc);
+      return { status: pass ? "PASS" : "FAIL", actual: pass ? "Base denied; view allowed" : "Unexpected auditor privilege", message: denied.message, evidence: denied.evidence, error: denied.error };
     });
 
-    await test("SEC19", "Server-side JavaScript ($where) is rejected (javascriptEnabled=false)", () => expectDenied(app, (client) => client.db("secure_hr_db").collection("employees").find({ $where: "return true" }).limit(1).toArray()));
+    await test("SEC19", "Server-side JavaScript ($where) is rejected (javascriptEnabled=false)", () => expectDenied(app, (client) => client.db("secure_hr_db").collection("employees").find({ $where: "return true" }).limit(1).toArray(), EXPECTED.javascriptDisabled));
 
     await test("SEC20", "$jsonSchema rejects a plaintext salary/citizenId/bankAccount write", () => expectDenied(app, (client) => client.db("secure_hr_db").collection("employees").insertOne({
       employeeCode: "SEC20-PLAINTEXT", fullName: "SEC20", departmentId: "DEP001", email: "sec20@example.invalid",
       citizenId: "SYN-CID-SEC20", salary: 1, bankAccount: "SYN-BANK-SEC20", active: true, createdAt: new Date()
-    })));
+    }), EXPECTED.validation));
 
     await test("SEC21", "hr_manager holding the KMS key can decrypt salary (key vault find granted)", async () => withClient(hrManager, async (client) => {
       const document = await client.db("secure_hr_db").collection("employees").findOne({ _id: new ObjectId("000000000000000000000001") });
@@ -205,12 +273,21 @@ export async function runSecurityTests(configInput = "C4") {
     }));
   }
 
-  const summaryDir = hardened ? path.join(rootDir, "benchmark", "extension", "security") : path.join(rootDir, "benchmark", "summary");
-  const evidenceDir = hardened ? path.join(rootDir, "benchmark", "extension", "security", config) : path.join(rootDir, "benchmark", "evidence", config, "security");
-  const suffix = hardened ? `-${config}` : "";
+  // options.outputDir (E21 and later) keeps a run apart from the published result files.
+  const summaryDir = options.outputDir ?? (hardened ? path.join(rootDir, "benchmark", "extension", "security") : path.join(rootDir, "benchmark", "summary"));
+  const evidenceDir = options.outputDir ? path.join(options.outputDir, config) : (hardened ? path.join(rootDir, "benchmark", "extension", "security", config) : path.join(rootDir, "benchmark", "evidence", config, "security"));
+  const suffix = options.outputDir || hardened ? `-${config}` : "";
   await mkdir(summaryDir, { recursive: true });
   await mkdir(evidenceDir, { recursive: true });
-  await writeFile(path.join(summaryDir, `security-test-results${suffix}.json`), `${JSON.stringify({ generatedAt: new Date().toISOString(), config, results }, null, 2)}\n`, "utf8");
+  const counts = Object.fromEntries(["PASS", "FAIL", "ERROR"].map((status) => [status, results.filter((result) => result.status === status).length]));
+  await writeFile(path.join(summaryDir, `security-test-results${suffix}.json`), `${JSON.stringify({
+    generatedAt: new Date().toISOString(),
+    config,
+    classification: "PASS only for the expected refusal (lib/outcome-classifier.mjs); environment or unexpected errors are ERROR.",
+    preflight: preflightChecks,
+    counts,
+    results
+  }, null, 2)}\n`, "utf8");
   await writeFile(path.join(summaryDir, `security-test-results${suffix}.csv`), csv(results), "utf8");
   await writeFile(path.join(evidenceDir, "security-test-evidence.json"), `${JSON.stringify(results, null, 2)}\n`, "utf8");
   // Capture only the security-test window. A full log after a benchmark contains
@@ -223,13 +300,13 @@ export async function runSecurityTests(configInput = "C4") {
   );
   await writeFile(path.join(evidenceDir, "mongodb-system.log"), `${stdout}${stderr}`, "utf8");
 
-  const passed = results.filter((result) => result.status === "PASS").length;
-  console.log(`Security tests: ${passed}/${results.length} PASS.`);
+  console.log(`Security tests: ${counts.PASS}/${results.length} PASS, ${counts.FAIL} FAIL, ${counts.ERROR} ERROR.`);
   return results;
 }
 
 if (path.resolve(process.argv[1] ?? "") === fileURLToPath(import.meta.url)) {
-  runSecurityTests(process.argv[2] ?? "C4").catch((error) => {
+  const outArg = process.argv.find((value) => value.startsWith("--out="));
+  runSecurityTests(process.argv[2] ?? "C4", outArg ? { outputDir: path.resolve(outArg.slice(6)) } : {}).catch((error) => {
     console.error(error);
     process.exitCode = 1;
   });

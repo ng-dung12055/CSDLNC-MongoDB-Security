@@ -1,0 +1,4639 @@
+{
+  "experiment": "E22",
+  "generatedAt": "2026-12-19T08:03:14.275Z",
+  "versions": {
+    "driver": "7.5.0",
+    "mongodbClientEncryption": "7.2.2",
+    "libmongocrypt": "1.20.5"
+  },
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0"
+  },
+  "method": "ClientEncryption.decrypt (explicit) via hr_manager on C5; BinData subtype 6, 96 bytes, first byte 0..255; bytes 1..95 from each filler pattern (same as E16)",
+  "note": "Observed outcomes for this library version and these inputs only. PASSTHROUGH_IDENTICAL = returned Binary has subtype 6 and the input bytes.",
+  "scans": {
+    "deterministic": {
+      "counts": {
+        "ERROR": 256
+      },
+      "errorFirstBytes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "errorMessages": [
+        "unsupported FLE blob subtype: 0",
+        "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified.",
+        "unsupported FLE blob subtype: 3",
+        "FLE2InsertUpdatePayload_parse got invalid BSON",
+        "unsupported FLE blob subtype: 5",
+        "unsupported FLE blob subtype: 8",
+        "unsupported FLE blob subtype: 10",
+        "FLE2InsertUpdatePayloadV2_parse got invalid BSON",
+        "unsupported FLE blob subtype: 12",
+        "unsupported FLE blob subtype: 13",
+        "Invalid payload size 78, smaller than minimum length 113",
+        "Invalid payload size 77, smaller than minimum length 15857",
+        "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 351259301 < 2827181625 + 1008202",
+        "unsupported FLE blob subtype: 18",
+        "unsupported FLE blob subtype: 19",
+        "unsupported FLE blob subtype: 20",
+        "unsupported FLE blob subtype: 21",
+        "unsupported FLE blob subtype: 22",
+        "unsupported FLE blob subtype: 23",
+        "unsupported FLE blob subtype: 24",
+        "unsupported FLE blob subtype: 25",
+        "unsupported FLE blob subtype: 26",
+        "unsupported FLE blob subtype: 27",
+        "unsupported FLE blob subtype: 28",
+        "unsupported FLE blob subtype: 29",
+        "unsupported FLE blob subtype: 30",
+        "unsupported FLE blob subtype: 31",
+        "unsupported FLE blob subtype: 32",
+        "unsupported FLE blob subtype: 33",
+        "unsupported FLE blob subtype: 34",
+        "unsupported FLE blob subtype: 35",
+        "unsupported FLE blob subtype: 36",
+        "unsupported FLE blob subtype: 37",
+        "unsupported FLE blob subtype: 38",
+        "unsupported FLE blob subtype: 39",
+        "unsupported FLE blob subtype: 40",
+        "unsupported FLE blob subtype: 41",
+        "unsupported FLE blob subtype: 42",
+        "unsupported FLE blob subtype: 43",
+        "unsupported FLE blob subtype: 44",
+        "unsupported FLE blob subtype: 45",
+        "unsupported FLE blob subtype: 46",
+        "unsupported FLE blob subtype: 47",
+        "unsupported FLE blob subtype: 48",
+        "unsupported FLE blob subtype: 49",
+        "unsupported FLE blob subtype: 50",
+        "unsupported FLE blob subtype: 51",
+        "unsupported FLE blob subtype: 52",
+        "unsupported FLE blob subtype: 53",
+        "unsupported FLE blob subtype: 54",
+        "unsupported FLE blob subtype: 55",
+        "unsupported FLE blob subtype: 56",
+        "unsupported FLE blob subtype: 57",
+        "unsupported FLE blob subtype: 58",
+        "unsupported FLE blob subtype: 59",
+        "unsupported FLE blob subtype: 60",
+        "unsupported FLE blob subtype: 61",
+        "unsupported FLE blob subtype: 62",
+        "unsupported FLE blob subtype: 63",
+        "unsupported FLE blob subtype: 64",
+        "unsupported FLE blob subtype: 65",
+        "unsupported FLE blob subtype: 66",
+        "unsupported FLE blob subtype: 67",
+        "unsupported FLE blob subtype: 68",
+        "unsupported FLE blob subtype: 69",
+        "unsupported FLE blob subtype: 70",
+        "unsupported FLE blob subtype: 71",
+        "unsupported FLE blob subtype: 72",
+        "unsupported FLE blob subtype: 73",
+        "unsupported FLE blob subtype: 74",
+        "unsupported FLE blob subtype: 75",
+        "unsupported FLE blob subtype: 76",
+        "unsupported FLE blob subtype: 77",
+        "unsupported FLE blob subtype: 78",
+        "unsupported FLE blob subtype: 79",
+        "unsupported FLE blob subtype: 80",
+        "unsupported FLE blob subtype: 81",
+        "unsupported FLE blob subtype: 82",
+        "unsupported FLE blob subtype: 83",
+        "unsupported FLE blob subtype: 84",
+        "unsupported FLE blob subtype: 85",
+        "unsupported FLE blob subtype: 86",
+        "unsupported FLE blob subtype: 87",
+        "unsupported FLE blob subtype: 88",
+        "unsupported FLE blob subtype: 89",
+        "unsupported FLE blob subtype: 90",
+        "unsupported FLE blob subtype: 91",
+        "unsupported FLE blob subtype: 92",
+        "unsupported FLE blob subtype: 93",
+        "unsupported FLE blob subtype: 94",
+        "unsupported FLE blob subtype: 95",
+        "unsupported FLE blob subtype: 96",
+        "unsupported FLE blob subtype: 97",
+        "unsupported FLE blob subtype: 98",
+        "unsupported FLE blob subtype: 99",
+        "unsupported FLE blob subtype: 100",
+        "unsupported FLE blob subtype: 101",
+        "unsupported FLE blob subtype: 102",
+        "unsupported FLE blob subtype: 103",
+        "unsupported FLE blob subtype: 104",
+        "unsupported FLE blob subtype: 105",
+        "unsupported FLE blob subtype: 106",
+        "unsupported FLE blob subtype: 107",
+        "unsupported FLE blob subtype: 108",
+        "unsupported FLE blob subtype: 109",
+        "unsupported FLE blob subtype: 110",
+        "unsupported FLE blob subtype: 111",
+        "unsupported FLE blob subtype: 112",
+        "unsupported FLE blob subtype: 113",
+        "unsupported FLE blob subtype: 114",
+        "unsupported FLE blob subtype: 115",
+        "unsupported FLE blob subtype: 116",
+        "unsupported FLE blob subtype: 117",
+        "unsupported FLE blob subtype: 118",
+        "unsupported FLE blob subtype: 119",
+        "unsupported FLE blob subtype: 120",
+        "unsupported FLE blob subtype: 121",
+        "unsupported FLE blob subtype: 122",
+        "unsupported FLE blob subtype: 123",
+        "unsupported FLE blob subtype: 124",
+        "unsupported FLE blob subtype: 125",
+        "unsupported FLE blob subtype: 126",
+        "unsupported FLE blob subtype: 127",
+        "unsupported FLE blob subtype: 128",
+        "unsupported FLE blob subtype: 129",
+        "unsupported FLE blob subtype: 130",
+        "unsupported FLE blob subtype: 131",
+        "unsupported FLE blob subtype: 132",
+        "unsupported FLE blob subtype: 133",
+        "unsupported FLE blob subtype: 134",
+        "unsupported FLE blob subtype: 135",
+        "unsupported FLE blob subtype: 136",
+        "unsupported FLE blob subtype: 137",
+        "unsupported FLE blob subtype: 138",
+        "unsupported FLE blob subtype: 139",
+        "unsupported FLE blob subtype: 140",
+        "unsupported FLE blob subtype: 141",
+        "unsupported FLE blob subtype: 142",
+        "unsupported FLE blob subtype: 143",
+        "unsupported FLE blob subtype: 144",
+        "unsupported FLE blob subtype: 145",
+        "unsupported FLE blob subtype: 146",
+        "unsupported FLE blob subtype: 147",
+        "unsupported FLE blob subtype: 148",
+        "unsupported FLE blob subtype: 149",
+        "unsupported FLE blob subtype: 150",
+        "unsupported FLE blob subtype: 151",
+        "unsupported FLE blob subtype: 152",
+        "unsupported FLE blob subtype: 153",
+        "unsupported FLE blob subtype: 154",
+        "unsupported FLE blob subtype: 155",
+        "unsupported FLE blob subtype: 156",
+        "unsupported FLE blob subtype: 157",
+        "unsupported FLE blob subtype: 158",
+        "unsupported FLE blob subtype: 159",
+        "unsupported FLE blob subtype: 160",
+        "unsupported FLE blob subtype: 161",
+        "unsupported FLE blob subtype: 162",
+        "unsupported FLE blob subtype: 163",
+        "unsupported FLE blob subtype: 164",
+        "unsupported FLE blob subtype: 165",
+        "unsupported FLE blob subtype: 166",
+        "unsupported FLE blob subtype: 167",
+        "unsupported FLE blob subtype: 168",
+        "unsupported FLE blob subtype: 169",
+        "unsupported FLE blob subtype: 170",
+        "unsupported FLE blob subtype: 171",
+        "unsupported FLE blob subtype: 172",
+        "unsupported FLE blob subtype: 173",
+        "unsupported FLE blob subtype: 174",
+        "unsupported FLE blob subtype: 175",
+        "unsupported FLE blob subtype: 176",
+        "unsupported FLE blob subtype: 177",
+        "unsupported FLE blob subtype: 178",
+        "unsupported FLE blob subtype: 179",
+        "unsupported FLE blob subtype: 180",
+        "unsupported FLE blob subtype: 181",
+        "unsupported FLE blob subtype: 182",
+        "unsupported FLE blob subtype: 183",
+        "unsupported FLE blob subtype: 184",
+        "unsupported FLE blob subtype: 185",
+        "unsupported FLE blob subtype: 186",
+        "unsupported FLE blob subtype: 187",
+        "unsupported FLE blob subtype: 188",
+        "unsupported FLE blob subtype: 189",
+        "unsupported FLE blob subtype: 190",
+        "unsupported FLE blob subtype: 191",
+        "unsupported FLE blob subtype: 192",
+        "unsupported FLE blob subtype: 193",
+        "unsupported FLE blob subtype: 194",
+        "unsupported FLE blob subtype: 195",
+        "unsupported FLE blob subtype: 196",
+        "unsupported FLE blob subtype: 197",
+        "unsupported FLE blob subtype: 198",
+        "unsupported FLE blob subtype: 199",
+        "unsupported FLE blob subtype: 200",
+        "unsupported FLE blob subtype: 201",
+        "unsupported FLE blob subtype: 202",
+        "unsupported FLE blob subtype: 203",
+        "unsupported FLE blob subtype: 204",
+        "unsupported FLE blob subtype: 205",
+        "unsupported FLE blob subtype: 206",
+        "unsupported FLE blob subtype: 207",
+        "unsupported FLE blob subtype: 208",
+        "unsupported FLE blob subtype: 209",
+        "unsupported FLE blob subtype: 210",
+        "unsupported FLE blob subtype: 211",
+        "unsupported FLE blob subtype: 212",
+        "unsupported FLE blob subtype: 213",
+        "unsupported FLE blob subtype: 214",
+        "unsupported FLE blob subtype: 215",
+        "unsupported FLE blob subtype: 216",
+        "unsupported FLE blob subtype: 217",
+        "unsupported FLE blob subtype: 218",
+        "unsupported FLE blob subtype: 219",
+        "unsupported FLE blob subtype: 220",
+        "unsupported FLE blob subtype: 221",
+        "unsupported FLE blob subtype: 222",
+        "unsupported FLE blob subtype: 223",
+        "unsupported FLE blob subtype: 224",
+        "unsupported FLE blob subtype: 225",
+        "unsupported FLE blob subtype: 226",
+        "unsupported FLE blob subtype: 227",
+        "unsupported FLE blob subtype: 228",
+        "unsupported FLE blob subtype: 229",
+        "unsupported FLE blob subtype: 230",
+        "unsupported FLE blob subtype: 231",
+        "unsupported FLE blob subtype: 232",
+        "unsupported FLE blob subtype: 233",
+        "unsupported FLE blob subtype: 234",
+        "unsupported FLE blob subtype: 235",
+        "unsupported FLE blob subtype: 236",
+        "unsupported FLE blob subtype: 237",
+        "unsupported FLE blob subtype: 238",
+        "unsupported FLE blob subtype: 239",
+        "unsupported FLE blob subtype: 240",
+        "unsupported FLE blob subtype: 241",
+        "unsupported FLE blob subtype: 242",
+        "unsupported FLE blob subtype: 243",
+        "unsupported FLE blob subtype: 244",
+        "unsupported FLE blob subtype: 245",
+        "unsupported FLE blob subtype: 246",
+        "unsupported FLE blob subtype: 247",
+        "unsupported FLE blob subtype: 248",
+        "unsupported FLE blob subtype: 249",
+        "unsupported FLE blob subtype: 250",
+        "unsupported FLE blob subtype: 251",
+        "unsupported FLE blob subtype: 252",
+        "unsupported FLE blob subtype: 253",
+        "unsupported FLE blob subtype: 254",
+        "unsupported FLE blob subtype: 255"
+      ],
+      "rows": [
+        {
+          "firstByte": 0,
+          "outcome": "ERROR",
+          "inputSha256": "22b44a0797717e0586fb8d954151bfdfbe8db984b491765cd1decca7a1a284f9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 0"
+        },
+        {
+          "firstByte": 1,
+          "outcome": "ERROR",
+          "inputSha256": "b3c6874dacc440978fd4d677e98f9608284f9c5886a2238a4a1704fc364c9723",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 2,
+          "outcome": "ERROR",
+          "inputSha256": "5c129bcf67892accbafb8a5e8f0f56e5261bf5a30d9abba07b3e5bf7567272eb",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 3,
+          "outcome": "ERROR",
+          "inputSha256": "d20c460c34a30138ee724fbdc104a80b044f32924de20bd42ad66234acd79565",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 3"
+        },
+        {
+          "firstByte": 4,
+          "outcome": "ERROR",
+          "inputSha256": "78690dc8d768bc03eb2852b58bec2ff7b7305ffbde7b684e5b9f1bd51191ea1f",
+          "outputSha256": null,
+          "detail": "FLE2InsertUpdatePayload_parse got invalid BSON"
+        },
+        {
+          "firstByte": 5,
+          "outcome": "ERROR",
+          "inputSha256": "5085db32cb4a9dcbef4464d7cf97bb5ef1a11af21d61b2a36a4db34ad1a9e77f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 5"
+        },
+        {
+          "firstByte": 6,
+          "outcome": "ERROR",
+          "inputSha256": "cedf859b9a2203943434b5ffcd97bfa4d08b4e6aef62e44266d9835da7c738f2",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 7,
+          "outcome": "ERROR",
+          "inputSha256": "bb2208cdb55a78ea82ad6a64053c655e7a1032de570701c3dc820fa379f2ad13",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 8,
+          "outcome": "ERROR",
+          "inputSha256": "a972790891c87df303fbf564f1404c5aeaaef4b4d0e671c09884550006aefa8e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 8"
+        },
+        {
+          "firstByte": 9,
+          "outcome": "ERROR",
+          "inputSha256": "9aa9f57e186bb255349d679b9ebd2279cd676b7c9b8db130f89bb3219588eed6",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 10,
+          "outcome": "ERROR",
+          "inputSha256": "de6414e58624fa33895ab5079afa7d97e6a4659d3dd247f4fdca38d16756b9f3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 10"
+        },
+        {
+          "firstByte": 11,
+          "outcome": "ERROR",
+          "inputSha256": "88e785f8ea2039c6d181b4f501ac3f4458b904dea280fe66f2d590d7c098db25",
+          "outputSha256": null,
+          "detail": "FLE2InsertUpdatePayloadV2_parse got invalid BSON"
+        },
+        {
+          "firstByte": 12,
+          "outcome": "ERROR",
+          "inputSha256": "fc220bc8b722545a1f62406c16a81d56de466d7b0ff448fd0ab231f48be6e9bd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 12"
+        },
+        {
+          "firstByte": 13,
+          "outcome": "ERROR",
+          "inputSha256": "8c74ae3e6e00db4189a3a5e38b3b4bf9ec8990e50dbb6f850f155a156ddaa0a0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 13"
+        },
+        {
+          "firstByte": 14,
+          "outcome": "ERROR",
+          "inputSha256": "2b6e4495d180dc4512347ce01914c42baa88d927fa5b74b1447da328a380b584",
+          "outputSha256": null,
+          "detail": "Invalid payload size 78, smaller than minimum length 113"
+        },
+        {
+          "firstByte": 15,
+          "outcome": "ERROR",
+          "inputSha256": "a8fcd48f772f1f080d0d498c1d885eda40e46915c59dc21a7c6d0f3cb35d46ef",
+          "outputSha256": null,
+          "detail": "Invalid payload size 77, smaller than minimum length 15857"
+        },
+        {
+          "firstByte": 16,
+          "outcome": "ERROR",
+          "inputSha256": "2b559e598f916421ae5fdaae862ff12fcf56df28bd8b6ec13784c3cd08720d9b",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 17,
+          "outcome": "ERROR",
+          "inputSha256": "c4acb01b89550f48da1945e1922bfe2ec5efc8b44e1d2439d6f013ce8ea6a4dc",
+          "outputSha256": null,
+          "detail": "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 351259301 < 2827181625 + 1008202"
+        },
+        {
+          "firstByte": 18,
+          "outcome": "ERROR",
+          "inputSha256": "4dca51d69053fe0b34e35addbda74f8ca5caac2eef5a65bb1f60cc19211d4ffc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 18"
+        },
+        {
+          "firstByte": 19,
+          "outcome": "ERROR",
+          "inputSha256": "76d11c7b3307a66f17ab54d987df17e0c3ba47da80386a6ec5e3e5692d9b16c9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 19"
+        },
+        {
+          "firstByte": 20,
+          "outcome": "ERROR",
+          "inputSha256": "aa38c8a1de1ce5ba0604b341a358b8e10ff5c6e6fc31475cf364818eb18c130e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 20"
+        },
+        {
+          "firstByte": 21,
+          "outcome": "ERROR",
+          "inputSha256": "da5892a2b3ef14323878079fc4a7e8a04302867df82a6e5ecdaa8c65735705cb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 21"
+        },
+        {
+          "firstByte": 22,
+          "outcome": "ERROR",
+          "inputSha256": "3d9bd07372e5ccdb9b969d278cf8607658ca52db4184a1455cd7b310fc11e6b9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 22"
+        },
+        {
+          "firstByte": 23,
+          "outcome": "ERROR",
+          "inputSha256": "6ec53d02427fa34c8c926e29b16ba242f322b80756028395d261ea9d85a766ea",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 23"
+        },
+        {
+          "firstByte": 24,
+          "outcome": "ERROR",
+          "inputSha256": "5ab231c8d2938b66e6637d6d741f856b175f586f4e43350327fcb980e016ce03",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 24"
+        },
+        {
+          "firstByte": 25,
+          "outcome": "ERROR",
+          "inputSha256": "ccbb1969aa9fe2a6493752582fa283bf2bd933dcae6d8279819822de5f8dc799",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 25"
+        },
+        {
+          "firstByte": 26,
+          "outcome": "ERROR",
+          "inputSha256": "b06cd147aa15a9179955622238cb1a01b13d566ea86794d26a575862f66eac95",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 26"
+        },
+        {
+          "firstByte": 27,
+          "outcome": "ERROR",
+          "inputSha256": "4842b2b8f92c6f3ab84f1f508b44c03e400c1a8ea75834a7a76854b28af7f466",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 27"
+        },
+        {
+          "firstByte": 28,
+          "outcome": "ERROR",
+          "inputSha256": "ce444652dd9786da19fe458e8d12a9af8da5a80f13fc24cfd48dead99e0d7277",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 28"
+        },
+        {
+          "firstByte": 29,
+          "outcome": "ERROR",
+          "inputSha256": "0a17d1838e612e858ee5b2f55918f259fc96e007f91728013becd11fdae9de07",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 29"
+        },
+        {
+          "firstByte": 30,
+          "outcome": "ERROR",
+          "inputSha256": "540f4e581ead91a56230fb14948594632dc90b0c3dcabf666971bcf780ecac65",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 30"
+        },
+        {
+          "firstByte": 31,
+          "outcome": "ERROR",
+          "inputSha256": "a937b3e039a7e9d4652305ea4e236f554fe578331fe5475b2717f43b8136681a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 31"
+        },
+        {
+          "firstByte": 32,
+          "outcome": "ERROR",
+          "inputSha256": "1e42468008f09be93a6f425f2186b9c0c0bebd290eaf219159e1cf6ec3e5b0e0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 32"
+        },
+        {
+          "firstByte": 33,
+          "outcome": "ERROR",
+          "inputSha256": "ff6af9d3ae29dc8aff6b5e7621db139cdcb5c2da042e7c5c58583d199437bece",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 33"
+        },
+        {
+          "firstByte": 34,
+          "outcome": "ERROR",
+          "inputSha256": "e69353a9ec3f4955c459cdc172668cf3d9e9f84c50585ea9a5330d78873c5665",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 34"
+        },
+        {
+          "firstByte": 35,
+          "outcome": "ERROR",
+          "inputSha256": "bf640e66e56d84294f8a65e16936f56f1e8649088fa9537775ca0281f67217d3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 35"
+        },
+        {
+          "firstByte": 36,
+          "outcome": "ERROR",
+          "inputSha256": "0ca4e56fd102767430bf997a86bc1fbb05aa2552d09fcba511ff83fd6f3d4733",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 36"
+        },
+        {
+          "firstByte": 37,
+          "outcome": "ERROR",
+          "inputSha256": "9fd4cedad79c524f72ff5f8d9409a4864d4843002bd5fbc5bd7aa471a9baa2d7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 37"
+        },
+        {
+          "firstByte": 38,
+          "outcome": "ERROR",
+          "inputSha256": "a132d34c6516840e9a53c617da1c95be6d62322371e9958aac73274c8fffd122",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 38"
+        },
+        {
+          "firstByte": 39,
+          "outcome": "ERROR",
+          "inputSha256": "a75194c7edf4d5edc1b99325d4220f521e9e29b9ac8c43ac9b81a57a84ee272c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 39"
+        },
+        {
+          "firstByte": 40,
+          "outcome": "ERROR",
+          "inputSha256": "9e948d5f3cacf4238061ecbd6b2c9d2b3ee8f3dbf55f791e5f9feabe741c5b12",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 40"
+        },
+        {
+          "firstByte": 41,
+          "outcome": "ERROR",
+          "inputSha256": "15ae6cf448f484fc8996c32fef1d613feab888ffc34e9ff49af1c15191cc64e2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 41"
+        },
+        {
+          "firstByte": 42,
+          "outcome": "ERROR",
+          "inputSha256": "c950e398532fb621024c335c4e44bb41909207243beb17273a33298d7928524c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 42"
+        },
+        {
+          "firstByte": 43,
+          "outcome": "ERROR",
+          "inputSha256": "194878975aa0a7e5ba95de38b455ec52fb9961e11a461c72ac77af7e0675c700",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 43"
+        },
+        {
+          "firstByte": 44,
+          "outcome": "ERROR",
+          "inputSha256": "a7ffb41d5aac2679d8119f5ac0e9843ebd0ce54c136afa2762d78c7eb058eb46",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 44"
+        },
+        {
+          "firstByte": 45,
+          "outcome": "ERROR",
+          "inputSha256": "90a1db0e7a4fa7a1fc8d2d30cf80f15a35326222e8dc6ee3807b463f7338876c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 45"
+        },
+        {
+          "firstByte": 46,
+          "outcome": "ERROR",
+          "inputSha256": "720b5918b0db66855a344781feb1c2c31b2f170492d19af8d8b218bff154df3a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 46"
+        },
+        {
+          "firstByte": 47,
+          "outcome": "ERROR",
+          "inputSha256": "a790033fb1cbbda881ab2e7b7181972380fd4796e051b21fe685ae619a065efd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 47"
+        },
+        {
+          "firstByte": 48,
+          "outcome": "ERROR",
+          "inputSha256": "9b84fd5aa8c6db9aa0c4ed7e8aeffb11c420f8f62cfc01a9cd4a4d77855784ff",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 48"
+        },
+        {
+          "firstByte": 49,
+          "outcome": "ERROR",
+          "inputSha256": "af7a5eea2cca94467a1d88ce5c3b5382b0414f472a4784186eafac17210469ee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 49"
+        },
+        {
+          "firstByte": 50,
+          "outcome": "ERROR",
+          "inputSha256": "e397bbe84e171c4113655b74d128bb498fdfc5a674b782da23bd89ba69a84f75",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 50"
+        },
+        {
+          "firstByte": 51,
+          "outcome": "ERROR",
+          "inputSha256": "6a0ea5a9a8fa2c88cb32e7d99668bbdb1bc2c6a94f5ea20bcbc5f85721478d32",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 51"
+        },
+        {
+          "firstByte": 52,
+          "outcome": "ERROR",
+          "inputSha256": "14caa9b063b7960ae0a9fad4a3c26cfa87ab0f444c2a1d7035e757eb1f537b29",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 52"
+        },
+        {
+          "firstByte": 53,
+          "outcome": "ERROR",
+          "inputSha256": "4de3659ad4a7dadc22ee7f18c71644311482cdbe76fe7c901bb3e63709645ffe",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 53"
+        },
+        {
+          "firstByte": 54,
+          "outcome": "ERROR",
+          "inputSha256": "7276060d547ca71f9a1c9377b3e868e9b3c1532adb234f76486c054817179ecc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 54"
+        },
+        {
+          "firstByte": 55,
+          "outcome": "ERROR",
+          "inputSha256": "39bc5e160dc60b728add038134d21a89ca084b4a6942a1851384c65af9c2795e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 55"
+        },
+        {
+          "firstByte": 56,
+          "outcome": "ERROR",
+          "inputSha256": "d3ffb24fe7b9328cd0506ab608a23ddf86c7c6f092b9fd0c43180447f0b4448a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 56"
+        },
+        {
+          "firstByte": 57,
+          "outcome": "ERROR",
+          "inputSha256": "b93ee019507441e93eeac049225fd03f9d088196408dae6eb8235d545403e000",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 57"
+        },
+        {
+          "firstByte": 58,
+          "outcome": "ERROR",
+          "inputSha256": "e443cabffeec86b9fde3286835b56fb5e5c2fafe65bd5f9bf2043cfdec3c779b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 58"
+        },
+        {
+          "firstByte": 59,
+          "outcome": "ERROR",
+          "inputSha256": "34ce716013c09a9919362e1bcdfca16b87c1315786fd4442f75d27fb006c1cc1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 59"
+        },
+        {
+          "firstByte": 60,
+          "outcome": "ERROR",
+          "inputSha256": "e7648dec2806a3214f83435da09c6e0c7fd2841bc4026806f984f145be6f714c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 60"
+        },
+        {
+          "firstByte": 61,
+          "outcome": "ERROR",
+          "inputSha256": "854f9218172b7db5b89c7bda79ad1e6b5891a9ff5b9a4ce4265c41d890ba5eb5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 61"
+        },
+        {
+          "firstByte": 62,
+          "outcome": "ERROR",
+          "inputSha256": "468706c13b0b546cbdcf435c0a9a833238da400866648b1d9c321d4901a40e38",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 62"
+        },
+        {
+          "firstByte": 63,
+          "outcome": "ERROR",
+          "inputSha256": "66fb43e027f176ba02da88f263fab2e23d72392af843b647771ee59236e9a542",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 63"
+        },
+        {
+          "firstByte": 64,
+          "outcome": "ERROR",
+          "inputSha256": "6227a5d741297135c73f208db1fc20ac8ab8e4e5127353297a1b12767aec395c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 64"
+        },
+        {
+          "firstByte": 65,
+          "outcome": "ERROR",
+          "inputSha256": "5f4f1217ee60be41ab77b283837bd02b1c6489dcf53f6cc8347068283d446cce",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 65"
+        },
+        {
+          "firstByte": 66,
+          "outcome": "ERROR",
+          "inputSha256": "cf0841b138b6d8b68f66e05158cc0a30eb484108bd7d02ac996b06db6e991c97",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 66"
+        },
+        {
+          "firstByte": 67,
+          "outcome": "ERROR",
+          "inputSha256": "bdb8d17060006678049a9061ec92edd98d17890ba8684a4d6432eed0f9eb016f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 67"
+        },
+        {
+          "firstByte": 68,
+          "outcome": "ERROR",
+          "inputSha256": "f15a268479e40960a0c7eac1e11a49d8ca0fbe537fd3c6171d16e02975d35030",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 68"
+        },
+        {
+          "firstByte": 69,
+          "outcome": "ERROR",
+          "inputSha256": "dba97e296c34e7fbc88ff25c7e0d42cfbbfa02ba3ce8603c39508d191380d026",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 69"
+        },
+        {
+          "firstByte": 70,
+          "outcome": "ERROR",
+          "inputSha256": "7ec3f17145348804009194225f0c3ed3cfb4eb4616dc16a07471507157baa761",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 70"
+        },
+        {
+          "firstByte": 71,
+          "outcome": "ERROR",
+          "inputSha256": "a086421513fdfee3919c6a39d46d20799fdc9eec1a5886dc8635c23ff0d938d6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 71"
+        },
+        {
+          "firstByte": 72,
+          "outcome": "ERROR",
+          "inputSha256": "d30eaf216bd3eb68ff5dcc37b1e88bf19a119451aefa95adc8ed2a9054784ee1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 72"
+        },
+        {
+          "firstByte": 73,
+          "outcome": "ERROR",
+          "inputSha256": "92d553e159dede686e73b9f52a22352d6e4f50944f40a295b225fdc9a820ff2c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 73"
+        },
+        {
+          "firstByte": 74,
+          "outcome": "ERROR",
+          "inputSha256": "133f407a104a5cdeda79ad5e86255a0ab48fc603b31f171f63c079edd42d9bca",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 74"
+        },
+        {
+          "firstByte": 75,
+          "outcome": "ERROR",
+          "inputSha256": "423f90e8156dce72490af14ea1c5fbb1db1d3a49630330c85026fd8ab84fcda7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 75"
+        },
+        {
+          "firstByte": 76,
+          "outcome": "ERROR",
+          "inputSha256": "0adf5dacbff73c6d80bae6f684f2c65dbc4c6ccd84e179159bcaa563aefcb6f5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 76"
+        },
+        {
+          "firstByte": 77,
+          "outcome": "ERROR",
+          "inputSha256": "e02cba19e40227eced11587ce197e94f1e555f67a7e6c856f998431aa5dd14fb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 77"
+        },
+        {
+          "firstByte": 78,
+          "outcome": "ERROR",
+          "inputSha256": "91330c9682d561361283693c603d98929de100407e0339833c23793f77c9b010",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 78"
+        },
+        {
+          "firstByte": 79,
+          "outcome": "ERROR",
+          "inputSha256": "f227c1dcecab2c9840865f7463207dfbab25b0ae52339b85c8b85fff2cb59a40",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 79"
+        },
+        {
+          "firstByte": 80,
+          "outcome": "ERROR",
+          "inputSha256": "4b742df0d0d1d3d82f457a8cae4141b0cdca061834d894afcafb129c7f17734e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 80"
+        },
+        {
+          "firstByte": 81,
+          "outcome": "ERROR",
+          "inputSha256": "1ef0e78755625c911acc51d3d8d9c151de113bbcc09a9a3ec003a666b3310db8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 81"
+        },
+        {
+          "firstByte": 82,
+          "outcome": "ERROR",
+          "inputSha256": "c140eef75ffe85921ad22b00a008599dfa8f0f531640cdc3314e4fe7fec097b1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 82"
+        },
+        {
+          "firstByte": 83,
+          "outcome": "ERROR",
+          "inputSha256": "73c377cc510a9c1c157c2947e4d8ffff01eee7923b460b2b6a02acaa198d8cea",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 83"
+        },
+        {
+          "firstByte": 84,
+          "outcome": "ERROR",
+          "inputSha256": "c46871f65678e2ca84a8b54eb3e858c24035c9265e977ab9ffb30633052f8b4c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 84"
+        },
+        {
+          "firstByte": 85,
+          "outcome": "ERROR",
+          "inputSha256": "9d36834c67addd8d14ce1a52fa9951778fb2878d59130e8dc100d05b99406e9b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 85"
+        },
+        {
+          "firstByte": 86,
+          "outcome": "ERROR",
+          "inputSha256": "30edfc60fc892e13087a8b82d339c9d533ec2373151185d5d5a8bdbaad877171",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 86"
+        },
+        {
+          "firstByte": 87,
+          "outcome": "ERROR",
+          "inputSha256": "8db277c4344e73c188251f5210851ef1a5b13563e2e4ff5727965c364fd0507c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 87"
+        },
+        {
+          "firstByte": 88,
+          "outcome": "ERROR",
+          "inputSha256": "855417a6467f176bb9040d0af35623fb248b52ce283669b2d2cf696518cdfda7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 88"
+        },
+        {
+          "firstByte": 89,
+          "outcome": "ERROR",
+          "inputSha256": "4bb38274b4505314781345f2f94d9683b73938f3b6815d58fc097b5493383e54",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 89"
+        },
+        {
+          "firstByte": 90,
+          "outcome": "ERROR",
+          "inputSha256": "2f9d1bff824d7e25f5b21b1add5d0b29853831c7cc7edcba4d5e30b22ef60b8f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 90"
+        },
+        {
+          "firstByte": 91,
+          "outcome": "ERROR",
+          "inputSha256": "bb3fd74da37216a039cd7d790335621a0d581e1591365b6e28b1b958a6d53e04",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 91"
+        },
+        {
+          "firstByte": 92,
+          "outcome": "ERROR",
+          "inputSha256": "5b38fdfa34b3c9254e95dd7ec06c73b81142c6938dcb577a3ee03b7ae40211a3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 92"
+        },
+        {
+          "firstByte": 93,
+          "outcome": "ERROR",
+          "inputSha256": "1cd44d55febc5b9f25029de5920755206bc10b6657d65ee2001a669aef0c8d7e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 93"
+        },
+        {
+          "firstByte": 94,
+          "outcome": "ERROR",
+          "inputSha256": "cefe4f9b7e87bae3bec17b27c646396e33f4c9ce89bed3ca404bad134da91afd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 94"
+        },
+        {
+          "firstByte": 95,
+          "outcome": "ERROR",
+          "inputSha256": "4c2763fbaf4f4b0d31788a5bc5d7a57dc824ca085a14d0f0b6e3a8cc7032bef4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 95"
+        },
+        {
+          "firstByte": 96,
+          "outcome": "ERROR",
+          "inputSha256": "219c81fbba28c848d7e3808ca2b70eddf67878d5ce6fab3ac100ac676c5d2fa7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 96"
+        },
+        {
+          "firstByte": 97,
+          "outcome": "ERROR",
+          "inputSha256": "88f0a008354956964aa3c7f331b96b9e45083505962d2c0fcf39866a2cfc736c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 97"
+        },
+        {
+          "firstByte": 98,
+          "outcome": "ERROR",
+          "inputSha256": "bf83d0bb80e42a93db8c7f0c2ebdef6e479efddf1134c48299861d1be23abfae",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 98"
+        },
+        {
+          "firstByte": 99,
+          "outcome": "ERROR",
+          "inputSha256": "971cff1eb03733a650c7dc08c143f95f1b6ebf7fff5e9d855fb616eeb87b9c2d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 99"
+        },
+        {
+          "firstByte": 100,
+          "outcome": "ERROR",
+          "inputSha256": "1e8c957d4cbf026d8a072111c49ca15811f87c0e679637433825049e2a42d363",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 100"
+        },
+        {
+          "firstByte": 101,
+          "outcome": "ERROR",
+          "inputSha256": "e2e1d789c6e9d8f2589a24434c55f82717f585962d0f3ea839ed38b45de84a40",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 101"
+        },
+        {
+          "firstByte": 102,
+          "outcome": "ERROR",
+          "inputSha256": "7da228b0bba986b3ba6152be3d8017c7054e563768af22f6a52a0ed5f929532f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 102"
+        },
+        {
+          "firstByte": 103,
+          "outcome": "ERROR",
+          "inputSha256": "6d37f83f06bc607e56a571bf32defa8f9d8dc3fcfbcd2a2d4468b5fea189425f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 103"
+        },
+        {
+          "firstByte": 104,
+          "outcome": "ERROR",
+          "inputSha256": "9afd70a7d26e6d6134f91d1ca54c5ca8e4228512d82a9e5301360ae279d7b7de",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 104"
+        },
+        {
+          "firstByte": 105,
+          "outcome": "ERROR",
+          "inputSha256": "01a44260cff8a22d9628ab940e3392bc8f78c4b674f5d816307798f7dbb91fe2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 105"
+        },
+        {
+          "firstByte": 106,
+          "outcome": "ERROR",
+          "inputSha256": "d885c6991da06b18fe1b3aa05997b3b0458a1c1abd3c74ab07beb6e1e8b7cc6f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 106"
+        },
+        {
+          "firstByte": 107,
+          "outcome": "ERROR",
+          "inputSha256": "a97f283cdecf4673bcde951e124ee1a1c604abf9f98eeaca55d81a556432a14a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 107"
+        },
+        {
+          "firstByte": 108,
+          "outcome": "ERROR",
+          "inputSha256": "141a41ed654ce0633d3e4b53e5d66b658b4ea38ce4ad6bec3f6d809d5eb30a55",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 108"
+        },
+        {
+          "firstByte": 109,
+          "outcome": "ERROR",
+          "inputSha256": "4cc9f769ea1a9e93d5636c6e0d1149d52269ac622cd8a00ead936bdbbf6a8383",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 109"
+        },
+        {
+          "firstByte": 110,
+          "outcome": "ERROR",
+          "inputSha256": "146094fdc3d92a00fc9b6e9a626c011e670437daf089490332d79666a1833876",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 110"
+        },
+        {
+          "firstByte": 111,
+          "outcome": "ERROR",
+          "inputSha256": "9c4479508f55d40d40b0f9d5805fac9854740afc76e9a126c1043687ff5b0f8a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 111"
+        },
+        {
+          "firstByte": 112,
+          "outcome": "ERROR",
+          "inputSha256": "fb485cef2aae3bf506e6e11e49590f4229d7c01b38e543b1430b5c0617898ac2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 112"
+        },
+        {
+          "firstByte": 113,
+          "outcome": "ERROR",
+          "inputSha256": "05562e9260557879a232abdea6e4e59b781b63392be0f639d7c3cae38b7db15c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 113"
+        },
+        {
+          "firstByte": 114,
+          "outcome": "ERROR",
+          "inputSha256": "4d37d15caaec195cfa106a8a308ff021dfa7b4870f81ab35aea2094c3357c22e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 114"
+        },
+        {
+          "firstByte": 115,
+          "outcome": "ERROR",
+          "inputSha256": "f87e752e76d32eeedb9e4c6b7df2d980b66c7ee8c98ab76fc5210e9ed8f78924",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 115"
+        },
+        {
+          "firstByte": 116,
+          "outcome": "ERROR",
+          "inputSha256": "c0d0ad37b650bbfd9a875882abf8a0ba20a37271610b85fc515eddfaf6369f2c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 116"
+        },
+        {
+          "firstByte": 117,
+          "outcome": "ERROR",
+          "inputSha256": "8f62430a0e4a54b68d048d25a9d0274dee3cdbe221857c10652619cc58e195e8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 117"
+        },
+        {
+          "firstByte": 118,
+          "outcome": "ERROR",
+          "inputSha256": "17d9b7f7499a04f42244b6f0b717a8b623500948164ff57a575d7c6e608349c7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 118"
+        },
+        {
+          "firstByte": 119,
+          "outcome": "ERROR",
+          "inputSha256": "7fb9353a5855e7c68c7d84ab65c8c119c14cae37fd38c28d7d2fbb98e6125ee4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 119"
+        },
+        {
+          "firstByte": 120,
+          "outcome": "ERROR",
+          "inputSha256": "43bfaef09fb3397107c15e59cb8060c3c7d6c0895144f3fb77929671b582e072",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 120"
+        },
+        {
+          "firstByte": 121,
+          "outcome": "ERROR",
+          "inputSha256": "be85ef1cacdc3ef6712392e8a073de2d0b575f217a992dc5a5b1687244d4ce29",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 121"
+        },
+        {
+          "firstByte": 122,
+          "outcome": "ERROR",
+          "inputSha256": "10d00e3a50b2c055e6148ad886e410750468eb57d6927675e943177954cd8a17",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 122"
+        },
+        {
+          "firstByte": 123,
+          "outcome": "ERROR",
+          "inputSha256": "89c4c0663fc2d39059f7bd4f2595f7de9cb7bb348e13a2ec423fb84c9b3c12f3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 123"
+        },
+        {
+          "firstByte": 124,
+          "outcome": "ERROR",
+          "inputSha256": "4a81e95bafd5c2fa2844a39bbf9805ce9d6d0e9d04bd80194bdc1ea64ae3aa56",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 124"
+        },
+        {
+          "firstByte": 125,
+          "outcome": "ERROR",
+          "inputSha256": "017601df88f7ed258db977fb72be5ee1d5e18141da84d1e3061a9fe8606fa820",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 125"
+        },
+        {
+          "firstByte": 126,
+          "outcome": "ERROR",
+          "inputSha256": "ae47922d9cef2ffd304774990ccf03813373229d97927b5af1149b7587c39137",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 126"
+        },
+        {
+          "firstByte": 127,
+          "outcome": "ERROR",
+          "inputSha256": "71459cb8fd5eabc380d2b83d636dc224a4a61956429bc9dbe02a3d9856b46158",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 127"
+        },
+        {
+          "firstByte": 128,
+          "outcome": "ERROR",
+          "inputSha256": "9a73f1e7b8764b898ee081f6a8d2fa0f2ffe85d3cceba2ab664557af104a0362",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 128"
+        },
+        {
+          "firstByte": 129,
+          "outcome": "ERROR",
+          "inputSha256": "2c7428477403fc4bfeea9b54c4341772e7f3daf0632742d5666c38f5ebfdf2c1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 129"
+        },
+        {
+          "firstByte": 130,
+          "outcome": "ERROR",
+          "inputSha256": "ba76da1b4d47a68169634caf9ca70c632aa702a12ab49cb66e1e1012ebb5dcb5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 130"
+        },
+        {
+          "firstByte": 131,
+          "outcome": "ERROR",
+          "inputSha256": "b197bed76348b48ec011d4e25f99d0c445b5dd94cd072631a74902969527c271",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 131"
+        },
+        {
+          "firstByte": 132,
+          "outcome": "ERROR",
+          "inputSha256": "05b448ee8a55fba78f05a0819024948f17fe51bb0594969e2aaf05a8a442adb6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 132"
+        },
+        {
+          "firstByte": 133,
+          "outcome": "ERROR",
+          "inputSha256": "42ac0202c11f600571e13934ca84affd697672fd68f916c6cc39744394946b91",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 133"
+        },
+        {
+          "firstByte": 134,
+          "outcome": "ERROR",
+          "inputSha256": "77e293bd7c3ea976de1d6553fd5942f871176b35d7e2ad016210e99fed3dc0d8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 134"
+        },
+        {
+          "firstByte": 135,
+          "outcome": "ERROR",
+          "inputSha256": "a957ad68f68d9f3f7b49180c779d1799339f7dec385c3e204f255ad33a89610a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 135"
+        },
+        {
+          "firstByte": 136,
+          "outcome": "ERROR",
+          "inputSha256": "9c0b114a944cf8538600f4e7ba0c39556f7fafc1fd5f33ba4d56b44cf24f7576",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 136"
+        },
+        {
+          "firstByte": 137,
+          "outcome": "ERROR",
+          "inputSha256": "d4bbdca9049881d1a530e963d9b955417c2381cef673feee7115ee3005b10380",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 137"
+        },
+        {
+          "firstByte": 138,
+          "outcome": "ERROR",
+          "inputSha256": "8a2772046ded88f80853b76b4b5b237d77fa451e22892f3d958b81444745ab00",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 138"
+        },
+        {
+          "firstByte": 139,
+          "outcome": "ERROR",
+          "inputSha256": "bbfc099502f9399c34fc9c43ca3854c7ae145666481e69d037667ba0b7652b02",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 139"
+        },
+        {
+          "firstByte": 140,
+          "outcome": "ERROR",
+          "inputSha256": "8417a6a39076ffef6442b7fe7d7d5b6ca43163f03fcd9ed55f34a12bb3ffcf75",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 140"
+        },
+        {
+          "firstByte": 141,
+          "outcome": "ERROR",
+          "inputSha256": "c3bdeeb5dfdcb1cf6821b4b32592cc50b09ccb826151183faf30038fc2bea28f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 141"
+        },
+        {
+          "firstByte": 142,
+          "outcome": "ERROR",
+          "inputSha256": "a034e19e4e7394bfa616c4da3ab3e13196722a8220531d35d25df8f9cb947873",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 142"
+        },
+        {
+          "firstByte": 143,
+          "outcome": "ERROR",
+          "inputSha256": "267bf29cda695e43b009f2c759a541c7340a9b9a766c59a9869bf67e595c3165",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 143"
+        },
+        {
+          "firstByte": 144,
+          "outcome": "ERROR",
+          "inputSha256": "910a718d80cd3f3ee1a63c1d86e88c5cbe88cfc4f714880443293a8e82e6eb93",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 144"
+        },
+        {
+          "firstByte": 145,
+          "outcome": "ERROR",
+          "inputSha256": "3d52280f61d31f7e7e9145f310b4939f5557f82014aa5f13f51071a486adad99",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 145"
+        },
+        {
+          "firstByte": 146,
+          "outcome": "ERROR",
+          "inputSha256": "6e22b4159c1b6716738f35084ad98c07da1fe0757499f9a771e479dd1203533a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 146"
+        },
+        {
+          "firstByte": 147,
+          "outcome": "ERROR",
+          "inputSha256": "95f6e19f4b2514e8c5583a55e28383045a96c347816192d2d7beb60f93b25935",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 147"
+        },
+        {
+          "firstByte": 148,
+          "outcome": "ERROR",
+          "inputSha256": "d437a721fd4e4bcb51a8bbb1721088eefb75a7c037748b95d3128b5909a1f244",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 148"
+        },
+        {
+          "firstByte": 149,
+          "outcome": "ERROR",
+          "inputSha256": "4ad633bf2b2157d38b7e0eeec0189abd6d616b151ac5938a66255f604858b2ef",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 149"
+        },
+        {
+          "firstByte": 150,
+          "outcome": "ERROR",
+          "inputSha256": "370739b176a0df4057bd40c670bc6181d4a53be424e9ebd742570016086be22b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 150"
+        },
+        {
+          "firstByte": 151,
+          "outcome": "ERROR",
+          "inputSha256": "b18e6f387b5fac904ac3a95f352192e9ddbef79e21b3964b80aa3885bd6320f0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 151"
+        },
+        {
+          "firstByte": 152,
+          "outcome": "ERROR",
+          "inputSha256": "9ff3949ccf69fec4d146df30c2ab372205fd734b944842481a223038832f0649",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 152"
+        },
+        {
+          "firstByte": 153,
+          "outcome": "ERROR",
+          "inputSha256": "be4fe19b5ab55c9221417ab54a7bbc286c775286b5fc2bd40a21360fdc05d5fc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 153"
+        },
+        {
+          "firstByte": 154,
+          "outcome": "ERROR",
+          "inputSha256": "81d271f41c0bb03d32c337ff7a098ac9841216dc779f775e8375c4f0b08fc609",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 154"
+        },
+        {
+          "firstByte": 155,
+          "outcome": "ERROR",
+          "inputSha256": "ed00896c6f7e6d6d57e230383a36dde567702acf017e7041adfd7a0da7e7f369",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 155"
+        },
+        {
+          "firstByte": 156,
+          "outcome": "ERROR",
+          "inputSha256": "96c2e84afdf400c3f425abf9cff8a35bd8f26d141eb6015b461c8822d33c5afc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 156"
+        },
+        {
+          "firstByte": 157,
+          "outcome": "ERROR",
+          "inputSha256": "ca6c0914e6e2c0e636ec3903cbb9aa3b18f8a165929e4f3273ac1a8d044ea49f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 157"
+        },
+        {
+          "firstByte": 158,
+          "outcome": "ERROR",
+          "inputSha256": "35e6d16c27022ac9d1be0c19611ef78ab7fc78a9bd00ba5b13469670530f56dd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 158"
+        },
+        {
+          "firstByte": 159,
+          "outcome": "ERROR",
+          "inputSha256": "26fa44e103e7f15360a630ba0f8d754c2e55077dc4cdf5bb76691e4407a898f7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 159"
+        },
+        {
+          "firstByte": 160,
+          "outcome": "ERROR",
+          "inputSha256": "e2b66df6f9667ddd8f3f1a2335931b86434ea924a8275c3f9751599de451ac31",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 160"
+        },
+        {
+          "firstByte": 161,
+          "outcome": "ERROR",
+          "inputSha256": "0a18d49867d0bec6fd4a7ac99849b0a02133a46a40ff3b969b080a328d217b3c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 161"
+        },
+        {
+          "firstByte": 162,
+          "outcome": "ERROR",
+          "inputSha256": "78704cdb84351ebf30158be2bd4c3bcd029f4fa579c2f069b86aa361a6b9dd26",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 162"
+        },
+        {
+          "firstByte": 163,
+          "outcome": "ERROR",
+          "inputSha256": "c57c6abeec2c1d931f8bebfecf707fa8c7a2bcc7eb629eab6c9905001ccdad09",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 163"
+        },
+        {
+          "firstByte": 164,
+          "outcome": "ERROR",
+          "inputSha256": "6dff4130bf6cecc7f141db8354ed2b8c68a26c8d77847ff3c5b52e8ddfffc8c1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 164"
+        },
+        {
+          "firstByte": 165,
+          "outcome": "ERROR",
+          "inputSha256": "0e71e80aae9af8dcf6723f554856cc6fc1a70776c02aa43469308c0d2ab8da38",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 165"
+        },
+        {
+          "firstByte": 166,
+          "outcome": "ERROR",
+          "inputSha256": "be6ae0c293c2b8424fb535f696c78cf67bd2afb96451bca2e8d2655769a265a6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 166"
+        },
+        {
+          "firstByte": 167,
+          "outcome": "ERROR",
+          "inputSha256": "e14bebb50df8d4c2b977d33f82a0b0276bbfaf877fd947c7a846bf5674f49329",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 167"
+        },
+        {
+          "firstByte": 168,
+          "outcome": "ERROR",
+          "inputSha256": "aac91c890d5cc4d7769a9daf4128cb3eb1746fb15595b1ed9eaae472db6a244b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 168"
+        },
+        {
+          "firstByte": 169,
+          "outcome": "ERROR",
+          "inputSha256": "2fbd0018f94e16cd1d26b1aa5fced1037a256cb22ec90d831c9c5158fdf82732",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 169"
+        },
+        {
+          "firstByte": 170,
+          "outcome": "ERROR",
+          "inputSha256": "3b862a9ee3eabb9a8e03b9d7e0ba7a3fd6b95e45d9da341bd5f5408134a583fa",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 170"
+        },
+        {
+          "firstByte": 171,
+          "outcome": "ERROR",
+          "inputSha256": "45e91cd30f9f087a3d59913274b1d305ebdfffb581f58f01206e0f6ebeeb9032",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 171"
+        },
+        {
+          "firstByte": 172,
+          "outcome": "ERROR",
+          "inputSha256": "d7a4e3a59dea0e9576f284aa35b2a63e48473024bbfdaf1e18f89a39655640aa",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 172"
+        },
+        {
+          "firstByte": 173,
+          "outcome": "ERROR",
+          "inputSha256": "1670b0fbe0c9f18d59e57d80e93b6b7ff79b17f1029f7d3a3aa459be6f9607da",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 173"
+        },
+        {
+          "firstByte": 174,
+          "outcome": "ERROR",
+          "inputSha256": "9af5d4df3847b15cc66dc544644254ffae163986b8d13efdc8ce7165ea5bffcb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 174"
+        },
+        {
+          "firstByte": 175,
+          "outcome": "ERROR",
+          "inputSha256": "913a9e8043a2fd51f65aa7584a9df6306f3b21bf100b9fa999f75d1fc49f6f95",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 175"
+        },
+        {
+          "firstByte": 176,
+          "outcome": "ERROR",
+          "inputSha256": "2405139fd047c2706b66d4b86135677584c211b8b479a894e8d4f4ec1a6ae202",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 176"
+        },
+        {
+          "firstByte": 177,
+          "outcome": "ERROR",
+          "inputSha256": "5aae1b088cdc4cd5c7dabb3eb53708ff8928ec3fdb929933d8707fda3d0258b9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 177"
+        },
+        {
+          "firstByte": 178,
+          "outcome": "ERROR",
+          "inputSha256": "96accfffe5dbcac5f762ba7f369d8cc12d24810938aefd328475f64e9372934b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 178"
+        },
+        {
+          "firstByte": 179,
+          "outcome": "ERROR",
+          "inputSha256": "980692c84bb0613b398686a1777abd742e04c33197a7a8659c2a22c086d6c6c7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 179"
+        },
+        {
+          "firstByte": 180,
+          "outcome": "ERROR",
+          "inputSha256": "e21de744038b9a9c73dc36a9ce47ba53d461f9ce4b432f430f0b3a3995ecd4eb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 180"
+        },
+        {
+          "firstByte": 181,
+          "outcome": "ERROR",
+          "inputSha256": "3698e83df8450ee25a0c75dd11feaa17d202b379b4b9462c191c9f0db290409a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 181"
+        },
+        {
+          "firstByte": 182,
+          "outcome": "ERROR",
+          "inputSha256": "a273a674de7be45304ec98b67fc7e187c295a7774e6dd5680dcccf9df26515f4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 182"
+        },
+        {
+          "firstByte": 183,
+          "outcome": "ERROR",
+          "inputSha256": "912b6b75b55534331259698efed79f8886634c9a8e203a258c77135a2dfd4af7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 183"
+        },
+        {
+          "firstByte": 184,
+          "outcome": "ERROR",
+          "inputSha256": "8197ea62a44a714a74c91cf86579d5a5d538efaf2209069318d7d17f8cf1efe5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 184"
+        },
+        {
+          "firstByte": 185,
+          "outcome": "ERROR",
+          "inputSha256": "bdaf873bdb666c953874ddac1c7dc91dda293e6343621d3dcb9c595e202ca637",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 185"
+        },
+        {
+          "firstByte": 186,
+          "outcome": "ERROR",
+          "inputSha256": "f6fcaad4bce436d7e7b7325ad9487a770225f824d785b3061d1392a38d898a24",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 186"
+        },
+        {
+          "firstByte": 187,
+          "outcome": "ERROR",
+          "inputSha256": "413851f2109437b853dca8823c3c043b7bcd4e90c76a4b23dd7f652c0bbfbb6d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 187"
+        },
+        {
+          "firstByte": 188,
+          "outcome": "ERROR",
+          "inputSha256": "0e50739c7446f162a5fd26df512b8376baeba3d34c5aaa20e5f75be2d4301bc6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 188"
+        },
+        {
+          "firstByte": 189,
+          "outcome": "ERROR",
+          "inputSha256": "bf1d1d60841c9ff14024f01f1b7dccbc25f4de44ccdd51ecc4fe7ce3cbe34c8f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 189"
+        },
+        {
+          "firstByte": 190,
+          "outcome": "ERROR",
+          "inputSha256": "54cd44730d22c5ddd3eae90004623470d6eefd1955df68eca08458b6c45934c1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 190"
+        },
+        {
+          "firstByte": 191,
+          "outcome": "ERROR",
+          "inputSha256": "7da327b421e355ecf23081267a8fe048bb96a903a307533eea0d9b80bd1b0945",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 191"
+        },
+        {
+          "firstByte": 192,
+          "outcome": "ERROR",
+          "inputSha256": "f5d118308c23f16f3f39a6dd51ade0df78051731eb7785c86a4efd647357ad08",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 192"
+        },
+        {
+          "firstByte": 193,
+          "outcome": "ERROR",
+          "inputSha256": "f9e51cb9409b96e9e551e8724169eedd7359ef7fe0cc8fb0dd225a161410f28e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 193"
+        },
+        {
+          "firstByte": 194,
+          "outcome": "ERROR",
+          "inputSha256": "570fcd4590842d85ffc0f80a67e90dd6cfb23375aa58b6904c7fb13aee316068",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 194"
+        },
+        {
+          "firstByte": 195,
+          "outcome": "ERROR",
+          "inputSha256": "86f4def84e2e58dc4def432e5daad45682c94ca3441340494517e55704cecc0f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 195"
+        },
+        {
+          "firstByte": 196,
+          "outcome": "ERROR",
+          "inputSha256": "b0e0b6bf677d136c29de53bc3fe47804351881ada4dd6c2e429802674c30bbc1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 196"
+        },
+        {
+          "firstByte": 197,
+          "outcome": "ERROR",
+          "inputSha256": "cf5dd50263c2a979a31fb89f9e5719ae061ac24ab73c754406b1ca4494579325",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 197"
+        },
+        {
+          "firstByte": 198,
+          "outcome": "ERROR",
+          "inputSha256": "36c76530287db89b3c5af6566f37434f180f9b939b622383e68b599e1e8567da",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 198"
+        },
+        {
+          "firstByte": 199,
+          "outcome": "ERROR",
+          "inputSha256": "4554020c8069727942e28a80eb1194de11ff5b2e6ff62b2092830dc9179716d8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 199"
+        },
+        {
+          "firstByte": 200,
+          "outcome": "ERROR",
+          "inputSha256": "e313daaf8cc773e479bb927d248eca645bc8a83bb282496fd82cdec2f3a71d18",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 200"
+        },
+        {
+          "firstByte": 201,
+          "outcome": "ERROR",
+          "inputSha256": "be8b6ab66884cc3e30f1722a49d863dfc34a0ca639071507b195aa9c981fb0fe",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 201"
+        },
+        {
+          "firstByte": 202,
+          "outcome": "ERROR",
+          "inputSha256": "acec3d689712b710fd797cc4a1da8b31a9603a4314545073439a81ea00f8d5f7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 202"
+        },
+        {
+          "firstByte": 203,
+          "outcome": "ERROR",
+          "inputSha256": "5f7ed137d9ff7fcf9b110b605e934191b037759e5acd5d3ed1c905c84fb11d58",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 203"
+        },
+        {
+          "firstByte": 204,
+          "outcome": "ERROR",
+          "inputSha256": "f09f011763b4b4c81927dcdaf032dd118e46c9aa184dc8889ec05e0d5d214e26",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 204"
+        },
+        {
+          "firstByte": 205,
+          "outcome": "ERROR",
+          "inputSha256": "4a88e465337304187940d236fe95d4ba30c1d13fb8f5871d4b793964933a9e67",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 205"
+        },
+        {
+          "firstByte": 206,
+          "outcome": "ERROR",
+          "inputSha256": "62eebc25d21aa77093d136ec60101c7282a7476d603d0f9b81fcd077b2fef78a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 206"
+        },
+        {
+          "firstByte": 207,
+          "outcome": "ERROR",
+          "inputSha256": "7e9324814b9fb41ee7517c4edcc42cae30c0b997fae27e3b7c59cdcc5890e24d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 207"
+        },
+        {
+          "firstByte": 208,
+          "outcome": "ERROR",
+          "inputSha256": "111cb6e4dc3179d5661b4a3b38de28ef2322350436fe7e35a2ba0345c31d8e82",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 208"
+        },
+        {
+          "firstByte": 209,
+          "outcome": "ERROR",
+          "inputSha256": "1bd0c19a5423a053c2249b6f19147a8a87f97e0a869f4f6de780a55bcd5b6cf0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 209"
+        },
+        {
+          "firstByte": 210,
+          "outcome": "ERROR",
+          "inputSha256": "dab09f38a6e021365345119305412bcb6667afe18ebf4bcfbd3833b4eb37e8ca",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 210"
+        },
+        {
+          "firstByte": 211,
+          "outcome": "ERROR",
+          "inputSha256": "e9f46ba5cb525ad5cc54064e5b2c0e2b9dbb5a55313c5652b6bd3a392b5ec10f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 211"
+        },
+        {
+          "firstByte": 212,
+          "outcome": "ERROR",
+          "inputSha256": "5ce49a6661c010a644787a8432d47797e7f987f37e1ae15bb5d558a432939ed2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 212"
+        },
+        {
+          "firstByte": 213,
+          "outcome": "ERROR",
+          "inputSha256": "5aef8d322a7e84f3dba8f9edeaae82253046a5dc3fdbb28f2a425a3daa77dae5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 213"
+        },
+        {
+          "firstByte": 214,
+          "outcome": "ERROR",
+          "inputSha256": "b6cf28ec0fe6777fe2f3864f5b0ee1410ef0d72b5ca866c46c963f7339dd6018",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 214"
+        },
+        {
+          "firstByte": 215,
+          "outcome": "ERROR",
+          "inputSha256": "b8f723a86b7ae7738de8ae8fbe65f62c17da4e6e28e1c5d3247fc33a0b906f1a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 215"
+        },
+        {
+          "firstByte": 216,
+          "outcome": "ERROR",
+          "inputSha256": "26f6a10edf18e7942bc74531d1f151c4b56c252520c13c61da3937e62ab4ef03",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 216"
+        },
+        {
+          "firstByte": 217,
+          "outcome": "ERROR",
+          "inputSha256": "949020f6e82df252b6d5ecbad18bee9a9f0c6a9df2d08d60f6529e6b1a6f26bf",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 217"
+        },
+        {
+          "firstByte": 218,
+          "outcome": "ERROR",
+          "inputSha256": "e4165dd396ea053606ae10d5e89de53723fdcd124a968df1183db5633e812c4f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 218"
+        },
+        {
+          "firstByte": 219,
+          "outcome": "ERROR",
+          "inputSha256": "ada7b7d1e37565f3093032992c3ab4245de12298f7c54d9f8cb181a84ac84058",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 219"
+        },
+        {
+          "firstByte": 220,
+          "outcome": "ERROR",
+          "inputSha256": "152ba027333ceb7f1de76b35caf993f50f317fd01f1cab7d0d443c6d9a200eae",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 220"
+        },
+        {
+          "firstByte": 221,
+          "outcome": "ERROR",
+          "inputSha256": "fe743e9a4fd1c7d8d02694c07f79acc4843982de08eed9bba43196dcc098ed7b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 221"
+        },
+        {
+          "firstByte": 222,
+          "outcome": "ERROR",
+          "inputSha256": "89eb78dae8b452f572c64b440bd12e2fafeb19cab24f91e5b1247edeed2d0e4a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 222"
+        },
+        {
+          "firstByte": 223,
+          "outcome": "ERROR",
+          "inputSha256": "49db747fe57b2c1be6be494d6f437ee69a403646e42f88a544a11b6dc8f253c4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 223"
+        },
+        {
+          "firstByte": 224,
+          "outcome": "ERROR",
+          "inputSha256": "a835989fcf50ec1cf06d1b98727ac57de6525d4a1d9824311c29864b96340cdf",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 224"
+        },
+        {
+          "firstByte": 225,
+          "outcome": "ERROR",
+          "inputSha256": "6f1a167d8da90d8ff2ba167432fc8513970341c17c79129c915e06bcfca625eb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 225"
+        },
+        {
+          "firstByte": 226,
+          "outcome": "ERROR",
+          "inputSha256": "508065602e00f77bb75af3a719688b07842423a1dc2060e856e9000c8759e136",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 226"
+        },
+        {
+          "firstByte": 227,
+          "outcome": "ERROR",
+          "inputSha256": "230a513db6777c016cb6fd9801e438aa89383b7f864a0133b1317820821550e7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 227"
+        },
+        {
+          "firstByte": 228,
+          "outcome": "ERROR",
+          "inputSha256": "28a7063be7ac7f86aaa9e328176aade9715ff204eaac2a960394cfad886612f9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 228"
+        },
+        {
+          "firstByte": 229,
+          "outcome": "ERROR",
+          "inputSha256": "59347049f22e475cc3f4b735943d554aff85fffaadebecae27dee47aeb2a6e01",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 229"
+        },
+        {
+          "firstByte": 230,
+          "outcome": "ERROR",
+          "inputSha256": "3f2e64796905efb1aba5c31fe3daa911e49f0dcbf5f617f40e455f81d864aacb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 230"
+        },
+        {
+          "firstByte": 231,
+          "outcome": "ERROR",
+          "inputSha256": "e28c22137b27f0e3d5c089ed9a338ca5f74e08ad71f714ba50c6e5d275b72cb3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 231"
+        },
+        {
+          "firstByte": 232,
+          "outcome": "ERROR",
+          "inputSha256": "f60745b66011b647b117d6023d831659fe92d36ca9219fc00c960168eb10131b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 232"
+        },
+        {
+          "firstByte": 233,
+          "outcome": "ERROR",
+          "inputSha256": "19883f7e337241a712af5ae04081374be6c64bbb6d401b034728dafa0ad17280",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 233"
+        },
+        {
+          "firstByte": 234,
+          "outcome": "ERROR",
+          "inputSha256": "01859f76da3f1b4bb35ea79c9150fb4b7c064c4b2393b2a670d47f08916dd3fc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 234"
+        },
+        {
+          "firstByte": 235,
+          "outcome": "ERROR",
+          "inputSha256": "0c64bb6ea3a0bdd257c46c86a9086820cd3d927984abfa0a92614ff6f902d5a5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 235"
+        },
+        {
+          "firstByte": 236,
+          "outcome": "ERROR",
+          "inputSha256": "62c1a93993db6d8241bb2fc7208ba315894e2e7b9fd66e4caa582241a18b5954",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 236"
+        },
+        {
+          "firstByte": 237,
+          "outcome": "ERROR",
+          "inputSha256": "4b420d42f6d6cb0f92a5916c6a2bfab226799676fb2a33655445f460502af610",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 237"
+        },
+        {
+          "firstByte": 238,
+          "outcome": "ERROR",
+          "inputSha256": "ecda1486d387dbcca8655c2a603ae0ef189f9b364b737f77a77b10f5f5b4b228",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 238"
+        },
+        {
+          "firstByte": 239,
+          "outcome": "ERROR",
+          "inputSha256": "75f0bdc8b9ad1a3c53b1d5a2982a6768f113c8e28aa8899690f8ad94309e17ab",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 239"
+        },
+        {
+          "firstByte": 240,
+          "outcome": "ERROR",
+          "inputSha256": "15f412d28da288d9fef49dc75e05820c0346a0d628e81ea83175677c7c548123",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 240"
+        },
+        {
+          "firstByte": 241,
+          "outcome": "ERROR",
+          "inputSha256": "2c8ea7812b2ac174b48276398e01feea2e0101ebbab874779667f6aeca9bed18",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 241"
+        },
+        {
+          "firstByte": 242,
+          "outcome": "ERROR",
+          "inputSha256": "0da5ec837c35e5a189a181656ddb6cdd288ba9727046d7f49961d9f2bf99585f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 242"
+        },
+        {
+          "firstByte": 243,
+          "outcome": "ERROR",
+          "inputSha256": "03b26da9c31327e37a765770b5ef78cd4567afaa9b855d8dc5448e81664e8f73",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 243"
+        },
+        {
+          "firstByte": 244,
+          "outcome": "ERROR",
+          "inputSha256": "15a3ad7d29d3a4ec71c9439619b88316cdc50fde1fd6fd0f198158d67b0852af",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 244"
+        },
+        {
+          "firstByte": 245,
+          "outcome": "ERROR",
+          "inputSha256": "e76837913a573d1fde4feeea39849fb6de20f93e84c41fd80e1b75138b7d672a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 245"
+        },
+        {
+          "firstByte": 246,
+          "outcome": "ERROR",
+          "inputSha256": "38edf99487511ed986f417366d5e4c5c8e659240e6a672b7d22979d6ffa8ae5c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 246"
+        },
+        {
+          "firstByte": 247,
+          "outcome": "ERROR",
+          "inputSha256": "2790dd37054f2d06aeb4f5fdb96d4882f0165906d22f2fc83815cd66a3d5a021",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 247"
+        },
+        {
+          "firstByte": 248,
+          "outcome": "ERROR",
+          "inputSha256": "bc6cb58efd7777d62185c0cc0675e97bcdefaef25e8df8dbe8f806b205361896",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 248"
+        },
+        {
+          "firstByte": 249,
+          "outcome": "ERROR",
+          "inputSha256": "9ec27af067340c32e267ada49bbdaddb793694bfe8da15372dd9551e52bed6f7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 249"
+        },
+        {
+          "firstByte": 250,
+          "outcome": "ERROR",
+          "inputSha256": "05060bdaab429bd504dc109c1f21f8fe595918adcf11fe640a88c852ab153ef3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 250"
+        },
+        {
+          "firstByte": 251,
+          "outcome": "ERROR",
+          "inputSha256": "a8d085dbb9c4a37c9853c2992da7280e3d70ff835a15e59f033d750e963df0b5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 251"
+        },
+        {
+          "firstByte": 252,
+          "outcome": "ERROR",
+          "inputSha256": "6c93a4c2ca052586386d1492622a5ab59c8d27700427a8ceba6b9e9dd48d7bcf",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 252"
+        },
+        {
+          "firstByte": 253,
+          "outcome": "ERROR",
+          "inputSha256": "d127c0b8f1d959561c1d86b67446d4e252c938688cbc94dd88340ab0293ae922",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 253"
+        },
+        {
+          "firstByte": 254,
+          "outcome": "ERROR",
+          "inputSha256": "2432eaf14a3598a34fca4626c3071cf611712696ad39bc092af136afc2ac75ff",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 254"
+        },
+        {
+          "firstByte": 255,
+          "outcome": "ERROR",
+          "inputSha256": "a1615acda861e21eebda8120c5f02d98a327751fa4f7ea8cbb7469450db123e5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 255"
+        }
+      ]
+    },
+    "random": {
+      "counts": {
+        "ERROR": 256
+      },
+      "errorFirstBytes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "errorMessages": [
+        "unsupported FLE blob subtype: 0",
+        "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified.",
+        "unsupported FLE blob subtype: 3",
+        "FLE2InsertUpdatePayload_parse got invalid BSON",
+        "unsupported FLE blob subtype: 5",
+        "unsupported FLE blob subtype: 8",
+        "unsupported FLE blob subtype: 10",
+        "FLE2InsertUpdatePayloadV2_parse got invalid BSON",
+        "unsupported FLE blob subtype: 12",
+        "unsupported FLE blob subtype: 13",
+        "Invalid payload size 78, smaller than minimum length 113",
+        "Invalid payload size 77, smaller than minimum length 11345",
+        "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 3694859054 < 3474972566 + 175300",
+        "unsupported FLE blob subtype: 18",
+        "unsupported FLE blob subtype: 19",
+        "unsupported FLE blob subtype: 20",
+        "unsupported FLE blob subtype: 21",
+        "unsupported FLE blob subtype: 22",
+        "unsupported FLE blob subtype: 23",
+        "unsupported FLE blob subtype: 24",
+        "unsupported FLE blob subtype: 25",
+        "unsupported FLE blob subtype: 26",
+        "unsupported FLE blob subtype: 27",
+        "unsupported FLE blob subtype: 28",
+        "unsupported FLE blob subtype: 29",
+        "unsupported FLE blob subtype: 30",
+        "unsupported FLE blob subtype: 31",
+        "unsupported FLE blob subtype: 32",
+        "unsupported FLE blob subtype: 33",
+        "unsupported FLE blob subtype: 34",
+        "unsupported FLE blob subtype: 35",
+        "unsupported FLE blob subtype: 36",
+        "unsupported FLE blob subtype: 37",
+        "unsupported FLE blob subtype: 38",
+        "unsupported FLE blob subtype: 39",
+        "unsupported FLE blob subtype: 40",
+        "unsupported FLE blob subtype: 41",
+        "unsupported FLE blob subtype: 42",
+        "unsupported FLE blob subtype: 43",
+        "unsupported FLE blob subtype: 44",
+        "unsupported FLE blob subtype: 45",
+        "unsupported FLE blob subtype: 46",
+        "unsupported FLE blob subtype: 47",
+        "unsupported FLE blob subtype: 48",
+        "unsupported FLE blob subtype: 49",
+        "unsupported FLE blob subtype: 50",
+        "unsupported FLE blob subtype: 51",
+        "unsupported FLE blob subtype: 52",
+        "unsupported FLE blob subtype: 53",
+        "unsupported FLE blob subtype: 54",
+        "unsupported FLE blob subtype: 55",
+        "unsupported FLE blob subtype: 56",
+        "unsupported FLE blob subtype: 57",
+        "unsupported FLE blob subtype: 58",
+        "unsupported FLE blob subtype: 59",
+        "unsupported FLE blob subtype: 60",
+        "unsupported FLE blob subtype: 61",
+        "unsupported FLE blob subtype: 62",
+        "unsupported FLE blob subtype: 63",
+        "unsupported FLE blob subtype: 64",
+        "unsupported FLE blob subtype: 65",
+        "unsupported FLE blob subtype: 66",
+        "unsupported FLE blob subtype: 67",
+        "unsupported FLE blob subtype: 68",
+        "unsupported FLE blob subtype: 69",
+        "unsupported FLE blob subtype: 70",
+        "unsupported FLE blob subtype: 71",
+        "unsupported FLE blob subtype: 72",
+        "unsupported FLE blob subtype: 73",
+        "unsupported FLE blob subtype: 74",
+        "unsupported FLE blob subtype: 75",
+        "unsupported FLE blob subtype: 76",
+        "unsupported FLE blob subtype: 77",
+        "unsupported FLE blob subtype: 78",
+        "unsupported FLE blob subtype: 79",
+        "unsupported FLE blob subtype: 80",
+        "unsupported FLE blob subtype: 81",
+        "unsupported FLE blob subtype: 82",
+        "unsupported FLE blob subtype: 83",
+        "unsupported FLE blob subtype: 84",
+        "unsupported FLE blob subtype: 85",
+        "unsupported FLE blob subtype: 86",
+        "unsupported FLE blob subtype: 87",
+        "unsupported FLE blob subtype: 88",
+        "unsupported FLE blob subtype: 89",
+        "unsupported FLE blob subtype: 90",
+        "unsupported FLE blob subtype: 91",
+        "unsupported FLE blob subtype: 92",
+        "unsupported FLE blob subtype: 93",
+        "unsupported FLE blob subtype: 94",
+        "unsupported FLE blob subtype: 95",
+        "unsupported FLE blob subtype: 96",
+        "unsupported FLE blob subtype: 97",
+        "unsupported FLE blob subtype: 98",
+        "unsupported FLE blob subtype: 99",
+        "unsupported FLE blob subtype: 100",
+        "unsupported FLE blob subtype: 101",
+        "unsupported FLE blob subtype: 102",
+        "unsupported FLE blob subtype: 103",
+        "unsupported FLE blob subtype: 104",
+        "unsupported FLE blob subtype: 105",
+        "unsupported FLE blob subtype: 106",
+        "unsupported FLE blob subtype: 107",
+        "unsupported FLE blob subtype: 108",
+        "unsupported FLE blob subtype: 109",
+        "unsupported FLE blob subtype: 110",
+        "unsupported FLE blob subtype: 111",
+        "unsupported FLE blob subtype: 112",
+        "unsupported FLE blob subtype: 113",
+        "unsupported FLE blob subtype: 114",
+        "unsupported FLE blob subtype: 115",
+        "unsupported FLE blob subtype: 116",
+        "unsupported FLE blob subtype: 117",
+        "unsupported FLE blob subtype: 118",
+        "unsupported FLE blob subtype: 119",
+        "unsupported FLE blob subtype: 120",
+        "unsupported FLE blob subtype: 121",
+        "unsupported FLE blob subtype: 122",
+        "unsupported FLE blob subtype: 123",
+        "unsupported FLE blob subtype: 124",
+        "unsupported FLE blob subtype: 125",
+        "unsupported FLE blob subtype: 126",
+        "unsupported FLE blob subtype: 127",
+        "unsupported FLE blob subtype: 128",
+        "unsupported FLE blob subtype: 129",
+        "unsupported FLE blob subtype: 130",
+        "unsupported FLE blob subtype: 131",
+        "unsupported FLE blob subtype: 132",
+        "unsupported FLE blob subtype: 133",
+        "unsupported FLE blob subtype: 134",
+        "unsupported FLE blob subtype: 135",
+        "unsupported FLE blob subtype: 136",
+        "unsupported FLE blob subtype: 137",
+        "unsupported FLE blob subtype: 138",
+        "unsupported FLE blob subtype: 139",
+        "unsupported FLE blob subtype: 140",
+        "unsupported FLE blob subtype: 141",
+        "unsupported FLE blob subtype: 142",
+        "unsupported FLE blob subtype: 143",
+        "unsupported FLE blob subtype: 144",
+        "unsupported FLE blob subtype: 145",
+        "unsupported FLE blob subtype: 146",
+        "unsupported FLE blob subtype: 147",
+        "unsupported FLE blob subtype: 148",
+        "unsupported FLE blob subtype: 149",
+        "unsupported FLE blob subtype: 150",
+        "unsupported FLE blob subtype: 151",
+        "unsupported FLE blob subtype: 152",
+        "unsupported FLE blob subtype: 153",
+        "unsupported FLE blob subtype: 154",
+        "unsupported FLE blob subtype: 155",
+        "unsupported FLE blob subtype: 156",
+        "unsupported FLE blob subtype: 157",
+        "unsupported FLE blob subtype: 158",
+        "unsupported FLE blob subtype: 159",
+        "unsupported FLE blob subtype: 160",
+        "unsupported FLE blob subtype: 161",
+        "unsupported FLE blob subtype: 162",
+        "unsupported FLE blob subtype: 163",
+        "unsupported FLE blob subtype: 164",
+        "unsupported FLE blob subtype: 165",
+        "unsupported FLE blob subtype: 166",
+        "unsupported FLE blob subtype: 167",
+        "unsupported FLE blob subtype: 168",
+        "unsupported FLE blob subtype: 169",
+        "unsupported FLE blob subtype: 170",
+        "unsupported FLE blob subtype: 171",
+        "unsupported FLE blob subtype: 172",
+        "unsupported FLE blob subtype: 173",
+        "unsupported FLE blob subtype: 174",
+        "unsupported FLE blob subtype: 175",
+        "unsupported FLE blob subtype: 176",
+        "unsupported FLE blob subtype: 177",
+        "unsupported FLE blob subtype: 178",
+        "unsupported FLE blob subtype: 179",
+        "unsupported FLE blob subtype: 180",
+        "unsupported FLE blob subtype: 181",
+        "unsupported FLE blob subtype: 182",
+        "unsupported FLE blob subtype: 183",
+        "unsupported FLE blob subtype: 184",
+        "unsupported FLE blob subtype: 185",
+        "unsupported FLE blob subtype: 186",
+        "unsupported FLE blob subtype: 187",
+        "unsupported FLE blob subtype: 188",
+        "unsupported FLE blob subtype: 189",
+        "unsupported FLE blob subtype: 190",
+        "unsupported FLE blob subtype: 191",
+        "unsupported FLE blob subtype: 192",
+        "unsupported FLE blob subtype: 193",
+        "unsupported FLE blob subtype: 194",
+        "unsupported FLE blob subtype: 195",
+        "unsupported FLE blob subtype: 196",
+        "unsupported FLE blob subtype: 197",
+        "unsupported FLE blob subtype: 198",
+        "unsupported FLE blob subtype: 199",
+        "unsupported FLE blob subtype: 200",
+        "unsupported FLE blob subtype: 201",
+        "unsupported FLE blob subtype: 202",
+        "unsupported FLE blob subtype: 203",
+        "unsupported FLE blob subtype: 204",
+        "unsupported FLE blob subtype: 205",
+        "unsupported FLE blob subtype: 206",
+        "unsupported FLE blob subtype: 207",
+        "unsupported FLE blob subtype: 208",
+        "unsupported FLE blob subtype: 209",
+        "unsupported FLE blob subtype: 210",
+        "unsupported FLE blob subtype: 211",
+        "unsupported FLE blob subtype: 212",
+        "unsupported FLE blob subtype: 213",
+        "unsupported FLE blob subtype: 214",
+        "unsupported FLE blob subtype: 215",
+        "unsupported FLE blob subtype: 216",
+        "unsupported FLE blob subtype: 217",
+        "unsupported FLE blob subtype: 218",
+        "unsupported FLE blob subtype: 219",
+        "unsupported FLE blob subtype: 220",
+        "unsupported FLE blob subtype: 221",
+        "unsupported FLE blob subtype: 222",
+        "unsupported FLE blob subtype: 223",
+        "unsupported FLE blob subtype: 224",
+        "unsupported FLE blob subtype: 225",
+        "unsupported FLE blob subtype: 226",
+        "unsupported FLE blob subtype: 227",
+        "unsupported FLE blob subtype: 228",
+        "unsupported FLE blob subtype: 229",
+        "unsupported FLE blob subtype: 230",
+        "unsupported FLE blob subtype: 231",
+        "unsupported FLE blob subtype: 232",
+        "unsupported FLE blob subtype: 233",
+        "unsupported FLE blob subtype: 234",
+        "unsupported FLE blob subtype: 235",
+        "unsupported FLE blob subtype: 236",
+        "unsupported FLE blob subtype: 237",
+        "unsupported FLE blob subtype: 238",
+        "unsupported FLE blob subtype: 239",
+        "unsupported FLE blob subtype: 240",
+        "unsupported FLE blob subtype: 241",
+        "unsupported FLE blob subtype: 242",
+        "unsupported FLE blob subtype: 243",
+        "unsupported FLE blob subtype: 244",
+        "unsupported FLE blob subtype: 245",
+        "unsupported FLE blob subtype: 246",
+        "unsupported FLE blob subtype: 247",
+        "unsupported FLE blob subtype: 248",
+        "unsupported FLE blob subtype: 249",
+        "unsupported FLE blob subtype: 250",
+        "unsupported FLE blob subtype: 251",
+        "unsupported FLE blob subtype: 252",
+        "unsupported FLE blob subtype: 253",
+        "unsupported FLE blob subtype: 254",
+        "unsupported FLE blob subtype: 255"
+      ],
+      "rows": [
+        {
+          "firstByte": 0,
+          "outcome": "ERROR",
+          "inputSha256": "a093f81eb6fe3be810f49e2431a44b5d534898430d4de0f1a1ea5a2f76bbc2c8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 0"
+        },
+        {
+          "firstByte": 1,
+          "outcome": "ERROR",
+          "inputSha256": "6027ef268e26d8b3b058f5739c0748d09df0252cc1a0b3b9368dffee6c2e01f3",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 2,
+          "outcome": "ERROR",
+          "inputSha256": "9aca723a287f9e6cab47971d1980bc7e34b369584d4433bdbad7d14846b3e1f5",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 3,
+          "outcome": "ERROR",
+          "inputSha256": "d6bc7b3e93dfcd07977728aeabe2b7857b1d04ab5a82dc8b0f1bb70180f0b148",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 3"
+        },
+        {
+          "firstByte": 4,
+          "outcome": "ERROR",
+          "inputSha256": "2ea2684ac4cddb7f73828b498685d784e87b5bf307ab5ef62a0e31d35c0880eb",
+          "outputSha256": null,
+          "detail": "FLE2InsertUpdatePayload_parse got invalid BSON"
+        },
+        {
+          "firstByte": 5,
+          "outcome": "ERROR",
+          "inputSha256": "c6d3a3445cd09ca9977bfb96f70c2e5384b47df7faa4e099bf7406a1c94cec8f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 5"
+        },
+        {
+          "firstByte": 6,
+          "outcome": "ERROR",
+          "inputSha256": "c2a07d560eb7570c26f3fa20c2552663e1772fd92c5251510c27cca7f617cf97",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 7,
+          "outcome": "ERROR",
+          "inputSha256": "9afee5a760917b1bf38b6393d56dabdd12f9c2f726a7e921a93e84613e0208e7",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 8,
+          "outcome": "ERROR",
+          "inputSha256": "74d57b7e8586ca2a43eb20ea3c83d12bc02786e8c9e5dc3f7092faf7224e120f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 8"
+        },
+        {
+          "firstByte": 9,
+          "outcome": "ERROR",
+          "inputSha256": "3b2182e631e5c4fd01bc80618dea3962db597fdcc1312d841bd26bc0361ddb68",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 10,
+          "outcome": "ERROR",
+          "inputSha256": "890e1e2b0fb071ca564f39b865a50d7756262bbdd4b8be49e1cadf9e97d8e6ed",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 10"
+        },
+        {
+          "firstByte": 11,
+          "outcome": "ERROR",
+          "inputSha256": "cdf44442e0d3ed07239500ba74ebe5b206f1bc88736f95bad048deb05f54e316",
+          "outputSha256": null,
+          "detail": "FLE2InsertUpdatePayloadV2_parse got invalid BSON"
+        },
+        {
+          "firstByte": 12,
+          "outcome": "ERROR",
+          "inputSha256": "2b04e1fbede2b6d8e2de6d1eca5e62f0500a16652f0ab8b06dae036dfd43a8eb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 12"
+        },
+        {
+          "firstByte": 13,
+          "outcome": "ERROR",
+          "inputSha256": "f8d2c14c4d341f2af9de56c308d583c3599dd8b262cda17bab1d1267162a113d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 13"
+        },
+        {
+          "firstByte": 14,
+          "outcome": "ERROR",
+          "inputSha256": "3696c1854f6a430705a76881b47befa12dff4adf550287eae870eb1f488aea69",
+          "outputSha256": null,
+          "detail": "Invalid payload size 78, smaller than minimum length 113"
+        },
+        {
+          "firstByte": 15,
+          "outcome": "ERROR",
+          "inputSha256": "e2896b3b398f369660d988802e4d07aa08fc5e79d6c46f5fb568192fcfcda449",
+          "outputSha256": null,
+          "detail": "Invalid payload size 77, smaller than minimum length 11345"
+        },
+        {
+          "firstByte": 16,
+          "outcome": "ERROR",
+          "inputSha256": "1a4c0b94a6f8d31c3e7a4803f8c045f5fcff0235906f06f3b0bee262c9805b20",
+          "outputSha256": null,
+          "detail": "not all keys requested were satisfied. Verify that key vault DB/collection name was correctly specified."
+        },
+        {
+          "firstByte": 17,
+          "outcome": "ERROR",
+          "inputSha256": "476b24eef4f85b37c24161afdcb1f68633dbf3a0d70aab27497eba62c09ee053",
+          "outputSha256": null,
+          "detail": "mc_FLE2IndexedEncryptedValueV2_parse for text type expected edge count to be at least substr_tag_count + suffix_count + 1, but: 3694859054 < 3474972566 + 175300"
+        },
+        {
+          "firstByte": 18,
+          "outcome": "ERROR",
+          "inputSha256": "33caf17ead94cf2785540610df29c87e8fc92dab468322aa7118374a098c928f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 18"
+        },
+        {
+          "firstByte": 19,
+          "outcome": "ERROR",
+          "inputSha256": "e25b200dab04380b536787504b3d8c1d599f97356ed8032789e404ccbe55fd7f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 19"
+        },
+        {
+          "firstByte": 20,
+          "outcome": "ERROR",
+          "inputSha256": "568e8aa0e6c3ec9a2e2fcb83cd5c8efe75d779a819a758326086f7fd688613b5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 20"
+        },
+        {
+          "firstByte": 21,
+          "outcome": "ERROR",
+          "inputSha256": "5bb50b2b96af554258a1ddf684fdcf6fa40e949fecf98de9e400f572c7cb671a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 21"
+        },
+        {
+          "firstByte": 22,
+          "outcome": "ERROR",
+          "inputSha256": "8ae00fdeac3f99a2d8b6db54601d99ebcc945b11090da8bf297ec539e9aeb3a5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 22"
+        },
+        {
+          "firstByte": 23,
+          "outcome": "ERROR",
+          "inputSha256": "51051b86db1597499cb7041a62076b412eccb8f60edb8981c197e98ddd73cbe3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 23"
+        },
+        {
+          "firstByte": 24,
+          "outcome": "ERROR",
+          "inputSha256": "faeaff1789e777b3923dec5a37c938998a10841c9bd3a1f96364e967537209a6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 24"
+        },
+        {
+          "firstByte": 25,
+          "outcome": "ERROR",
+          "inputSha256": "84c41571165befb2ff97c25dc899d89b0395d16af4082326aefdf8cbebda1e17",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 25"
+        },
+        {
+          "firstByte": 26,
+          "outcome": "ERROR",
+          "inputSha256": "c0d991b5d7d7c5cb384cf55015638f24a42a1054e90c0012edfa93ca165b37c3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 26"
+        },
+        {
+          "firstByte": 27,
+          "outcome": "ERROR",
+          "inputSha256": "e0f34dad0f8caabb65ea9738e4374f20a32498324d70af6db4f4c612dbf361c5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 27"
+        },
+        {
+          "firstByte": 28,
+          "outcome": "ERROR",
+          "inputSha256": "e64fbc5c6db3dbcce6cad214fc1ffe3260e4f8548c34f8cf9add94b57d5a7f6a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 28"
+        },
+        {
+          "firstByte": 29,
+          "outcome": "ERROR",
+          "inputSha256": "29f7551420d07435ff2ae7f8d905f69718e69bc2154e00efb4cf913003baf0d1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 29"
+        },
+        {
+          "firstByte": 30,
+          "outcome": "ERROR",
+          "inputSha256": "26cebb0fbf8ad08f10a31b3d010385b560bb8d52e3a00943d049430e19058d23",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 30"
+        },
+        {
+          "firstByte": 31,
+          "outcome": "ERROR",
+          "inputSha256": "3bd9c6f9ed70ddb2034bf11493ed0877538ee52f27522c8c11208078634f446c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 31"
+        },
+        {
+          "firstByte": 32,
+          "outcome": "ERROR",
+          "inputSha256": "3937120765d1e6622b1c3c63ce52c1506aac950dc7a3763e45b4b371549dfd65",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 32"
+        },
+        {
+          "firstByte": 33,
+          "outcome": "ERROR",
+          "inputSha256": "a68e96a42577c929bd370fb846d47c7a4260bb3803378ead6d11d8cf63076a8d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 33"
+        },
+        {
+          "firstByte": 34,
+          "outcome": "ERROR",
+          "inputSha256": "1f782e69d45a9055b2f04a107d2b012307d3585a26a34d9aafef0c2adf6c6514",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 34"
+        },
+        {
+          "firstByte": 35,
+          "outcome": "ERROR",
+          "inputSha256": "94e961bb9b3a1bc726d498a92d53771b90a61e69a9e7f3c3809c6f818215e1c5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 35"
+        },
+        {
+          "firstByte": 36,
+          "outcome": "ERROR",
+          "inputSha256": "8c6b2988df5dce5fad8f35e62eae01eb01af30856f9665a2799099eb7b633ffa",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 36"
+        },
+        {
+          "firstByte": 37,
+          "outcome": "ERROR",
+          "inputSha256": "0a7cfcaf73e2b8e759b278728da5bb1820e7ae59626a59f3fada3cb911a3715c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 37"
+        },
+        {
+          "firstByte": 38,
+          "outcome": "ERROR",
+          "inputSha256": "283a1cbdfc4671681e2f4187a0ca0452125c9fd8ab920cf4127618e2f47b42d3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 38"
+        },
+        {
+          "firstByte": 39,
+          "outcome": "ERROR",
+          "inputSha256": "8833f26cba0f6ea31dc073b02821448aa5de04a08c10c804d7ef803fdf36f8b1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 39"
+        },
+        {
+          "firstByte": 40,
+          "outcome": "ERROR",
+          "inputSha256": "5a29f658395561a224d5986032b5c213ae811ac57e653682833c5696fca830bc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 40"
+        },
+        {
+          "firstByte": 41,
+          "outcome": "ERROR",
+          "inputSha256": "64eadaf9304f6fb7ab805f283031bdf8aa15c421088b45c9387e00799f18851f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 41"
+        },
+        {
+          "firstByte": 42,
+          "outcome": "ERROR",
+          "inputSha256": "e64e294a60a632ee8bd90888818b606190a01970a5ad8c1bd8bb61ce9bd9329c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 42"
+        },
+        {
+          "firstByte": 43,
+          "outcome": "ERROR",
+          "inputSha256": "1907925ab066720e8a347fafe2d849a89ad38fa05e1d7cfae44a3ac4fbeec2cb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 43"
+        },
+        {
+          "firstByte": 44,
+          "outcome": "ERROR",
+          "inputSha256": "aee52e0a5d86efe6ffe1d9eb027e447a373503638f9043f0ede75f4e51e38320",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 44"
+        },
+        {
+          "firstByte": 45,
+          "outcome": "ERROR",
+          "inputSha256": "55f888147cce61c1caf91260a59a12ce871d7eac4b894f4259d8c3372a4ebf36",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 45"
+        },
+        {
+          "firstByte": 46,
+          "outcome": "ERROR",
+          "inputSha256": "df325fce06c60416077927222c3d17c6ba237c5bb4abbaa3bc4e0d0c1fa62f8f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 46"
+        },
+        {
+          "firstByte": 47,
+          "outcome": "ERROR",
+          "inputSha256": "43adb8408902f951d4fdb4374a02f0c3700555966d4a787dd273a38e63351f30",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 47"
+        },
+        {
+          "firstByte": 48,
+          "outcome": "ERROR",
+          "inputSha256": "04424e706cb298299889ecfcb3c5511e90da4aada0dfed65b1369deceb6ef370",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 48"
+        },
+        {
+          "firstByte": 49,
+          "outcome": "ERROR",
+          "inputSha256": "2799f64826a52bf7a0fa54495ac760573d04c6157bb070fe04471d6aea1b08d3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 49"
+        },
+        {
+          "firstByte": 50,
+          "outcome": "ERROR",
+          "inputSha256": "6a93c8270b1ea25bd21ef60402dbc78f42e7c126065ff44d85dfb1f138e3ced3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 50"
+        },
+        {
+          "firstByte": 51,
+          "outcome": "ERROR",
+          "inputSha256": "41db535b44ed875469fca449136170c6f0ff761f155d3701ab8a34293a7e7eb2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 51"
+        },
+        {
+          "firstByte": 52,
+          "outcome": "ERROR",
+          "inputSha256": "cc44fe9d7209d8fc8f142c6dd55fdd1f5597ddced8fa92d7550a76845762409e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 52"
+        },
+        {
+          "firstByte": 53,
+          "outcome": "ERROR",
+          "inputSha256": "1dcb4f22b2450ac8617dd8982cc6cc909e57a3744d4fd0cd1c0560ba38d5187a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 53"
+        },
+        {
+          "firstByte": 54,
+          "outcome": "ERROR",
+          "inputSha256": "d694aa02a3f5869ac3a793f4dee90c12a7c8531b9f1571963d09dc1ccfbbc9ad",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 54"
+        },
+        {
+          "firstByte": 55,
+          "outcome": "ERROR",
+          "inputSha256": "de62886d1064729559d5607d269b161b41707681a73db8eda447d5f4d3ab44f2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 55"
+        },
+        {
+          "firstByte": 56,
+          "outcome": "ERROR",
+          "inputSha256": "09dbba1de25c96941be286ef7324f3e0dd935c5e7789914d067994f66c6b099a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 56"
+        },
+        {
+          "firstByte": 57,
+          "outcome": "ERROR",
+          "inputSha256": "b52094a445f644b72860a39a7595df6d02cfa0db20ab45aa0f22ebd4c73f77c7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 57"
+        },
+        {
+          "firstByte": 58,
+          "outcome": "ERROR",
+          "inputSha256": "89005d5c2f221c8b09919c4a048c137cfc1dc820f66120158e05f62bcaed29ee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 58"
+        },
+        {
+          "firstByte": 59,
+          "outcome": "ERROR",
+          "inputSha256": "686e5c6f63a49e1651e7b792a753e6a56a9533afc57efa2d5e8acedb28a6a947",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 59"
+        },
+        {
+          "firstByte": 60,
+          "outcome": "ERROR",
+          "inputSha256": "4cf3d840c6ee4368cf448a83effb1b2af65b5bd2d70619a80fa28c55fdb14637",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 60"
+        },
+        {
+          "firstByte": 61,
+          "outcome": "ERROR",
+          "inputSha256": "971fce7699b5ec767a2ee20b57aa7f2ee3cb8cbcdb9437d5de92fa34a76956b0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 61"
+        },
+        {
+          "firstByte": 62,
+          "outcome": "ERROR",
+          "inputSha256": "961ee9f41e793f8b158f24ed31ed5db4bc1c5ba8e8fef9b457c9fe94e699b1de",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 62"
+        },
+        {
+          "firstByte": 63,
+          "outcome": "ERROR",
+          "inputSha256": "7b2082ceef8bfc3b5b10af39afada644ca7f6b8005512ccf80543864b24ed031",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 63"
+        },
+        {
+          "firstByte": 64,
+          "outcome": "ERROR",
+          "inputSha256": "d9c4619f6740a578cab821292fd659257d252c693c77f3c982b492910ffedea4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 64"
+        },
+        {
+          "firstByte": 65,
+          "outcome": "ERROR",
+          "inputSha256": "207a7307fe25b44dad0f2edeaedd62775fc8c7497905f38e2ffa419d4d2fc442",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 65"
+        },
+        {
+          "firstByte": 66,
+          "outcome": "ERROR",
+          "inputSha256": "7c31ecf205016fab6ef6dfd879eb72089e661f70e6cbc8fbc2a93aa7517f4e48",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 66"
+        },
+        {
+          "firstByte": 67,
+          "outcome": "ERROR",
+          "inputSha256": "a2ba236fd033408e1f05dee8036771527ee2449738a89427e8722cf4576f7c88",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 67"
+        },
+        {
+          "firstByte": 68,
+          "outcome": "ERROR",
+          "inputSha256": "61603879ccb22384beff45933b70c4062983c8f333fc56f3f11e1ff5316fefb3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 68"
+        },
+        {
+          "firstByte": 69,
+          "outcome": "ERROR",
+          "inputSha256": "5795960f3f2afaa1463f2293a600a84594d6f720145935c61311fa2e610b78d7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 69"
+        },
+        {
+          "firstByte": 70,
+          "outcome": "ERROR",
+          "inputSha256": "d4c8bf9a09ab5aec89cbbafdaf87187d95ee1bf9f51996dededc9b077bc52f45",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 70"
+        },
+        {
+          "firstByte": 71,
+          "outcome": "ERROR",
+          "inputSha256": "5ae5fcb0568713e95f208d8a95e18f292b3a617daf16c8fa546afce482932507",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 71"
+        },
+        {
+          "firstByte": 72,
+          "outcome": "ERROR",
+          "inputSha256": "078c0e4c72864f4af9e6b30a405dd3578b193302624b957b813b462aae41dcd8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 72"
+        },
+        {
+          "firstByte": 73,
+          "outcome": "ERROR",
+          "inputSha256": "4193e120dc11414e9ae665f9452b76311bab3ec0cfa031425b4a7ba4e71adf32",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 73"
+        },
+        {
+          "firstByte": 74,
+          "outcome": "ERROR",
+          "inputSha256": "dcc76574854df8d5fafa8bb6aa8801497140fabb3671c8eb5626009f8eaebaee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 74"
+        },
+        {
+          "firstByte": 75,
+          "outcome": "ERROR",
+          "inputSha256": "282cebf429911f6bd4538b25549338ccad9979962bb92068aa995084bfcff86a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 75"
+        },
+        {
+          "firstByte": 76,
+          "outcome": "ERROR",
+          "inputSha256": "598078eab92975323e058aee7ed3db1dad9b9a2a1e5dd25fec8d9698bcb3a132",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 76"
+        },
+        {
+          "firstByte": 77,
+          "outcome": "ERROR",
+          "inputSha256": "5adb3b5336f74400f759c4491ccf9ef205735f4fa4ffff417277c1f6ac691146",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 77"
+        },
+        {
+          "firstByte": 78,
+          "outcome": "ERROR",
+          "inputSha256": "c104ec09f666bd1c45f27c2890da0cbcc1c2c058c2cee3ae21d336811837c37d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 78"
+        },
+        {
+          "firstByte": 79,
+          "outcome": "ERROR",
+          "inputSha256": "233470273494dbd397cec8f2b4746901eeea6a42c2fd798b00e92a61baf81fa2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 79"
+        },
+        {
+          "firstByte": 80,
+          "outcome": "ERROR",
+          "inputSha256": "fbf7dedfc7e6361c5555e9cd25f3cdd02675b81fa9939363ca511d0caaaf5483",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 80"
+        },
+        {
+          "firstByte": 81,
+          "outcome": "ERROR",
+          "inputSha256": "5816ac6946a4e808bbf85dd7ebc856cf4773003da0f5b9d2e0e9586e784ab411",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 81"
+        },
+        {
+          "firstByte": 82,
+          "outcome": "ERROR",
+          "inputSha256": "825ba54c009c291c709c51f53ffd4ab03b771ad50e597a3e61eec6123f98cca6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 82"
+        },
+        {
+          "firstByte": 83,
+          "outcome": "ERROR",
+          "inputSha256": "df3f7c95cc04715caba6ff2e522fe8ef5d46f954381fc6829636f9cf56605a01",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 83"
+        },
+        {
+          "firstByte": 84,
+          "outcome": "ERROR",
+          "inputSha256": "069abde56aac8e1e66e38b98394144970857b9040fb446a8775c17b1e2a00ce9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 84"
+        },
+        {
+          "firstByte": 85,
+          "outcome": "ERROR",
+          "inputSha256": "27310c0cdf28c7883ac38b8483d186ac8dd3914925f2ed2c5425f82de7697967",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 85"
+        },
+        {
+          "firstByte": 86,
+          "outcome": "ERROR",
+          "inputSha256": "21aee12e062b7a7147ba1d56cc47cd999642f4ecd8d09a181062fd4a4acc67d3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 86"
+        },
+        {
+          "firstByte": 87,
+          "outcome": "ERROR",
+          "inputSha256": "68442943139224cd2b320d65f1227f4545cb2e4e3c81c6bdc02df4d3f0b2c565",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 87"
+        },
+        {
+          "firstByte": 88,
+          "outcome": "ERROR",
+          "inputSha256": "5f44828dce165fb3cc4436fff45e0366af7e72aafbdd706d472c46edc8aba16f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 88"
+        },
+        {
+          "firstByte": 89,
+          "outcome": "ERROR",
+          "inputSha256": "be59792be44b478ba2d59fe13ac562281b0c8f37e0b778e4e46e0dfc5933cb0d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 89"
+        },
+        {
+          "firstByte": 90,
+          "outcome": "ERROR",
+          "inputSha256": "fbd5d082a22a00ed49d51f8b020df3575a2ac1cee5c45e6ef6c39fe80385ab5d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 90"
+        },
+        {
+          "firstByte": 91,
+          "outcome": "ERROR",
+          "inputSha256": "38197558f1348bf14834eceaff6a83cf12316589a7308f10471c612f81a49f2e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 91"
+        },
+        {
+          "firstByte": 92,
+          "outcome": "ERROR",
+          "inputSha256": "ba99bec598da2a8113e34328c2ec659d9df0f90b629cbc4543c6b657e1736776",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 92"
+        },
+        {
+          "firstByte": 93,
+          "outcome": "ERROR",
+          "inputSha256": "6a31d24f51b2ab5de0489d0e166a8b2d0b97cd3f3a02816ced5ca48357fd7afe",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 93"
+        },
+        {
+          "firstByte": 94,
+          "outcome": "ERROR",
+          "inputSha256": "938ec7e3e8c05e992eca9bbf56f39cc90264cac297c216c08b0139d03674883c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 94"
+        },
+        {
+          "firstByte": 95,
+          "outcome": "ERROR",
+          "inputSha256": "e8868bac87c87ecbed8d18067daa7f4120ed0a78ea87446c84f33cffe3ba1242",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 95"
+        },
+        {
+          "firstByte": 96,
+          "outcome": "ERROR",
+          "inputSha256": "f94b94e7244cfb9265287ee46f600aec934ef51861614c8f163a057b65e06927",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 96"
+        },
+        {
+          "firstByte": 97,
+          "outcome": "ERROR",
+          "inputSha256": "6aa82d920f6ea5b7c22f2d25412bcfb9099ca3c13af37e364b51a05c31a25147",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 97"
+        },
+        {
+          "firstByte": 98,
+          "outcome": "ERROR",
+          "inputSha256": "29b7c09a29de54cf8b1b66a2e53dcf2c23c46795b4b2b734f383be47dc5d104a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 98"
+        },
+        {
+          "firstByte": 99,
+          "outcome": "ERROR",
+          "inputSha256": "7981d2aa6a7517ad75b2825f12ace0f2cd56b91a67e5dc4459f6e9a008e2e482",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 99"
+        },
+        {
+          "firstByte": 100,
+          "outcome": "ERROR",
+          "inputSha256": "64918031ec289af5efea19d81c3842fea27b219bbd448fea2b2dadd92c108bdd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 100"
+        },
+        {
+          "firstByte": 101,
+          "outcome": "ERROR",
+          "inputSha256": "2dd08c2011649016bc8c1f520a9cd8842c202ad83767ab4487b8eb66acff3598",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 101"
+        },
+        {
+          "firstByte": 102,
+          "outcome": "ERROR",
+          "inputSha256": "d3220b51db1bdb22b30fa6812cc928d326ffd568cfa68261ac1431158844f359",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 102"
+        },
+        {
+          "firstByte": 103,
+          "outcome": "ERROR",
+          "inputSha256": "9cfea46bb4a1a17fd45c72f445441eaeb2415db66446569a634c134dc69a8801",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 103"
+        },
+        {
+          "firstByte": 104,
+          "outcome": "ERROR",
+          "inputSha256": "6a3587ea4ace7e73ce1a41b7344243a11265bdbcade0de006a8b3b1e4e09fa1a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 104"
+        },
+        {
+          "firstByte": 105,
+          "outcome": "ERROR",
+          "inputSha256": "4b56885a00e1bc5b7e490b6b075c181113d1be6d83bc420f99bc1cd672f8f5a8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 105"
+        },
+        {
+          "firstByte": 106,
+          "outcome": "ERROR",
+          "inputSha256": "9138cb98aa8b29bb9bb9b5c0ba3da582f2927e8237000e536bda957668d92078",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 106"
+        },
+        {
+          "firstByte": 107,
+          "outcome": "ERROR",
+          "inputSha256": "a2c6069e8473846188f96d95af6118b1293b40380db6eef38223e7aad74b9e1c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 107"
+        },
+        {
+          "firstByte": 108,
+          "outcome": "ERROR",
+          "inputSha256": "b75b25335a13f339a6b99d28d50a90f878f05b25b6fca31c2777e41d72ec0770",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 108"
+        },
+        {
+          "firstByte": 109,
+          "outcome": "ERROR",
+          "inputSha256": "e22470160faaeca62b5470babbf61558f1826f5f17fb797c1dfa084e9c05dd8f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 109"
+        },
+        {
+          "firstByte": 110,
+          "outcome": "ERROR",
+          "inputSha256": "68c7ef5957400a29aa2d1e53a661fe2b4f0272d317232cd3a90eafc57ef5132e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 110"
+        },
+        {
+          "firstByte": 111,
+          "outcome": "ERROR",
+          "inputSha256": "bc0552f13697327b943d2fe9c1e6bb8732119866a8190d22318f1a68c323fb48",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 111"
+        },
+        {
+          "firstByte": 112,
+          "outcome": "ERROR",
+          "inputSha256": "71b9e4426dd6aef4cca251f70b61ddf1256d9096323930830af5aeac5b8b4d74",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 112"
+        },
+        {
+          "firstByte": 113,
+          "outcome": "ERROR",
+          "inputSha256": "51d15439ea3276ea379add89802ae923d17dcf00dbc0742b8c5a67f61f6642af",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 113"
+        },
+        {
+          "firstByte": 114,
+          "outcome": "ERROR",
+          "inputSha256": "4f829dddfa14c17c5e8090b30bd2f7e62d5042650082b2b66d1a13a5cdb8060d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 114"
+        },
+        {
+          "firstByte": 115,
+          "outcome": "ERROR",
+          "inputSha256": "eba803228e548bffb801c01f4ffd24f5ca2e981c8804317b4805214720e7cd6d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 115"
+        },
+        {
+          "firstByte": 116,
+          "outcome": "ERROR",
+          "inputSha256": "74f961d2b4c35b7c4eca817ad03fc063665e4b7585ca7d4eec67b90c99705e25",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 116"
+        },
+        {
+          "firstByte": 117,
+          "outcome": "ERROR",
+          "inputSha256": "6d1119f2ec5ade422a5ed87e734f663df043cf016d8694ece7ef64ee6fa5cdda",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 117"
+        },
+        {
+          "firstByte": 118,
+          "outcome": "ERROR",
+          "inputSha256": "3aad9c4c0e8493f85a672ed0f540a000b8412d9bdead72ead2649c737473f4c5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 118"
+        },
+        {
+          "firstByte": 119,
+          "outcome": "ERROR",
+          "inputSha256": "437ae44971c8e608fee732fd797ee06cdd51f5ced92a11a573f691886508b8ee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 119"
+        },
+        {
+          "firstByte": 120,
+          "outcome": "ERROR",
+          "inputSha256": "0ad2b2356be70b237337227249a168e23af3fcf6ac13e3486c2b744cfb6c295f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 120"
+        },
+        {
+          "firstByte": 121,
+          "outcome": "ERROR",
+          "inputSha256": "65d1d7bd2ab1a11b50db800fb8c5cf18dcb3e0650163635e81a4a8856cb3ff59",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 121"
+        },
+        {
+          "firstByte": 122,
+          "outcome": "ERROR",
+          "inputSha256": "3c28ced9177c98d739804fdd164087c4c25aa138b579ce2ed9b1550dfe38d20c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 122"
+        },
+        {
+          "firstByte": 123,
+          "outcome": "ERROR",
+          "inputSha256": "315c48e4fda4e775424a0ac50484db18a948552025baf7da9ab479f718dcf6a9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 123"
+        },
+        {
+          "firstByte": 124,
+          "outcome": "ERROR",
+          "inputSha256": "78614faac85f0a79ad407097cff2efe8edb7ec0bc792793c1d72c3014a87da84",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 124"
+        },
+        {
+          "firstByte": 125,
+          "outcome": "ERROR",
+          "inputSha256": "a8324fc6246af88b6b42cb3d699045b55b2bc43d81cae233caf7e7f386e3bdb2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 125"
+        },
+        {
+          "firstByte": 126,
+          "outcome": "ERROR",
+          "inputSha256": "caf71b3c9e5d2b8e4121ad0acda140e1adaefcf77a3e245931d1af5711aa9430",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 126"
+        },
+        {
+          "firstByte": 127,
+          "outcome": "ERROR",
+          "inputSha256": "13e3364e1b975dd659883de0e2903a925cdc6f36708e72ff2bc5fd6f730dd9fb",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 127"
+        },
+        {
+          "firstByte": 128,
+          "outcome": "ERROR",
+          "inputSha256": "00ba5b277d1b95e4dabe1f71e4ed59d091702d47a679087a9b4a373040997e29",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 128"
+        },
+        {
+          "firstByte": 129,
+          "outcome": "ERROR",
+          "inputSha256": "17cbdc56e4449c3dd8058afa599fe797e4c36e261ef1762abd8fb82c2a1d96e1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 129"
+        },
+        {
+          "firstByte": 130,
+          "outcome": "ERROR",
+          "inputSha256": "a69047054b355d599005c8e86383b61e90023660cfce2e18bbb2966d9603d307",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 130"
+        },
+        {
+          "firstByte": 131,
+          "outcome": "ERROR",
+          "inputSha256": "43a62e10a84a9c70ce2af5f79ab3b30d9173a15bd031781eb5bc500fefdaa93d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 131"
+        },
+        {
+          "firstByte": 132,
+          "outcome": "ERROR",
+          "inputSha256": "75ba60dd8bc72fc2160af5ff5e1f02cadce688b6748ec8c71f03aab9549ff6da",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 132"
+        },
+        {
+          "firstByte": 133,
+          "outcome": "ERROR",
+          "inputSha256": "13a0fb8693ba907949dc896060b013d797b37e6fe1a57b247410ddfa36aab039",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 133"
+        },
+        {
+          "firstByte": 134,
+          "outcome": "ERROR",
+          "inputSha256": "bc3be643845f6a728efac3e77df539a1ca9c625f20c7bded0851c000d9d01667",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 134"
+        },
+        {
+          "firstByte": 135,
+          "outcome": "ERROR",
+          "inputSha256": "c72256f43bb433d94a7f0b197870a48d8d60dd9061376bb1ce42dd4e2d3626c6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 135"
+        },
+        {
+          "firstByte": 136,
+          "outcome": "ERROR",
+          "inputSha256": "85da86dc9846aa9269b21ef00e7927f8e17124fc160800eb04f02a318616b7b6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 136"
+        },
+        {
+          "firstByte": 137,
+          "outcome": "ERROR",
+          "inputSha256": "886f8f298d60bfe0aeb4d4725d125efd77cdd8297d4dd921fbc216d7018cc9bf",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 137"
+        },
+        {
+          "firstByte": 138,
+          "outcome": "ERROR",
+          "inputSha256": "f320bf726fd4ff3fd6386b6c278d0c734a8e50b50c781009df1982e5e58f1592",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 138"
+        },
+        {
+          "firstByte": 139,
+          "outcome": "ERROR",
+          "inputSha256": "1cde4da72e01cb4db5bf754875e08bcec0d7c35fef1c3d200b44b9fdbc375ed4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 139"
+        },
+        {
+          "firstByte": 140,
+          "outcome": "ERROR",
+          "inputSha256": "be550000106036c537ac15cfbc44654b437c62f7139a3a3df48ff0dfef7947ea",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 140"
+        },
+        {
+          "firstByte": 141,
+          "outcome": "ERROR",
+          "inputSha256": "e20aeb7beb54dd08540a13fbe173d6aca11db6c42b2ffa5ed13698d5f995c893",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 141"
+        },
+        {
+          "firstByte": 142,
+          "outcome": "ERROR",
+          "inputSha256": "b8be691f8d182d3c263ea5f1dd3d38c34147c13245f76c4fdb166468cb81a0b5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 142"
+        },
+        {
+          "firstByte": 143,
+          "outcome": "ERROR",
+          "inputSha256": "8c04f48ee8e2693bd948d1a1dc1fd963e0fe801ba78a5cc96ebca6e9b3f963ee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 143"
+        },
+        {
+          "firstByte": 144,
+          "outcome": "ERROR",
+          "inputSha256": "07877b6f8019d2fccc337219ec29178895134cf332f2d6c07745b161010c977c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 144"
+        },
+        {
+          "firstByte": 145,
+          "outcome": "ERROR",
+          "inputSha256": "83bc071e58c3ebf3ae8e18fca5520477118184a097ab4ade2cf1594ee3fc0f08",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 145"
+        },
+        {
+          "firstByte": 146,
+          "outcome": "ERROR",
+          "inputSha256": "a2cf1486137c9559b3ebeb509b4908ba2ff814125e99efd66558829467eb932c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 146"
+        },
+        {
+          "firstByte": 147,
+          "outcome": "ERROR",
+          "inputSha256": "186c82a388e4d756ecaa5efc2faa7499c06278d48cad8be40fce001bbc192784",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 147"
+        },
+        {
+          "firstByte": 148,
+          "outcome": "ERROR",
+          "inputSha256": "495dfc30d082fbacca4d06a55c6d1870a0d00a059c12e4460b84c0160e09a3c3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 148"
+        },
+        {
+          "firstByte": 149,
+          "outcome": "ERROR",
+          "inputSha256": "56491302f88d2d3af58c8596e46cbe4d637661206dc06951a969cf9afbfdfcd2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 149"
+        },
+        {
+          "firstByte": 150,
+          "outcome": "ERROR",
+          "inputSha256": "55eec6001b403280460ca65353d7099d25820a0ddda597fe804e6db9b725b3a2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 150"
+        },
+        {
+          "firstByte": 151,
+          "outcome": "ERROR",
+          "inputSha256": "ed37675e0fd2b03dcc611e29747691a3a0052c95b844709b9418f12f04641217",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 151"
+        },
+        {
+          "firstByte": 152,
+          "outcome": "ERROR",
+          "inputSha256": "3ae681eabccfff1e04ce1dabf3b96c35f6781c7cc2d82a490852d0c945636e7c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 152"
+        },
+        {
+          "firstByte": 153,
+          "outcome": "ERROR",
+          "inputSha256": "f089b62d26afd2c79436f34c94f6d0b786a63bb230f6744fc75950ae512c9014",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 153"
+        },
+        {
+          "firstByte": 154,
+          "outcome": "ERROR",
+          "inputSha256": "b2e3657eb09e88f48e5ba21cd3df31ea303b2101f57f8d02aae976d096ec568e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 154"
+        },
+        {
+          "firstByte": 155,
+          "outcome": "ERROR",
+          "inputSha256": "69716da98693cf8e9b47152e7983781f454fadb7066c3ea883da5259ee05591a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 155"
+        },
+        {
+          "firstByte": 156,
+          "outcome": "ERROR",
+          "inputSha256": "3b9d057f7e6c9286be8486b1083050f75265f673a61c755c70b2bb0bd0b2f9fc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 156"
+        },
+        {
+          "firstByte": 157,
+          "outcome": "ERROR",
+          "inputSha256": "4b372817eae309d4ff90e16d1e2f74cf29424bb9b9be581799f1f8b6023c6dc5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 157"
+        },
+        {
+          "firstByte": 158,
+          "outcome": "ERROR",
+          "inputSha256": "e16a398f59dac3335536885d4281bace7507aa485ffdc279439ab7632f5d57bf",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 158"
+        },
+        {
+          "firstByte": 159,
+          "outcome": "ERROR",
+          "inputSha256": "25eda0af6c7d26eb8f336aa2f1f4da6714239a1d984121323d2f2737cd7cbc81",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 159"
+        },
+        {
+          "firstByte": 160,
+          "outcome": "ERROR",
+          "inputSha256": "710e22920f5c14ecdca12b42e4dfe9d51f4984996ff2a5bda5e56d14388e4549",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 160"
+        },
+        {
+          "firstByte": 161,
+          "outcome": "ERROR",
+          "inputSha256": "3712a28b091f546fb7f9edeb97c426ff6d727f4a6ded1f65122db13c7deac800",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 161"
+        },
+        {
+          "firstByte": 162,
+          "outcome": "ERROR",
+          "inputSha256": "fcc90ec29640fc68e1dd1648f7a0f201939567a9e24ae7b56769bb6374a7ac9e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 162"
+        },
+        {
+          "firstByte": 163,
+          "outcome": "ERROR",
+          "inputSha256": "db40b30e94f42424fa564d4195e185df6233a719d679439712d3dbbab738941e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 163"
+        },
+        {
+          "firstByte": 164,
+          "outcome": "ERROR",
+          "inputSha256": "3f2bc3e0a70081594ca954306d7754423779896586c01b021803b50925492349",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 164"
+        },
+        {
+          "firstByte": 165,
+          "outcome": "ERROR",
+          "inputSha256": "819626e0322323404ecafc03d5dde6fbe297992244e8ff955411ccd98e90c191",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 165"
+        },
+        {
+          "firstByte": 166,
+          "outcome": "ERROR",
+          "inputSha256": "bf41ea3e2524794ec314c81f3c088ca73abc5dfab02a859908678cdedabf02a5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 166"
+        },
+        {
+          "firstByte": 167,
+          "outcome": "ERROR",
+          "inputSha256": "af296e40c92cd6a548ac249c3602cacf2e6af930c1ccee09a17b5dc6496aa0ef",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 167"
+        },
+        {
+          "firstByte": 168,
+          "outcome": "ERROR",
+          "inputSha256": "ce2431241379825f996af28fa68403c2e82ae9cbfe48ef21e4343e7eeb12e6cc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 168"
+        },
+        {
+          "firstByte": 169,
+          "outcome": "ERROR",
+          "inputSha256": "69802768d1b53fc87e9e9b6e1034ba0aedbfa4eb63c92d4acc2cc4bdc1a44448",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 169"
+        },
+        {
+          "firstByte": 170,
+          "outcome": "ERROR",
+          "inputSha256": "ddf146e90422da016c51f98823e356ac0e73928182b2a3f6ef20427652c55960",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 170"
+        },
+        {
+          "firstByte": 171,
+          "outcome": "ERROR",
+          "inputSha256": "e40ee406eccc1b4ef3f673c9c0b7f0ed3d85e886a3be900219ee1615e878525a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 171"
+        },
+        {
+          "firstByte": 172,
+          "outcome": "ERROR",
+          "inputSha256": "bc3c74042836e67f546d8cbb2954dc5305518c05609260c34af106f567817782",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 172"
+        },
+        {
+          "firstByte": 173,
+          "outcome": "ERROR",
+          "inputSha256": "b237c0d47baef6ecd5b86e47b091b0dc48389a01dbecc0e7d4c0e193b2cf39ce",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 173"
+        },
+        {
+          "firstByte": 174,
+          "outcome": "ERROR",
+          "inputSha256": "1e09038e41df32d8b10fd3a133988a2d82a5d245e3da7766ec432efdb90e97d0",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 174"
+        },
+        {
+          "firstByte": 175,
+          "outcome": "ERROR",
+          "inputSha256": "9903c401a7db00124e741ea387e0c2f2dad63bc4dbbe7ccd7806d9c60d627406",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 175"
+        },
+        {
+          "firstByte": 176,
+          "outcome": "ERROR",
+          "inputSha256": "7f5f59494de7a5f5d482eb4d0d412074f3ae218d1a869c9bbfe0f382637deaee",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 176"
+        },
+        {
+          "firstByte": 177,
+          "outcome": "ERROR",
+          "inputSha256": "93e9c67faecb8c6cc4d07973fc98bd0daec69b2f744f4fdf8d5ff84da9c38f35",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 177"
+        },
+        {
+          "firstByte": 178,
+          "outcome": "ERROR",
+          "inputSha256": "9841791fe37f45a0150aa1b94145039fa5b801104e4883c3d0048e0139afb06c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 178"
+        },
+        {
+          "firstByte": 179,
+          "outcome": "ERROR",
+          "inputSha256": "6614d69527bb677d5002d7f22f4719951c2068ed161f8102986e1986ea80d8e6",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 179"
+        },
+        {
+          "firstByte": 180,
+          "outcome": "ERROR",
+          "inputSha256": "8fb2ea18c58464b4f643b5854aa79f8834ba04c2b0de536b501bbd467251f3a2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 180"
+        },
+        {
+          "firstByte": 181,
+          "outcome": "ERROR",
+          "inputSha256": "122c482280f28f2ac66b69ec74954ebcaba15432ab1917f74f8866195f5b7b84",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 181"
+        },
+        {
+          "firstByte": 182,
+          "outcome": "ERROR",
+          "inputSha256": "9d06c07abccf2ad3d98ea12ecd2c394865a7267d25eac4f51a44a08bff76dc69",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 182"
+        },
+        {
+          "firstByte": 183,
+          "outcome": "ERROR",
+          "inputSha256": "28acf3cff3243ba57ebcd3e493e7cb3c694d8f90ce38715841c35155e2213c9d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 183"
+        },
+        {
+          "firstByte": 184,
+          "outcome": "ERROR",
+          "inputSha256": "354a45d29fac4de709ef6007336839fa5510b3ca079cbcfed8db929a0aa122b2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 184"
+        },
+        {
+          "firstByte": 185,
+          "outcome": "ERROR",
+          "inputSha256": "75d75758995dd8f73dc8da03fac8809bde625efb06ae3de4e9ef13bb80068c55",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 185"
+        },
+        {
+          "firstByte": 186,
+          "outcome": "ERROR",
+          "inputSha256": "7fa5c36b4b34ae6068c43f94bb296d0013b8eb1eb950199d1c495b69712eb09d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 186"
+        },
+        {
+          "firstByte": 187,
+          "outcome": "ERROR",
+          "inputSha256": "339f86276f43ba2d15bc9e6ace7473fbaff090096735db46be66ff2ffe847783",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 187"
+        },
+        {
+          "firstByte": 188,
+          "outcome": "ERROR",
+          "inputSha256": "e5ce24b44691a1469e2ede5f5b81a6b0d0061d999b28315119330faaa4055846",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 188"
+        },
+        {
+          "firstByte": 189,
+          "outcome": "ERROR",
+          "inputSha256": "41779dd7f85387061c299317e3948552c0e538292838ebcc10f52fe8f7d57f36",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 189"
+        },
+        {
+          "firstByte": 190,
+          "outcome": "ERROR",
+          "inputSha256": "49be42a6cbbd6b25e8d8bd0512403450ab4ae6599a40ea8e3d5d204880ad3ead",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 190"
+        },
+        {
+          "firstByte": 191,
+          "outcome": "ERROR",
+          "inputSha256": "92da3d779399a595ea5c8468158243bdf378ef0ffe6675f6f355aa256c393810",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 191"
+        },
+        {
+          "firstByte": 192,
+          "outcome": "ERROR",
+          "inputSha256": "41695239172bcb3311775fa472d708907bc431071d58b5ce88781a997555f72e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 192"
+        },
+        {
+          "firstByte": 193,
+          "outcome": "ERROR",
+          "inputSha256": "976973223e7538a8d056032207c0dc639812ea04fa8457cef20830db2c0deec4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 193"
+        },
+        {
+          "firstByte": 194,
+          "outcome": "ERROR",
+          "inputSha256": "5dccb19508762dff6166bd021bfb06d52accdbf8b632cccaf4a1062466dc2959",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 194"
+        },
+        {
+          "firstByte": 195,
+          "outcome": "ERROR",
+          "inputSha256": "fab04b57e26af116aa9b9b3915a2a2261fa07940d7774467c78003de02db3121",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 195"
+        },
+        {
+          "firstByte": 196,
+          "outcome": "ERROR",
+          "inputSha256": "aa4ec63ea92b13c728edb7742b1e1dfddef33b0f59b28deb11e21d9b24d24a72",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 196"
+        },
+        {
+          "firstByte": 197,
+          "outcome": "ERROR",
+          "inputSha256": "f08e7ce07a96e64f2253ead0782dbe293b720056a92191967a166ea83abf47a1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 197"
+        },
+        {
+          "firstByte": 198,
+          "outcome": "ERROR",
+          "inputSha256": "f5f98bce113b0063c8e2992a9c19cd57d48f865180b85e64a54c60295e02b592",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 198"
+        },
+        {
+          "firstByte": 199,
+          "outcome": "ERROR",
+          "inputSha256": "2210eb4f37e54bf1a4dda149faf36195cd49f9270fac34356c23e71f42f54d48",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 199"
+        },
+        {
+          "firstByte": 200,
+          "outcome": "ERROR",
+          "inputSha256": "5c7701e339e9b6b25a71f817dd94a1d141b5f1c2430142dd0806b85aa7c6eef7",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 200"
+        },
+        {
+          "firstByte": 201,
+          "outcome": "ERROR",
+          "inputSha256": "624dcf3d137a8899712b4ed05b690ffbd6067ea1248ae446cdbb6f1bd700114d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 201"
+        },
+        {
+          "firstByte": 202,
+          "outcome": "ERROR",
+          "inputSha256": "df1503788513c15a71e583e7dc20d2dcbe9f2cd448f4964a67084c589bbb5740",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 202"
+        },
+        {
+          "firstByte": 203,
+          "outcome": "ERROR",
+          "inputSha256": "65d1dad404842984551431dc2f92a686ee26f806ce80fe2cc68a87d17371aa89",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 203"
+        },
+        {
+          "firstByte": 204,
+          "outcome": "ERROR",
+          "inputSha256": "6584547e01aedbe8d5206718adf424aa12520af4e24565509e9ff33af73d3e8a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 204"
+        },
+        {
+          "firstByte": 205,
+          "outcome": "ERROR",
+          "inputSha256": "6a0ca97512e90565781ac48eb4dca71663a91f3f828d1ec0da3ed92d7fec6a13",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 205"
+        },
+        {
+          "firstByte": 206,
+          "outcome": "ERROR",
+          "inputSha256": "681c48413163c4af26a57bec39bbfd5e119817fd4e64e0080bed1b27b4ef84fc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 206"
+        },
+        {
+          "firstByte": 207,
+          "outcome": "ERROR",
+          "inputSha256": "b19b1b781ec9e6dd97578c241cb53f42ec4d47a04d86c207f629308f6cf2643a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 207"
+        },
+        {
+          "firstByte": 208,
+          "outcome": "ERROR",
+          "inputSha256": "ca8c48d569ef5aacbf95c04680559ce421ce219a5fbe234c33aac81e316daa36",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 208"
+        },
+        {
+          "firstByte": 209,
+          "outcome": "ERROR",
+          "inputSha256": "cddc4bf1fdc3c14385f7aab311546e19a3340395688d36242c22403242b64463",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 209"
+        },
+        {
+          "firstByte": 210,
+          "outcome": "ERROR",
+          "inputSha256": "bed409f6fbe5b5cefe91d1904ab01e37326a0482d8a083a62d7ba9355f721bf3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 210"
+        },
+        {
+          "firstByte": 211,
+          "outcome": "ERROR",
+          "inputSha256": "b4685fac4b98213f86155ab993d46fe0867ba5a132950b990c81690210d508a5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 211"
+        },
+        {
+          "firstByte": 212,
+          "outcome": "ERROR",
+          "inputSha256": "f7f177033699bb135191a9470354031953ea1586f513ca125eb3c1c68724838e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 212"
+        },
+        {
+          "firstByte": 213,
+          "outcome": "ERROR",
+          "inputSha256": "92bd31ee7eea909c789e40bca8acb1df6daa302060a473756d482025f5dc80c3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 213"
+        },
+        {
+          "firstByte": 214,
+          "outcome": "ERROR",
+          "inputSha256": "7407edb16785281277895a691cd732c6a3938d3beb4e69343f1f1e0cd161ffd9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 214"
+        },
+        {
+          "firstByte": 215,
+          "outcome": "ERROR",
+          "inputSha256": "d9ef64ecca8ca792eef7f32639ecf33fcd420d7a0568065319b5db6873423ae5",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 215"
+        },
+        {
+          "firstByte": 216,
+          "outcome": "ERROR",
+          "inputSha256": "214310b1238e0bad379a2e5cc328d8db2019dc88df53b93220010fbe8a608df2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 216"
+        },
+        {
+          "firstByte": 217,
+          "outcome": "ERROR",
+          "inputSha256": "12c21170e21a85399ae57125bb2674fced1cb2f63b14c8d226bf110785359000",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 217"
+        },
+        {
+          "firstByte": 218,
+          "outcome": "ERROR",
+          "inputSha256": "46b66ca04580e4c34dd670e570e1d932c111415ad4a2a3334108349ffddafdb4",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 218"
+        },
+        {
+          "firstByte": 219,
+          "outcome": "ERROR",
+          "inputSha256": "bfb70f2aed4b46dd554b1323915abc85dac40ef6427b7795d34b67c31c88208c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 219"
+        },
+        {
+          "firstByte": 220,
+          "outcome": "ERROR",
+          "inputSha256": "7d5a0389ac9822f43c175e91cc23c0e011348d30d8ec1a1c94e31b506e8e66dc",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 220"
+        },
+        {
+          "firstByte": 221,
+          "outcome": "ERROR",
+          "inputSha256": "04ab79a1634334e9056ec476c56988f2bacec83bfa6bc224e02b4d2a31a1849f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 221"
+        },
+        {
+          "firstByte": 222,
+          "outcome": "ERROR",
+          "inputSha256": "f05a7cf97cb405fbcbb2beb79700498718a9267030bba488f397ce8e1f2b860f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 222"
+        },
+        {
+          "firstByte": 223,
+          "outcome": "ERROR",
+          "inputSha256": "6a6e4e2c3e9600205d423a75426dadc6e6e0b08a464beddaf1560087e3e213b2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 223"
+        },
+        {
+          "firstByte": 224,
+          "outcome": "ERROR",
+          "inputSha256": "8ba34482b88b1d578003de43167f13d8a5697a926e562bc4da86cbe91211162a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 224"
+        },
+        {
+          "firstByte": 225,
+          "outcome": "ERROR",
+          "inputSha256": "c358619b94c3e073f9f8637c1996ddddc6fc678e37b51c89b24f2118dfce52f9",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 225"
+        },
+        {
+          "firstByte": 226,
+          "outcome": "ERROR",
+          "inputSha256": "72a59ec4a14b9e9017fafaeafc69eda6047d240703a23f243889fa3f64750a50",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 226"
+        },
+        {
+          "firstByte": 227,
+          "outcome": "ERROR",
+          "inputSha256": "41ad762bebaf20913b62b22eafaa0cc3aa0e75e576129ed0aaa94834200d3ac8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 227"
+        },
+        {
+          "firstByte": 228,
+          "outcome": "ERROR",
+          "inputSha256": "dbdcdc7497a8926919fd4973d64b36d0fd49cb6155dea1b3acd933a1bf9553f8",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 228"
+        },
+        {
+          "firstByte": 229,
+          "outcome": "ERROR",
+          "inputSha256": "23f1aa4cc770815f2f916bfc9d69150405dc8f0adc5807761f0b93c9a5f1a373",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 229"
+        },
+        {
+          "firstByte": 230,
+          "outcome": "ERROR",
+          "inputSha256": "377ae2f86f4a6246049864bb66f6711e88457b89db66bafd61608df3cf4acebd",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 230"
+        },
+        {
+          "firstByte": 231,
+          "outcome": "ERROR",
+          "inputSha256": "c3e8ad5c1599c7e1efcc37b0dcf244a6fa4c9e5103f532cd80f0803a39dea9c2",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 231"
+        },
+        {
+          "firstByte": 232,
+          "outcome": "ERROR",
+          "inputSha256": "bd350fa67d70279f64761072690a7fc0378b08e09f30020c9ca97aa4f35cd7b1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 232"
+        },
+        {
+          "firstByte": 233,
+          "outcome": "ERROR",
+          "inputSha256": "8b0abe38c0a60ecf2af29a1b1c47d9ffd5c15cfd68c0c396265a46033c1a8977",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 233"
+        },
+        {
+          "firstByte": 234,
+          "outcome": "ERROR",
+          "inputSha256": "40a0714551ff526cf1a7d598a0513d6867439092b9fdf83e415c19c22b1d2e5d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 234"
+        },
+        {
+          "firstByte": 235,
+          "outcome": "ERROR",
+          "inputSha256": "2b0c626c573f34ed9d715ad0da08520267a689ce5757ae363d1854d8f4f8dd06",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 235"
+        },
+        {
+          "firstByte": 236,
+          "outcome": "ERROR",
+          "inputSha256": "76c7942d4635c93fb7e8ea0a511c782e6d6b4cb2845ed91694926b59af0a308d",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 236"
+        },
+        {
+          "firstByte": 237,
+          "outcome": "ERROR",
+          "inputSha256": "d707eb1af3c2d04d7b58641ff2699be9314ee20e9818485ec9641720d2d83d2f",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 237"
+        },
+        {
+          "firstByte": 238,
+          "outcome": "ERROR",
+          "inputSha256": "c543ddc392e567bffbf4ab2b08cb800d8cb50fc533c8e049122feb126785a516",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 238"
+        },
+        {
+          "firstByte": 239,
+          "outcome": "ERROR",
+          "inputSha256": "bb14ddd14152635722666c794877f66454db28dbe2dd067c9b75d222b06c0063",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 239"
+        },
+        {
+          "firstByte": 240,
+          "outcome": "ERROR",
+          "inputSha256": "2ebb71d5048a651e60f579664830a4f4850c46e7bd962667815fd7290e272dec",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 240"
+        },
+        {
+          "firstByte": 241,
+          "outcome": "ERROR",
+          "inputSha256": "68ba4a93972cd92bb2d43b5b556fd1ed1486ab17006cb34150705f37addb2472",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 241"
+        },
+        {
+          "firstByte": 242,
+          "outcome": "ERROR",
+          "inputSha256": "ade2cdee83838ba461de14f06023c5d99cb3d4fe16008ef9fad8cd7038afa20e",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 242"
+        },
+        {
+          "firstByte": 243,
+          "outcome": "ERROR",
+          "inputSha256": "44a08db4ceab7f451751af0fb66e46f135885dd67ee7c71091df4cb773094ac3",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 243"
+        },
+        {
+          "firstByte": 244,
+          "outcome": "ERROR",
+          "inputSha256": "7e0775b182a91757f6f1146cb7b50d9bbf8c37ba15964fb4c1875b8a9a70fa7b",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 244"
+        },
+        {
+          "firstByte": 245,
+          "outcome": "ERROR",
+          "inputSha256": "54bdeeb9ba926f4242ef7e8d98bc0db01215ab3896b4659819fa316ad1512633",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 245"
+        },
+        {
+          "firstByte": 246,
+          "outcome": "ERROR",
+          "inputSha256": "405725ff09d977a127a8359d6178a96c4a0a18182766d797ceebfaec7b6578e1",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 246"
+        },
+        {
+          "firstByte": 247,
+          "outcome": "ERROR",
+          "inputSha256": "8c276f805a572f7f45ba35821fe94fa66b85b710c219891aad1d3fc756c6d01c",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 247"
+        },
+        {
+          "firstByte": 248,
+          "outcome": "ERROR",
+          "inputSha256": "15491a2c20aa44ade9a91e8d9ce86b62b5941c3c61def6abea6d778c0abb2f22",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 248"
+        },
+        {
+          "firstByte": 249,
+          "outcome": "ERROR",
+          "inputSha256": "8e18145b240b5bd30e195811a6f02386d60905f43c927d933bd43367cca006ed",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 249"
+        },
+        {
+          "firstByte": 250,
+          "outcome": "ERROR",
+          "inputSha256": "3c27f134891ba3f9dc4647a655a618b521609b42dd712ccd4fb8cb8f98530759",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 250"
+        },
+        {
+          "firstByte": 251,
+          "outcome": "ERROR",
+          "inputSha256": "3056d1562b8c27d44058c2a78ef357a723966c0e6ec258a86cf516fb7626dd06",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 251"
+        },
+        {
+          "firstByte": 252,
+          "outcome": "ERROR",
+          "inputSha256": "90c10b98748a8f1708835edf7272d4f2a2604b187ee540118d52385b4cda5f0a",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 252"
+        },
+        {
+          "firstByte": 253,
+          "outcome": "ERROR",
+          "inputSha256": "76651a0ccaf1288b31139b47e98d82c104c5391b41c5a8aab98c629beaeef1ba",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 253"
+        },
+        {
+          "firstByte": 254,
+          "outcome": "ERROR",
+          "inputSha256": "2edeb58bbcf6d638ea4d88ff9c12c5f3475505c9ca16e1a642372f782ae17d67",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 254"
+        },
+        {
+          "firstByte": 255,
+          "outcome": "ERROR",
+          "inputSha256": "f59a9d38ffb65a489bc50b02b62b936f691ff485a77e81fbd377cc94a61db344",
+          "outputSha256": null,
+          "detail": "unsupported FLE blob subtype: 255"
+        }
+      ]
+    }
+  }
+}
