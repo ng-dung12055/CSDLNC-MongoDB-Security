@@ -629,3 +629,91 @@ Bổ sung §27 trước khi push (18/12/2026): trường hostname trong 6 tệp 
 - extension/e19/order-e6.json B166CAECD319D0C5
 - extension/e19/resources.json 274B8EEAE6AA8A45
 - extension/e19/view-guard.json BB78F38B6C2D721C
+
+## 28. Đợt 16 (19/12/2026): dọn bản nộp, sửa Bảng 5.7, nói rõ chỗ không tách được thứ tự khỏi máy, prompt V9
+
+- Chuyển BanMoi.docx/pdf (bản nhóm sửa tay và PDF V8 cũ) và BanMoi_v2.docx/pdf vào _luu_tru_claude/2026-12-19-ban-cu-truoc-nop/; chép thêm bản dựng 18/12 (BanMoi_ban_dung_V8_18-12.docx, 947A21C3CFF60EC9) để đối chiếu. Thư mục gốc chỉ còn v3 là bản báo cáo mới.
+- Bảng 5.7: chia lại độ rộng cột (1550, 1050, 1400, 1400, 1200, 1350, 1170), không còn từ bị ngắt giữa chừng.
+- 6.1.2, 6.4.2, Tính hợp lệ nội tại: nói rõ E19 chạy trên máy Ryzen còn E4, E6 trên máy i7, nên thay đổi ở H và ở p95 insert của P có thể do thứ tự chạy hoặc do khác máy.
+- Viết PROMPT_DOI_CHIEU_V9.md cho Codex và Antigravity.
+- Kiểm tra: 135 trang; 181 mục mục lục và danh mục đúng trang; validate.py PASSED; Microsoft Office Word lưu.
+
+Mã băm:
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.docx 40574820CDCF28B2
+- Bao_cao_CSDLNC_MongoDB_Security_BanMoi_v3.pdf 2853636C5D3A63E3
+- cong_cu/them_e19_vao_v3.py C0743DCFA66DCC3D
+- PROMPT_DOI_CHIEU_V9.md C36FC1CC3783CBE0
+- Ba tệp gốc NangCap, DinhDang, v3.0 không đổi (CF49C5795D1124FA, 1A2C6F0AD362CF1E, 9CC8DBF64073B415).
+
+## 29. Đợt 17 (19/12/2026): bản v4, nhóm P0 của yêu cầu biên tập theo đề cương CNTT004
+
+- Đo mới E20 (18/12/2026, 17:52 UTC, máy Ryzen 5 5500U). C5 dựng mới, áp ba validator bằng collMod: bsonType binData; encrypt: {}; encrypt kèm keyId, algorithm, bsonType. Chạy CTRL và WPM1, 2a, 2c, 3a, 3b, 3c, 4 bằng application_user và hr_manager, chỉ trên canary. Sau mỗi biến thể kiểm số document (10.000 → 10.000). Cuối lượt, validator được trả về như lúc seed. Docker Desktop do Claude bật và đã tắt sau lượt đo.
+- Dựng v4 từ v3 đã gộp run: `python -X utf8 cong_cu/sua_v3_thanh_v4.py <v3_merged.docx> <v4.docx>`. Thay đổi nội dung có Track Changes (tác giả Claude), thay đổi định dạng toàn văn không track. Cập nhật trường bằng `cong_cu/cap_nhat_muc_luc_v4.ps1`: tắt track khi cập nhật, xem ở chế độ Final, bật lại trước khi lưu, xuất PDF không markup.
+- Hình 5.2 vẽ lại bằng `cong_cu/ve_hinh_5_2.py` (E1-TK và E18).
+- Bảng 5.14 và 5.15 ở v3 thiếu trường SEQ nên không có trong danh mục bảng (ghi nhận ở §28 rằng đã có là sai); v4 đã thêm.
+- Chi tiết từng thay đổi, các chỗ [CẦN BỔ SUNG] và những gì chưa kiểm chứng nằm ở CHANGELOG_v4.md.
+- Kiểm tra: 133 trang A4; 184 mục mục lục và danh mục đúng trang; trích dẫn [1]–[67] khớp danh mục; validate.py XSD PASSED; Microsoft Office Word lưu.
+
+Mã băm:
+- Bao_cao_CSDLNC_MongoDB_Security_v4.docx 008753A9DA31F3C0
+- Bao_cao_CSDLNC_MongoDB_Security_v4.pdf B0AC88031061129F
+- cong_cu/sua_v3_thanh_v4.py 442B5AF49298A98A
+- cong_cu/ve_hinh_5_2.py 4B78C1EFA9532869
+- cong_cu/cap_nhat_muc_luc_v4.ps1 8AF99C5371A6696A
+- hinh_moi/hinh_5_2_chi_phi_theo_lop.png E46EFF0FCE8AA870
+- MongoDB/benchmark/scripts/extra/run-e20.mjs 4F6F4D9459F132BB
+- MongoDB/benchmark/extension/e20/encrypt-validator-probes.json DF2A241298C6E0C3
+- v3 (40574820CDCF28B2) và ba tệp gốc NangCap, DinhDang, v3.0 không đổi.
+
+## 30. Đợt 18 (19/12/2026): bản v4, nhóm P1
+
+- Dựng từ bản P0 trước khi Word cập nhật trường, qua ba bước:
+  1. `python -X utf8 cong_cu/sua_v4_p1.py <v4a.docx> <v4p1.docx>`: các mục P1.1–P1.7, có Track Changes, tác giả Claude.
+  2. `python -X utf8 cong_cu/can_cot_bang_v4.py <in> <out>`: cân lại cột 22 bảng, không track.
+  3. `cong_cu/cap_nhat_muc_luc_v4.ps1`: Word thật cập nhật trường và xuất PDF.
+- Đánh lại số 69 tài liệu tham khảo theo thứ tự trích dẫn lần đầu, không track. Bảng đổi số ở CHANGELOG_v4.md và `_luu_tru_claude/2026-12-19-v4-P1/doi_so_tltk_P1.json`.
+- Tính lại cỡ hiệu ứng vững cho Bảng 5.8 trên raw/ của E2. Không chạy lab và không bật Docker.
+- Vẽ lại Hình 2.1, 2.2, 3.1 ở 300 dpi; bỏ Hình 5.3. Ảnh và script cũ ở `_luu_tru_claude/2026-12-19-v4-P1-truoc/hinh_moi/`.
+- Kiểm tra:
+  - 136 trang A4; 184 mục mục lục và danh mục đúng trang;
+  - trích dẫn [1]–[69] khớp danh mục;
+  - bản không đánh số lại qua validate.py `--author Claude`;
+  - 275 chèn, 28 xóa, 80 revision; Microsoft Office Word lưu.
+- Bản P1 được chép vào `_luu_tru_claude/2026-12-19-v4-P1/`. Chi tiết ở CHANGELOG_v4.md.
+
+Mã băm:
+- Bao_cao_CSDLNC_MongoDB_Security_v4.docx 66A28BA81976E122
+- Bao_cao_CSDLNC_MongoDB_Security_v4.pdf 92DFDA403FE682E9
+- CHANGELOG_v4.md 43F2A031BD8ACB74
+- cong_cu/sua_v4_p1.py C3B64362E6363D63
+- cong_cu/can_cot_bang_v4.py 31B7FBC04E230FD9
+- hinh_moi/ve_hinh_2_1.py A457A59C2A526C5B, hinh_2_1_phan_loai_nosql.png BE994606CDC1445F
+- hinh_moi/ve_hinh_2_2.py E954E7CEEC727732, hinh_2_2_phong_ve_nhieu_lop.png 9E31D762CA389CAB
+- hinh_moi/ve_hinh_3_1.py 67870AD7851C61F8, hinh_3_1_kien_truc_lab.png DE960996E0B55485
+- MongoDB/benchmark/scripts/extra/rcbd-robust-effect-size.mjs 7D3D664A7FF871FF
+- MongoDB/benchmark/extension/reanalysis/rcbd-robust-effect-size.json C6AEF940248E5946
+- Không đổi: v3 (40574820CDCF28B2, pdf 2853636C5D3A63E3) và ba tệp gốc NangCap, DinhDang, v3.0.
+
+## 31. Đợt 19 (19/12/2026): bản v4, nhóm P2 (văn phong)
+
+- Dựng từ bản P1 trước khi Word cập nhật trường:
+  1. `python -X utf8 cong_cu/sua_v4_p2.py <v4p1b.docx> <v4p2.docx>`: chỉ sửa câu chữ, có Track Changes, tác giả Claude, mốc 2026-12-19T12:00:00Z (P0/P1 dùng 00:00:00Z).
+  2. `cong_cu/cap_nhat_muc_luc_v4.ps1`: Word thật cập nhật trường và xuất PDF.
+- Nội dung: gộp gạch đầu dòng ở Diễn giải 4.3.3 và các Tiểu kết; bỏ đoạn trùng "ba cách tách quyền" ở 1.1.3; các câu brief chỉ định; 4.3.2 giải thích 4,03% (Bảng 4.6) và 4,04% (Bảng 4.7) theo tệp nguồn; giảm "Một cách giải thích" (6/7) và "X, không phải Y" (12, giữ 8); "nhóm tác giả" (11); "lab" thành "môi trường thực nghiệm" (51); đổi hoặc chú nghĩa thuật ngữ tiếng Anh; 19 nhãn tiếng Anh trong bảng.
+- Vẽ lại Hình 3.1 chỉ để đổi chữ "ciphertext" trong ảnh thành "bản mã". Bản P1 của ảnh và script ở `_luu_tru_claude/2026-12-19-v4-P2-truoc/hinh_moi/`.
+- Lần chạy đầu bỏ sót hai chữ "lab" đứng trước dấu hai chấm (3.3.3, Bảng 5.13) và một "Explicit CSFLE" trong lời văn (5.4.3); câu ở 6.4.2 "không bằng dung lượng" dễ đọc nhầm. Đã sửa script và chạy lại cả chuỗi. Bản của lần chạy đầu chỉ để trong scratchpad, không lưu vào dự án.
+- Không chạy môi trường thực nghiệm, không bật Docker, không đổi số liệu.
+- Kiểm tra:
+  - validate.py: XSD PASSED; so với bản P1 `--author Claude` PASSED (3481 → 3481 đoạn);
+  - tập số của văn bản chỉ đổi ở các chỗ dự kiến (4,03435; 4,035; 4,03 → 4,04; nhãn bảng 4.6 → 4.7; câu bị xóa ở 4.4.3); tập trích dẫn không đổi, thứ tự lần đầu 1..69;
+  - 136 trang A4; 184 mục mục lục và danh mục đúng trang; 10 chỗ [CẦN BỔ SUNG];
+  - tổng 642 chèn, 344 xóa, 22 pPrChange, 699 revision; chỉ tác giả Claude; Microsoft Office Word lưu.
+- Bản P2 được chép vào `_luu_tru_claude/2026-12-19-v4-P2/`. Chi tiết ở CHANGELOG_v4.md.
+
+Mã băm:
+- Bao_cao_CSDLNC_MongoDB_Security_v4.docx EBAC05CA76CA4DA0
+- Bao_cao_CSDLNC_MongoDB_Security_v4.pdf A182CDEDBD6BABDC
+- CHANGELOG_v4.md 8A2644BE957D3319
+- cong_cu/sua_v4_p2.py 4F68E8BF47480336
+- hinh_moi/ve_hinh_3_1.py 861FF7F607594D39, hinh_3_1_kien_truc_lab.png 7130FBB008E631DE
+- Không đổi: v3 (40574820CDCF28B2, pdf 2853636C5D3A63E3) và ba tệp gốc NangCap, DinhDang, v3.0.

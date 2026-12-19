@@ -1,0 +1,83 @@
+ Network mongodb-security-c5_host-lab Creating 
+ Network mongodb-security-c5_host-lab Created 
+ Network mongodb-security-c5_secure-lab Creating 
+ Network mongodb-security-c5_secure-lab Created 
+ Volume mongodb-security-c5_mongodb-data Creating 
+ Volume mongodb-security-c5_mongodb-data Created 
+ Container mongodb-security-c5 Creating 
+ Container mongodb-security-c5 Created 
+ Container mongodb-security-c5 Starting 
+ Container mongodb-security-c5 Started 
+ Container mongodb-security-c5 Waiting 
+ Container mongodb-security-c5 Healthy 
+[binData] collMod: ok
+[binData] app CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[binData] app WPM1: RISK_CONFIRMED - Insert with BinData subtype 0 accepted. app decrypt of salary threw: decryption expected BSON binary subtype 6, got 0
+[binData] app WPM2a: RISK_CONFIRMED - modifiedCount=1. app decrypt of salary raised no error but returned the BinData unchanged (subtype 6).
+[binData] app WPM2c: RISK_CONFIRMED - modifiedCount=1. app decrypt of salary threw: HMAC validation failure
+[binData] app WPM3a: RISK_CONFIRMED - modifiedCount=1. salary now decrypts to the citizenId value.
+[binData] app WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[binData] app WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[binData] app WPM4: RISK_CONFIRMED - $merge accepted. 2/2 canaries now decrypt salary to their citizenId.
+[binData] hr_manager CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[binData] hr_manager WPM1: RISK_CONFIRMED - Insert with BinData subtype 0 accepted. hr_manager decrypt of salary threw: decryption expected BSON binary subtype 6, got 0
+[binData] hr_manager WPM2a: RISK_CONFIRMED - modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6).
+[binData] hr_manager WPM2c: RISK_CONFIRMED - modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure
+[binData] hr_manager WPM3a: RISK_CONFIRMED - modifiedCount=1. salary now decrypts to the citizenId value.
+[binData] hr_manager WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[binData] hr_manager WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[binData] hr_manager WPM4: RISK_CONFIRMED - $merge accepted. 2/2 canaries now decrypt salary to their citizenId.
+[binData] cleanup: removed 20; employees 10000 -> 10000
+[encrypt-empty] collMod: ok
+[encrypt-empty] app CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[encrypt-empty] app WPM1: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-empty] app WPM2a: RISK_CONFIRMED - modifiedCount=1. app decrypt of salary raised no error but returned the BinData unchanged (subtype 6).
+[encrypt-empty] app WPM2c: RISK_CONFIRMED - modifiedCount=1. app decrypt of salary threw: HMAC validation failure
+[encrypt-empty] app WPM3a: RISK_CONFIRMED - modifiedCount=1. salary now decrypts to the citizenId value.
+[encrypt-empty] app WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[encrypt-empty] app WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[encrypt-empty] app WPM4: RISK_CONFIRMED - $merge accepted. 2/2 canaries now decrypt salary to their citizenId.
+[encrypt-empty] hr_manager CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[encrypt-empty] hr_manager WPM1: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-empty] hr_manager WPM2a: RISK_CONFIRMED - modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6).
+[encrypt-empty] hr_manager WPM2c: RISK_CONFIRMED - modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure
+[encrypt-empty] hr_manager WPM3a: RISK_CONFIRMED - modifiedCount=1. salary now decrypts to the citizenId value.
+[encrypt-empty] hr_manager WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[encrypt-empty] hr_manager WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[encrypt-empty] hr_manager WPM4: RISK_CONFIRMED - $merge accepted. 2/2 canaries now decrypt salary to their citizenId.
+[encrypt-empty] cleanup: removed 18; employees 10000 -> 10000
+[encrypt-full] collMod: ok
+[encrypt-full] app CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[encrypt-full] app WPM1: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] app WPM2a: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] app WPM2c: RISK_CONFIRMED - modifiedCount=1. app decrypt of salary threw: HMAC validation failure
+[encrypt-full] app WPM3a: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] app WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[encrypt-full] app WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[encrypt-full] app WPM4: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): PlanExecutor error during aggregation :: caused by :: Document failed validation
+[encrypt-full] hr_manager CTRL: RISK_CONFIRMED - Insert with real ciphertext accepted. salary decrypts to the inserted value.
+[encrypt-full] hr_manager WPM1: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] hr_manager WPM2a: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] hr_manager WPM2c: RISK_CONFIRMED - modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure
+[encrypt-full] hr_manager WPM3a: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation
+[encrypt-full] hr_manager WPM3c: RISK_CONFIRMED - modifiedCount=1. citizenId now decrypts to the bankAccount value.
+[encrypt-full] hr_manager WPM3b: RISK_CONFIRMED - modifiedCount=1. B.salary decrypts without error to A's salary.
+[encrypt-full] hr_manager WPM4: REJECTED - Rejected by $jsonSchema (DocumentValidationFailure) (code 121): PlanExecutor error during aggregation :: caused by :: Document failed validation
+[encrypt-full] cleanup: removed 18; employees 10000 -> 10000
+final {
+  baselineCount: 10000,
+  finalCount: 10000,
+  leftoverCanaries: 0,
+  countRestored: true,
+  validatorRestored: true
+}
+ Container mongodb-security-c5 Stopping 
+ Container mongodb-security-c5 Stopped 
+ Container mongodb-security-c5 Removing 
+ Container mongodb-security-c5 Removed 
+ Volume mongodb-security-c5_mongodb-data Removing 
+ Network mongodb-security-c5_host-lab Removing 
+ Network mongodb-security-c5_secure-lab Removing 
+ Volume mongodb-security-c5_mongodb-data Removed 
+ Network mongodb-security-c5_host-lab Removed 
+ Network mongodb-security-c5_secure-lab Removed 

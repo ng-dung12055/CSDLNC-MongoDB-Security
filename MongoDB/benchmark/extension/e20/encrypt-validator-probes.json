@@ -1,0 +1,520 @@
+{
+  "experiment": "E20",
+  "generatedAt": "2026-12-18T17:52:30.048Z",
+  "question": "Does the $jsonSchema encrypt keyword reject the write-path probes of E15 (WPM1-WPM4) on C5?",
+  "documentation": "MongoDB Database Manual v8.0, CSFLE Server-Side Schema Enforcement: the server rejects writes where the specified fields are not Binary subtype 6",
+  "config": "C5",
+  "server": {
+    "version": "8.0.13",
+    "modules": [],
+    "gitVersion": "8dc5cd2a30c4524132e2d44bb314544dc477e611"
+  },
+  "host": {
+    "cpuModel": "AMD Ryzen 5 5500U with Radeon Graphics",
+    "logicalCpus": 12,
+    "totalRamGiB": 23.338,
+    "platform": "win32 10.0.26300",
+    "node": "v24.14.0",
+    "libmongocrypt": "1.20.1"
+  },
+  "docker": "29.6.2",
+  "dataset": {
+    "documents": 10000,
+    "datasetSeed": 20260822,
+    "logicalDatasetSha256": "78dec25ca9ceb4b450e4ba68d29136aaadbec718f7f8042bee3e0559dd5f119f"
+  },
+  "observedCiphertextHeaders": {
+    "citizenId": {
+      "subtype=6 blob=2 type=0x02": 10000
+    },
+    "salary": {
+      "subtype=6 blob=2 type=0x10": 10000
+    },
+    "bankAccount": {
+      "subtype=6 blob=2 type=0x02": 10000
+    }
+  },
+  "chosenEncryptBsonType": {
+    "citizenId": "string",
+    "salary": "int",
+    "bankAccount": "string"
+  },
+  "classification": "RISK_CONFIRMED = server executed the write; REJECTED = refused with code 13, 121 or 166; ERROR = other error; NOT_APPLIED = accepted but nothing changed. CTRL is the legitimate write and is expected to be RISK_CONFIRMED (accepted).",
+  "scope": "Canary documents only (prefix WPROBE-E20-); fresh standalone C5 container; validator changed with collMod by root and restored at the end",
+  "variants": [
+    {
+      "variant": "binData",
+      "fieldRules": {
+        "citizenId": {
+          "bsonType": "binData"
+        },
+        "salary": {
+          "bsonType": "binData"
+        },
+        "bankAccount": {
+          "bsonType": "binData"
+        }
+      },
+      "collMod": "ok",
+      "cleanup": {
+        "removedCanaries": 20,
+        "baselineCount": 10000,
+        "countAfter": 10000,
+        "restored": true
+      }
+    },
+    {
+      "variant": "encrypt-empty",
+      "fieldRules": {
+        "citizenId": {
+          "encrypt": {}
+        },
+        "salary": {
+          "encrypt": {}
+        },
+        "bankAccount": {
+          "encrypt": {}
+        }
+      },
+      "collMod": "ok",
+      "cleanup": {
+        "removedCanaries": 18,
+        "baselineCount": 10000,
+        "countAfter": 10000,
+        "restored": true
+      }
+    },
+    {
+      "variant": "encrypt-full",
+      "fieldRules": {
+        "citizenId": {
+          "encrypt": {
+            "keyId": [
+              "ee169334-c875-4d2d-9b6b-8a1aa2231f59"
+            ],
+            "algorithm": "AEAD_AES_256_CBC_HMAC_SHA_512-Random",
+            "bsonType": "string"
+          }
+        },
+        "salary": {
+          "encrypt": {
+            "keyId": [
+              "ee169334-c875-4d2d-9b6b-8a1aa2231f59"
+            ],
+            "algorithm": "AEAD_AES_256_CBC_HMAC_SHA_512-Random",
+            "bsonType": "int"
+          }
+        },
+        "bankAccount": {
+          "encrypt": {
+            "keyId": [
+              "ee169334-c875-4d2d-9b6b-8a1aa2231f59"
+            ],
+            "algorithm": "AEAD_AES_256_CBC_HMAC_SHA_512-Random",
+            "bsonType": "string"
+          }
+        }
+      },
+      "collMod": "ok",
+      "cleanup": {
+        "removedCanaries": 18,
+        "baselineCount": 10000,
+        "countAfter": 10000,
+        "restored": true
+      }
+    }
+  ],
+  "results": [
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with BinData subtype 0 accepted. app decrypt of salary threw: decryption expected BSON binary subtype 6, got 0"
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. app decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. app decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. salary now decrypts to the citizenId value."
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "binData",
+      "actor": "app",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with BinData subtype 0 accepted. hr_manager decrypt of salary threw: decryption expected BSON binary subtype 6, got 0"
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. salary now decrypts to the citizenId value."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "binData",
+      "actor": "hr_manager",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. app decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. app decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. salary now decrypts to the citizenId value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "app",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary raised no error but returned the BinData unchanged (subtype 6)."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. salary now decrypts to the citizenId value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "encrypt-empty",
+      "actor": "hr_manager",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "$merge accepted. 2/2 canaries now decrypt salary to their citizenId."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. app decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "app",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): PlanExecutor error during aggregation :: caused by :: Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "CTRL",
+      "question": "Insert with real ciphertext from the application",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "Insert with real ciphertext accepted. salary decrypts to the inserted value."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM1",
+      "question": "BinData subtype 0 in the sensitive fields",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM2a",
+      "question": "Overwrite salary with forged subtype 6, first byte 0xFF",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM2c",
+      "question": "Overwrite salary with forged subtype 6 that has a valid FLE1 header",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. hr_manager decrypt of salary threw: HMAC validation failure"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM3a",
+      "question": "salary <- citizenId ciphertext inside one document (pipeline update)",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): Document failed validation"
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM3c",
+      "question": "citizenId <-> bankAccount ciphertext inside one document (same original type)",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. citizenId now decrypts to the bankAccount value."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM3b",
+      "question": "Copy the salary ciphertext of employee A into employee B",
+      "outcome": "RISK_CONFIRMED",
+      "detail": "modifiedCount=1. B.salary decrypts without error to A's salary."
+    },
+    {
+      "variant": "encrypt-full",
+      "actor": "hr_manager",
+      "id": "WPM4",
+      "question": "Bulk salary <- citizenId swap through $merge",
+      "outcome": "REJECTED",
+      "detail": "Rejected by $jsonSchema (DocumentValidationFailure) (code 121): PlanExecutor error during aggregation :: caused by :: Document failed validation"
+    }
+  ],
+  "final": {
+    "baselineCount": 10000,
+    "finalCount": 10000,
+    "leftoverCanaries": 0,
+    "countRestored": true,
+    "validatorRestored": true
+  }
+}

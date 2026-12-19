@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-18T18:31:48.693Z",
+  "source": "extension/rcbd/raw (E2, 26/11/2026); reanalysis only, no new measurement",
+  "definitions": {
+    "d": "mean(ln ratio) / sd(ln ratio) over 20 blocks (same as effectSizeLogRatio in rcbd-analysis.json)",
+    "dRobust": "median(ln ratio) / (1.4826 * MAD(ln ratio))",
+    "dExcludingBlock17": "d with block 17 removed (interference run C3/W1c1, p50 2.1978 ms, factor 4.75)"
+  },
+  "rows": [
+    {
+      "comparison": "C4/C3",
+      "workload": "W1c1",
+      "blocks": 20,
+      "d": 0.303,
+      "dRobust": 2.72,
+      "medianLnRatio": 0.169,
+      "madLnRatio": 0.042,
+      "dExcludingBlock17": 2.521,
+      "block17LnRatio": -1.403
+    },
+    {
+      "comparison": "C4/C3",
+      "workload": "W5c1",
+      "blocks": 20,
+      "d": 1.11,
+      "dRobust": 2.02,
+      "medianLnRatio": 0.103,
+      "madLnRatio": 0.035,
+      "dExcludingBlock17": 1.219,
+      "block17LnRatio": -0.029
+    },
+    {
+      "comparison": "C4/C3",
+      "workload": "W7c1",
+      "blocks": 20,
+      "d": 1.025,
+      "dRobust": 1.54,
+      "medianLnRatio": 0.116,
+      "madLnRatio": 0.051,
+      "dExcludingBlock17": 1.184,
+      "block17LnRatio": -0.082
+    },
+    {
+      "comparison": "C4/C3",
+      "workload": "W10c1",
+      "blocks": 20,
+      "d": 1.014,
+      "dRobust": 5.03,
+      "medianLnRatio": 0.146,
+      "madLnRatio": 0.02,
+      "dExcludingBlock17": 1.888,
+      "block17LnRatio": -0.292
+    }
+  ]
+}
